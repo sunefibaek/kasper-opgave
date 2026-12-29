@@ -1,5 +1,12 @@
 # Future improvements (report section 5)
 
+## Rækkefølge
+- Lav SKILLS.md
+- Sentiment analyse: er det godt eller skidt?
+- Brug dedikeret finans model for bedre resultater. 
+- Fine-tuning af eksisterende model
+
+## Claude's uddybning
 The natural next step is to turn the app from a single-purpose extractor into a small
 suite of analysis skills — balance-sheet analysis, income-statement analysis, cash-flow
 analysis, ESG — each with its own parameters, prompts and validation rules (a
@@ -18,12 +25,12 @@ with a sentiment signal in minutes instead of hours.
   with its own parameter set, prompts and validation rules (see
   `.agents/skills/balance-sheet-analysis/`). Skills also generate the labeled data that
   the later steps need.
-- **Sentiment analysis.** FinBERT (or a Danish-capable alternative) on the management
+- **Sentiment analysis.** [FinBERT](https://huggingface.co/ProsusAI/finbert) on the management
   review and outlook, combined with the extracted guidance/risk fields, to signal whether
   the company's own narrative is positive or negative — an auxiliary indicator, never a
   standalone verdict.
 - **Specialized / fine-tuned open-weights model.** A finance-tuned model (e.g.
-  Llama-Open-Finance-8B) or a LoRA fine-tune on past annual reports and analyst
+  [Llama-Open-Finance-8B](https://huggingface.co/OVHaiLLM/Llama-Open-Finance-8B)) or a LoRA fine-tune on past annual reports and analyst
   corrections: cheaper, faster, and keeps confidential reports on-premise. Smaller models
   follow instructions less reliably, so the deterministic checks (grounding, cross-checks)
   and the human review step stay in place.
