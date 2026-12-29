@@ -15,7 +15,7 @@ from pydantic import BaseModel
 
 # Local Ollama via its OpenAI-compatible API. Override with environment variables.
 OLLAMA_URL = os.getenv("OLLAMA_URL", "http://localhost:11434/v1")
-MODEL = os.getenv("OLLAMA_MODEL", "gemma4:31b")
+MODEL = os.getenv("OLLAMA_MODEL", "gemma4:26b")
 EMBEDDING_MODEL = os.getenv("OLLAMA_EMBEDDING_MODEL", "bge-m3")
 
 BASE_DIR = Path(__file__).parent
