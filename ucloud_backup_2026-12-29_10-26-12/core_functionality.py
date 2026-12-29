@@ -225,13 +225,24 @@ def _format_tables(pdf_page) -> str:
     return "\n".join(lines)
 
 
+_STATEMENT_KEYWORDS = (
+    "income statement", "balance sheet", "cash flow", "statement of financial position",
+    "key figures", "financial highlights", "resultatopgørelse", "balance", "pengestrøm",
+    "nøgletal", "totalindkomst", "statement of comprehensive income",
+)
+
+
 def _read_pdf_pages(path: Path) -> list[dict]:
     pages = []
     with pdfplumber.open(str(path)) as pdf:
-        table_pages = {i + 1: _format_tables(p) for i, p in enumerate(pdf.pages)}
+        raw_pages = list(pdf.pages)
     for i, layout in enumerate(extract_pages(str(path)), start=1):
         text = "".join(el.get_text() for el in layout if isinstance(el, LTTextContainer))
-        tables = table_pages.get(i, "")
+        # v3: pdfplumber table detection is slow (~10x on Vestas); only run it on pages
+        # whose text looks like a financial statement or highlights table.
+        tables = ""
+        if any(k in text.lower() for k in _STATEMENT_KEYWORDS):
+            tables = _format_tables(raw_pages[i - 1]) if i - 1 < len(raw_pages) else ""
         if tables:
             text = (text + "\n[Tables on this page]\n" + tables) if text.strip() else tables
         pages.append({"page": i, "text": text.strip()})
@@ -263,7 +274,7 @@ async def _embed(texts: list[str]) -> np.ndarray:
 
 async def prepare_report(pdf_path: Path, on_progress=None) -> tuple[list[dict], np.ndarray, int]:
     digest = hashlib.md5(pdf_path.read_bytes()).hexdigest()
-    cache_file = CACHE_DIR / f"{digest}-{EMBEDDING_MODEL.replace(':', '_')}-reader2.json"  # v2: table-aware reader
+    cache_file = CACHE_DIR / f"{digest}-{EMBEDDING_MODEL.replace(':', '_')}-reader3.json"  # v3: statement-only table reader
     if cache_file.exists():
         cached = json.loads(cache_file.read_text(encoding="utf-8"))
         vectors = np.array(cached["vectors"], dtype=np.float32)
@@ -391,6 +402,13 @@ def _norm(text: str) -> str:
     return re.sub(r"\s+", " ", text).strip().lower()
 
 
+def _label_words(key: str) -> list[str]:
+    """Content words of the item's label, used for grounding/presence checks."""
+    label = PARAMETERS.get(key, {}).get("label", key.replace("_", " "))
+    words = [w for w in re.findall(r"[a-z]{3,}", label.lower()) if w not in _STOPWORDS]
+    return words or [key.replace("_", " ").lower()]
+
+
 def validate_finding(key: str, ex: Extraction, cl: Classification, passages: list[dict]) -> list[str]:
     reasons: list[str] = []
     if not ex.found:
@@ -404,20 +422,32 @@ def validate_finding(key: str, ex: Extraction, cl: Classification, passages: lis
     if not ex.evidence_quote or ex.page is None:
         reasons.append("Missing quote or page number")
     else:
-        # v2: grounding is checked on the CITED page and compares the numbers and a
-        # content word of the quote, not the whole string verbatim — small models
-        # paraphrase quotes, which made the old check flag correct values.
-        same_page = " ".join(_norm(p["text"]) for p in passages if p["page"] == ex.page)
+        # v3: grounding requires the item's label AND the quote's number on the SAME
+        # line of the cited page. v2 only required the number somewhere on the page,
+        # which let values from wrong rows/columns pass (flag recall collapsed).
+        label_words = _label_words(key)
+        same_page_lines = [ln for p in passages if p["page"] == ex.page for ln in p["text"].splitlines()]
         digits = lambda t: re.sub(r"[^0-9]", "", t)
-        quote_nums = [n for n in re.findall(r"\d[\d.,]*", ex.evidence_quote) if digits(n)]
-        page_digits = digits(same_page)
-        nums_ok = all(digits(n) in page_digits for n in quote_nums) if quote_nums else True
-        q_word = next((w for w in re.findall(r"[a-z]{4,}", _norm(ex.evidence_quote)) if w not in _STOPWORDS), "")
-        word_ok = (not q_word) or (q_word in _norm(same_page))
-        if not same_page:
+        quote_nums = [digits(n) for n in re.findall(r"\d[\d.,]*", ex.evidence_quote) if digits(n)]
+        if not same_page_lines:
             reasons.append("Cited page not among the retrieved passages")
-        elif not nums_ok or not word_ok:
-            reasons.append("Quote numbers/label not found on the cited page (possible hallucination)")
+        else:
+            grounded = any(
+                all(n in digits(ln) for n in quote_nums) and any(w in _norm(ln) for w in label_words)
+                for ln in same_page_lines
+            ) if quote_nums else any(any(w in _norm(ln) for w in label_words) for ln in same_page_lines)
+            if not grounded:
+                reasons.append("Item label and value not found together on the cited page (possible hallucination)")
+        # v3: presence check — the value must sit next to the item label in the retrieved
+        # text at all; catches invented values (e.g. an EBITDA a company never reported).
+        if ex.found and ex.numeric_value is not None:
+            num = digits(f"{ex.numeric_value:g}")
+            present = any(
+                num in digits(ln) and any(w in _norm(ln) for w in label_words)
+                for p in passages for ln in p["text"].splitlines()
+            )
+            if not present:
+                reasons.append("Value not found next to the item label in the retrieved text (possible invention)")
 
 
     amount_types = ("income_statement", "balance_sheet", "cash_flow")
@@ -435,20 +465,48 @@ def validate_finding(key: str, ex: Extraction, cl: Classification, passages: lis
 
 
 def _cross_check(findings: list[Finding]) -> None:
-    """v2: deterministic accounting identities. If the balance-sheet trio was extracted,
-    equity + total liabilities must equal total assets within 1%; violations flag all
-    three findings (catches the 'picked a neighbouring table row' error class)."""
+    """v2/v3: deterministic accounting identities. Violations flag the involved findings
+    (catches the 'picked a neighbouring table row' error class). All comparisons use the
+    normalized values, so units are consistent."""
     by_key = {f.key: f for f in findings if f.extraction.found and f.normalized_value is not None}
-    trio = [by_key[k] for k in ("equity", "total_liabilities", "total_assets") if k in by_key]
-    if len(trio) == 3:
-        eq, liab, assets = (f.normalized_value for f in trio)
+
+    def flag(keys: list[str], msg: str) -> None:
+        for k in keys:
+            if k in by_key:
+                by_key[k].flag_reasons.append(msg)
+                by_key[k].status = "flag"
+
+    # balance-sheet identity
+    if all(k in by_key for k in ("equity", "total_liabilities", "total_assets")):
+        eq = by_key["equity"].normalized_value
+        liab = by_key["total_liabilities"].normalized_value
+        assets = by_key["total_assets"].normalized_value
         if assets and abs(eq + liab - assets) > 0.01 * abs(assets):
-            for f in trio:
-                f.flag_reasons.append(
-                    f"Balance-sheet identity violated: equity {eq:,.0f} + liabilities {liab:,.0f} "
-                    f"!= total assets {assets:,.0f}"
-                )
-                f.status = "flag"
+            flag(["equity", "total_liabilities", "total_assets"],
+                 f"Balance-sheet identity violated: equity {eq:,.0f} + liabilities {liab:,.0f} "
+                 f"!= total assets {assets:,.0f}")
+
+    # v3: margin identities — margin = profit / revenue (percent)
+    if "revenue" in by_key and by_key["revenue"].normalized_value:
+        rev = by_key["revenue"].normalized_value
+        for margin_key, profit_key in (("gross_margin", "gross_profit"), ("ebit_margin", "operating_profit")):
+            if margin_key in by_key and profit_key in by_key:
+                computed = by_key[profit_key].normalized_value / rev * 100
+                stated = by_key[margin_key].normalized_value
+                if abs(computed - stated) > max(1.0, 0.05 * abs(stated)):  # 1pp or 5%
+                    flag([margin_key, profit_key, "revenue"],
+                         f"Margin identity violated: {profit_key} / revenue = {computed:.1f}% "
+                         f"but stated {margin_key} = {stated:.1f}%")
+
+    # v3: free cash flow = operating + investing cash flow
+    if all(k in by_key for k in ("free_cash_flow", "cf_operating", "cf_investing")):
+        fcf = by_key["free_cash_flow"].normalized_value
+        op, inv = by_key["cf_operating"].normalized_value, by_key["cf_investing"].normalized_value
+        tol = 0.02 * max(abs(op), abs(inv), abs(fcf), 1e-9)
+        if abs(op + inv - fcf) > tol:
+            flag(["free_cash_flow", "cf_operating", "cf_investing"],
+                 f"Cash-flow identity violated: operating {op:,.0f} + investing {inv:,.0f} "
+                 f"!= free cash flow {fcf:,.0f}")
 
 
 SUMMARY_INSTRUCTIONS = """Write a concise summary (max 8 sentences) for a financial analyst.
