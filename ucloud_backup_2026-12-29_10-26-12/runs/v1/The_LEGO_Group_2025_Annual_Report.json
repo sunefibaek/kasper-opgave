@@ -1,0 +1,1236 @@
+{
+  "file_name": "The_LEGO_Group_2025_Annual_Report.pdf",
+  "n_pages": 87,
+  "findings": [
+    {
+      "key": "revenue",
+      "label": "Revenue",
+      "extraction": {
+        "reasoning": "The user wants the Revenue for the latest reporting year. Looking at the Statement of Profit or Loss on page 72, there are two years provided: 2025 and 2024. The latest year is 2025. The revenue for 2025 is 16,518 mDKK. The unit is mDKK (millions of Danish kroner) as indicated by the header (mDKK) and page 49.",
+        "found": true,
+        "value_text": "16,518 million DKK for the period 1 January – 31 December 2025",
+        "numeric_value": 16518.0,
+        "unit": "million DKK",
+        "currency": "DKK",
+        "period": "1 January – 31 December 2025",
+        "evidence_quote": "Revenue\n628\n628\n(386)\n242\n649\n649\n(442)\n207\n16,518\n13,512\n111\n(62)\n218\n(106)\n16,809\n13,831\n(99)\n16,710\n(110)\n13,721",
+        "page": 72,
+        "ambiguous": false,
+        "conflicting": false
+      },
+      "classification": {
+        "subcategory": "income_statement",
+        "rationale": "Revenue is a primary line item found in the Statement of Profit or Loss (Income Statement), representing the top-line earnings of a company for a specific period."
+      },
+      "normalized_value": 16518000000.0,
+      "normalized_unit": "DKK",
+      "status": "flag",
+      "flag_reasons": [
+        "Quote not found verbatim in the source (possible hallucination)"
+      ],
+      "passages": [
+        {
+          "page": 49,
+          "text": "ction date�\npresented in Danish kroner (DKK), which is the \nstatements aim to disclose information that \nfunctional currency of the Parent Company� All \nis considered of material importance to the \nFinancial highlights\namounts are rounded to the nearest million DKK�\nstakeholders in a simple and structured way�\nRevenue growth in constant currency is \nThe Consolidated Financial Statements have \nConsolidation practice\nbeen prepared in accordance with the historical \nThe Consolidated Financial Statements comprise \ncalculated as revenue growth adjusted for \nimpacts of exchange rate translation�\ncost convention, with the exception of financial \nthe LEGO A/S (Parent Company) and entities \nFinancial ratios have been calculated in \nassets and financial liabilities, which are \ncontrolled by LEGO A/S, together referred to \naccordance with the guidelines from the \nmeasured at fair value�\nas the LEGO Group�\nCFA Society Denmark�\nThe accounting policies are unchanged from last \nForeign currency translation\nyear, except for new standards or amendments \nas described in note 1.2�\nFunctional currency\nItems included in the financial statements of \neach of the LEGO Group's entities are measured \nFree c"
+        },
+        {
+          "page": 72,
+          "text": "Parent Company  \nFinancial \nStatements \n→  Statement of Profit or Loss\n→  Statement of Financial Position\n→  Statement of Changes in Equity\n→  Notes \nStatement of Profit or Loss\n1 January – 31 December\n(mDKK)\nRevenue\nGross profit\nAdministrative expenses\nOperating profit\nNet profit from subsidiaries\nFinancial income\nFinancial expenses\nProfit before tax\nIncome tax expenses\nNet profit\nNote\n2025\n2024\n628\n628\n(386)\n242\n649\n649\n(442)\n207\n16,518\n13,512\n111\n(62)\n218\n(106)\n16,809\n13,831\n(99)\n16,710\n(110)\n13,721\n3�2\n2�2\n2�2\n2�3\n←←\nManagement's Review\nSustainability Statement\nFinancial Statements \nParent Company Financial Statements\nAdditional Information\n72"
+        },
+        {
+          "page": 49,
+          "text": "lation\nyear, except for new standards or amendments \nas described in note 1.2�\nFunctional currency\nItems included in the financial statements of \neach of the LEGO Group's entities are measured \nFree cash flow\nCash flow from operating activities -\nCash flow used in investing activities\nFree cash flow, adjusted\nFree cash flow - \nPayment of lease liabilites\nGross margin\nGross profit x 100\nRevenue\nOperating margin\nOperating profit x 100\nRevenue\nNet profit margin\nNet profit x 100\nRevenue\nReturn on equity (ROE)\nNet profit x 100\nAverage equity\nReturn on invested capital (ROIC)\nOperating profit x 100\nAverage invested capital\nEquity ratio\nEquity x 100\nTotal equity and liabilities\n←←\nManagement's Review\nSustainability Statement\nFinancial Statements \nConsolidated Financial Statement\nAdditional Information\n49"
+        },
+        {
+          "page": 43,
+          "text": "Financial \nStatements\n  Consolidated Financial Statements\n→   Statement of Profit or Loss \n→   Statement of Comprehensive Income\n→   Statement of Financial Position \n→   Statement of Changes in Equity \n→   Statement of Cash Flow\n→   Notes\n   Parent Company Financial Statements\n→   Statement of Profit or Loss\n→   Statement of Financial Position\n→   Statement of Changes in Equity \n→   Notes\n←←\nManagement's Review\nSustainability Statement\nFinancial Statements\nAdditional Information\n43"
+        },
+        {
+          "page": 19,
+          "text": " Group and refers to the \nMeasurement basis \nrelevant ESRS guiding the section, for example \nAccounting policies have been applied \nE1 Climate change or S2 Workers in the value \nconsistently in the reporting year and for \nchain, or internal unique references as S4�a \ncomparative figures, unless otherwise stated� \nSocial impact on children� \nCalculation factors are listed alongside the \nrelevant metrics� \nScope, estimations and outcome uncertainty\nUnless otherwise stated, the data is consolidated \naccording to the same principles as the Financial \nStatements� \nThis report covers upstream and downstream \nvalue chain data identified and assessed by our \nDMA� This is illustrated on page 23� \n←←\nManagement's Review\nSustainability Statement\nGeneral Information\nFinancial Statements \nAdditional Information\n19"
+        }
+      ],
+      "review": "pending",
+      "corrected_value": null
+    },
+    {
+      "key": "gross_profit",
+      "label": "Gross profit",
+      "extraction": {
+        "reasoning": "The user wants the Gross profit for the latest reporting year. Looking at the provided passages, Page 72 contains the 'Statement of Profit or Loss' for the 'Parent Company' for the period '1 January – 31 December'. The latest year listed is 2025. In that table, the 'Gross profit' for 2025 is 628 mDKK. Page 44 contains 'Consolidated Financial Statements' which also lists 'Gross profit' for 2025 as 56,609 mDKK. Since the prompt asks for 'Gross profit' without specifying Parent or Consolidated, and the Parent Company statement is explicitly provided with a clear 2025 value, I will extract the 2025 value from the Parent Company statement. However, looking closely at Page 72, the 2025 value for Gross profit is 628 mDKK. Page 44 shows 56,609 mDKK for 2025. Because there are two different 'Gross profit' values for the same period (2025) in different statements (Parent vs Consolidated), this is ambiguous.",
+        "found": true,
+        "value_text": null,
+        "numeric_value": null,
+        "unit": null,
+        "currency": null,
+        "period": "1 January – 31 December 2025",
+        "evidence_quote": "Gross profit\nAdministrative expenses\nOperating profit\nNet profit from subsidiaries\nFinancial income\nFinancial expenses\nProfit before tax\nIncome tax expenses\nNet profit\nNote\n2025\n2024\n628\n628",
+        "page": 72,
+        "ambiguous": true,
+        "conflicting": false
+      },
+      "classification": {
+        "subcategory": "income_statement",
+        "rationale": "Gross profit is a standard line item found in the income statement (Statement of Profit or Loss) representing revenue minus cost of goods sold."
+      },
+      "normalized_value": null,
+      "normalized_unit": null,
+      "status": "flag",
+      "flag_reasons": [
+        "Ambiguous: several possible interpretations",
+        "Missing numeric value",
+        "Missing currency"
+      ],
+      "passages": [
+        {
+          "page": 72,
+          "text": "Parent Company  \nFinancial \nStatements \n→  Statement of Profit or Loss\n→  Statement of Financial Position\n→  Statement of Changes in Equity\n→  Notes \nStatement of Profit or Loss\n1 January – 31 December\n(mDKK)\nRevenue\nGross profit\nAdministrative expenses\nOperating profit\nNet profit from subsidiaries\nFinancial income\nFinancial expenses\nProfit before tax\nIncome tax expenses\nNet profit\nNote\n2025\n2024\n628\n628\n(386)\n242\n649\n649\n(442)\n207\n16,518\n13,512\n111\n(62)\n218\n(106)\n16,809\n13,831\n(99)\n16,710\n(110)\n13,721\n3�2\n2�2\n2�2\n2�3\n←←\nManagement's Review\nSustainability Statement\nFinancial Statements \nParent Company Financial Statements\nAdditional Information\n72"
+        },
+        {
+          "page": 43,
+          "text": "Financial \nStatements\n  Consolidated Financial Statements\n→   Statement of Profit or Loss \n→   Statement of Comprehensive Income\n→   Statement of Financial Position \n→   Statement of Changes in Equity \n→   Statement of Cash Flow\n→   Notes\n   Parent Company Financial Statements\n→   Statement of Profit or Loss\n→   Statement of Financial Position\n→   Statement of Changes in Equity \n→   Notes\n←←\nManagement's Review\nSustainability Statement\nFinancial Statements\nAdditional Information\n43"
+        },
+        {
+          "page": 49,
+          "text": "lation\nyear, except for new standards or amendments \nas described in note 1.2�\nFunctional currency\nItems included in the financial statements of \neach of the LEGO Group's entities are measured \nFree cash flow\nCash flow from operating activities -\nCash flow used in investing activities\nFree cash flow, adjusted\nFree cash flow - \nPayment of lease liabilites\nGross margin\nGross profit x 100\nRevenue\nOperating margin\nOperating profit x 100\nRevenue\nNet profit margin\nNet profit x 100\nRevenue\nReturn on equity (ROE)\nNet profit x 100\nAverage equity\nReturn on invested capital (ROIC)\nOperating profit x 100\nAverage invested capital\nEquity ratio\nEquity x 100\nTotal equity and liabilities\n←←\nManagement's Review\nSustainability Statement\nFinancial Statements \nConsolidated Financial Statement\nAdditional Information\n49"
+        },
+        {
+          "page": 48,
+          "text": "Notes\nBasis of preparation\nOperating assets and liabilities\nOther disclosures\n1�1 \n General accounting policies  ��������������������������������������  49\n3�1  Property, plant and equipment  ���������������������������������  55\n5�1  Fees to independent auditor ��������������������������������������  67\n1�2 \n New and amended IFRS Accounting Standards  ����  50\n3�2 \nInventories  ���������������������������������������������������������������������  57\n5�2 \n Remuneration of Group Management  ���������������������  67\n1�3 \n Significant accounting estimates  \n3�3  Trade receivables  ���������������������������������������������������������  57\n5�3 \n Contingent liabilities and other obligations  �����������  68\nand judgements  ������������������������������������������������������������  50\n3�4  Other debt  ����������������������������������������������������������������������  59\n5�4  Related parties  ��������������������������������������������������������������  68\n3�5  Deferred income  �����������������������������������������������������������  59\n5�5  Acquisition of businesses  �������������������������������������������  70\nOperating Profit\n2�1  Revenue  ������������������������"
+        },
+        {
+          "page": 44,
+          "text": "Statement of Profit or Loss\n1 January – 31 December\nStatement of Comprehensive Income\n1 January – 31 December\n(mDKK)\nRevenue\nProduction costs\nGross profit\nSales and distribution expenses \nAdministrative and IT expenses\nOther operating expenses\nOperating profit\nFinancial income\nFinancial expenses\nProfit before tax\nIncome tax expenses\nNet profit\n2�1\n2�2\n2�2\n2�2\n2�2\n4�1\n4�1\n2�4\nNote\n2025\n2024\n(mDKK)\n83,530\n74,325\nNet profit\n(26,921)\n(23,570)\n56,609\n50,755\nItems to be reclassified to the Statement of Profit or Loss,  \nwhen specific conditions are met:\n2025\n2024\n16,710\n13,792\n(25,709)\n(23,438)\nChange in market value of cash flow hedges \n1,144\n(431)\n(6,565)\n(2,301)\n22,034\n182\n(529)\n(6,100)\n(2,476)\n18,741\n281\n(976)\nReclassification of cash flow hedges from equity to be recognised in:\nRevenue\nProduction costs\nTax on cash flow hedges\n21,687\n18,046\nCurrency translation differences\n(4,977)\n16,710\n(4,254)\n13,792\nItems not to be reclassified to the Statement of Profit or Loss:\nRemeasurements of defined benefit plans\nTax on remeasurements of defined benefit plans\nTotal comprehensive income\n(648)\n(30)\n(102)\n(497)\n(20)\n7\n78\n6\n76\n(412)\n-\n-\n16,564\n13,109\n←←\nManagement's Review\nSustainability Stateme"
+        }
+      ],
+      "review": "pending",
+      "corrected_value": null
+    },
+    {
+      "key": "operating_profit",
+      "label": "Operating profit (EBIT)",
+      "extraction": {
+        "reasoning": "The latest reporting year in the Statement of Profit or Loss is 2025. The operating profit for 2025 is listed as 242 mDKK.",
+        "found": true,
+        "value_text": null,
+        "numeric_value": 242.0,
+        "unit": "mDKK",
+        "currency": "DKK",
+        "period": "2025",
+        "evidence_quote": "Operating profit\n2025\n242",
+        "page": 72,
+        "ambiguous": false,
+        "conflicting": false
+      },
+      "classification": {
+        "subcategory": "income_statement",
+        "rationale": "Operating profit (EBIT) is a standard line item found in the income statement (Statement of Profit or Loss) representing earnings before interest and taxes."
+      },
+      "normalized_value": 242000000.0,
+      "normalized_unit": "DKK",
+      "status": "flag",
+      "flag_reasons": [
+        "Quote not found verbatim in the source (possible hallucination)"
+      ],
+      "passages": [
+        {
+          "page": 72,
+          "text": "Parent Company  \nFinancial \nStatements \n→  Statement of Profit or Loss\n→  Statement of Financial Position\n→  Statement of Changes in Equity\n→  Notes \nStatement of Profit or Loss\n1 January – 31 December\n(mDKK)\nRevenue\nGross profit\nAdministrative expenses\nOperating profit\nNet profit from subsidiaries\nFinancial income\nFinancial expenses\nProfit before tax\nIncome tax expenses\nNet profit\nNote\n2025\n2024\n628\n628\n(386)\n242\n649\n649\n(442)\n207\n16,518\n13,512\n111\n(62)\n218\n(106)\n16,809\n13,831\n(99)\n16,710\n(110)\n13,721\n3�2\n2�2\n2�2\n2�3\n←←\nManagement's Review\nSustainability Statement\nFinancial Statements \nParent Company Financial Statements\nAdditional Information\n72"
+        },
+        {
+          "page": 48,
+          "text": "Notes\nBasis of preparation\nOperating assets and liabilities\nOther disclosures\n1�1 \n General accounting policies  ��������������������������������������  49\n3�1  Property, plant and equipment  ���������������������������������  55\n5�1  Fees to independent auditor ��������������������������������������  67\n1�2 \n New and amended IFRS Accounting Standards  ����  50\n3�2 \nInventories  ���������������������������������������������������������������������  57\n5�2 \n Remuneration of Group Management  ���������������������  67\n1�3 \n Significant accounting estimates  \n3�3  Trade receivables  ���������������������������������������������������������  57\n5�3 \n Contingent liabilities and other obligations  �����������  68\nand judgements  ������������������������������������������������������������  50\n3�4  Other debt  ����������������������������������������������������������������������  59\n5�4  Related parties  ��������������������������������������������������������������  68\n3�5  Deferred income  �����������������������������������������������������������  59\n5�5  Acquisition of businesses  �������������������������������������������  70\nOperating Profit\n2�1  Revenue  ������������������������"
+        },
+        {
+          "page": 43,
+          "text": "Financial \nStatements\n  Consolidated Financial Statements\n→   Statement of Profit or Loss \n→   Statement of Comprehensive Income\n→   Statement of Financial Position \n→   Statement of Changes in Equity \n→   Statement of Cash Flow\n→   Notes\n   Parent Company Financial Statements\n→   Statement of Profit or Loss\n→   Statement of Financial Position\n→   Statement of Changes in Equity \n→   Notes\n←←\nManagement's Review\nSustainability Statement\nFinancial Statements\nAdditional Information\n43"
+        },
+        {
+          "page": 49,
+          "text": "lation\nyear, except for new standards or amendments \nas described in note 1.2�\nFunctional currency\nItems included in the financial statements of \neach of the LEGO Group's entities are measured \nFree cash flow\nCash flow from operating activities -\nCash flow used in investing activities\nFree cash flow, adjusted\nFree cash flow - \nPayment of lease liabilites\nGross margin\nGross profit x 100\nRevenue\nOperating margin\nOperating profit x 100\nRevenue\nNet profit margin\nNet profit x 100\nRevenue\nReturn on equity (ROE)\nNet profit x 100\nAverage equity\nReturn on invested capital (ROIC)\nOperating profit x 100\nAverage invested capital\nEquity ratio\nEquity x 100\nTotal equity and liabilities\n←←\nManagement's Review\nSustainability Statement\nFinancial Statements \nConsolidated Financial Statement\nAdditional Information\n49"
+        },
+        {
+          "page": 6,
+          "text": "3\n14\n68�3\n25�2\n18�6\n34�7\n52�0\n60�8\n2\n3\n68�1\n26�0\n19�9\n36�8\n57�1\n64�0\n17\n11\n68�8\n27�7\n21�3\n44�0\n77�8\n60�8\n27\n 28 \n 69�6 \n 30�8 \n 24�0 \n 50�4 \n 94�0 \n 60�7 \nCash flow from operating activities\n19,931\n19,150\n15,397\n15,304\n 16,048 \nEquity ratio\nPurchase of property, plant, \nequipment and intangible assets\nFree cash flow\nFree cash flow, adjusted\n(9,190)\n(8,960)\n(8,466)\n(5,976)\n (3,159)\nDefinitions of Financial ratios are disclosed in note 1.1� Parentheses denote negative figures�\n10,783\n9,649\n10,193\n9,135\n6,934\n5,578\n9,332\n8,464\n 12,892 \n12,195\n←\nManagement's Review\nFinancial Highlights\nSustainability Statement\nFinancial Statements \nAdditional Information\n6"
+        }
+      ],
+      "review": "pending",
+      "corrected_value": null
+    },
+    {
+      "key": "profit_before_tax",
+      "label": "Profit before tax",
+      "extraction": {
+        "reasoning": "The user wants the 'Profit before tax' for the latest reporting year. Looking at the Statement of Profit or Loss on page 72, the latest year is 2025. The value for 'Profit before tax' for 2025 is 218 mDKK. The fiscal period is 1 January – 31 December.",
+        "found": true,
+        "value_text": null,
+        "numeric_value": 218.0,
+        "unit": "mDKK",
+        "currency": "DKK",
+        "period": "1 January – 31 December 2025",
+        "evidence_quote": "Profit before tax\n\n2025\n218",
+        "page": 72,
+        "ambiguous": false,
+        "conflicting": false
+      },
+      "classification": {
+        "subcategory": "income_statement",
+        "rationale": "The item 'Profit before tax' is a standard line item found in the income statement (Statement of Profit or Loss) representing earnings before tax expenses are deducted."
+      },
+      "normalized_value": 218000000.0,
+      "normalized_unit": "DKK",
+      "status": "flag",
+      "flag_reasons": [
+        "Quote not found verbatim in the source (possible hallucination)"
+      ],
+      "passages": [
+        {
+          "page": 72,
+          "text": "Parent Company  \nFinancial \nStatements \n→  Statement of Profit or Loss\n→  Statement of Financial Position\n→  Statement of Changes in Equity\n→  Notes \nStatement of Profit or Loss\n1 January – 31 December\n(mDKK)\nRevenue\nGross profit\nAdministrative expenses\nOperating profit\nNet profit from subsidiaries\nFinancial income\nFinancial expenses\nProfit before tax\nIncome tax expenses\nNet profit\nNote\n2025\n2024\n628\n628\n(386)\n242\n649\n649\n(442)\n207\n16,518\n13,512\n111\n(62)\n218\n(106)\n16,809\n13,831\n(99)\n16,710\n(110)\n13,721\n3�2\n2�2\n2�2\n2�3\n←←\nManagement's Review\nSustainability Statement\nFinancial Statements \nParent Company Financial Statements\nAdditional Information\n72"
+        },
+        {
+          "page": 48,
+          "text": "Notes\nBasis of preparation\nOperating assets and liabilities\nOther disclosures\n1�1 \n General accounting policies  ��������������������������������������  49\n3�1  Property, plant and equipment  ���������������������������������  55\n5�1  Fees to independent auditor ��������������������������������������  67\n1�2 \n New and amended IFRS Accounting Standards  ����  50\n3�2 \nInventories  ���������������������������������������������������������������������  57\n5�2 \n Remuneration of Group Management  ���������������������  67\n1�3 \n Significant accounting estimates  \n3�3  Trade receivables  ���������������������������������������������������������  57\n5�3 \n Contingent liabilities and other obligations  �����������  68\nand judgements  ������������������������������������������������������������  50\n3�4  Other debt  ����������������������������������������������������������������������  59\n5�4  Related parties  ��������������������������������������������������������������  68\n3�5  Deferred income  �����������������������������������������������������������  59\n5�5  Acquisition of businesses  �������������������������������������������  70\nOperating Profit\n2�1  Revenue  ������������������������"
+        },
+        {
+          "page": 54,
+          "text": "2�4\nTax (continued)\n(mDKK)\nDeferred tax at 1 January, net\nRecognised in profit or loss\nRecognised in comprehensive income\nImpact of change in tax rates\nForeign exchange adjustments\nDeferred tax at 31 December, net\nRecognised as follows: \nDeferred tax assets\nDeferred tax liabilities\nRelated as follows:\nNon-current assets\nInventories\nReceivables\nProvisions\nOther liabilities\nTax loss carry-forwards\n2025\n2024\n1,081\n926\n(27)\n(95)\n6\n(61)\n904\n1,063\n(159)\n904\n92\n76\n(9)\n(4)\n1,081\n1,211\n(130)\n1,081\n(449)\n(214)\n356\n88\n282\n610\n17\n904\n347\n123\n142\n674\n9\n1,081\nof the amount required to settle the obligation \nDeferred tax\nand recognised in deferred tax or income tax, \nDeferred tax assets and deferred tax liabilities are \ndepending on the tax position�\nmeasured according to the temporary difference \nTax assets arising from tax loss carry-forwards \napproach�\nare capitalised based on an assessment of \nDeferred tax is measured according to income \nwhether they can be utilised in the future� \ntax rules and the tax rates expected to be in force \nDeferred tax assets not recognised of 111 mDKK \nThe deferred taxes are recognised in the \nrelate to tax losses where there is uncertainty \nStatement of Profit o"
+        },
+        {
+          "page": 75,
+          "text": "Notes\nBasis of preparation\nStatement of Financial Position \n1�1 \n Basis of preparation ����������������������������������������������������������  76\n3�1  Property, plant and equipment ��������������������������������������  78\n3�2 \nInvestments in subsidiaries ���������������������������������������������  78\n3�3  Deferred tax ������������������������������������������������������������������������  79\n3�4  Share capital �����������������������������������������������������������������������  79\nStatement of Profit or Loss\n2�1  Employee costs �����������������������������������������������������������������  76\nOther disclosures\n2�2  Financial items �������������������������������������������������������������������  77\n4�1 \n Contingent liabilities and other obligations ���������������  80\n2�3 \nIncome tax expenses  �������������������������������������������������������  77\n4�2  Related parties �������������������������������������������������������������������  80\n4�3  Proposed distribution of net profit  �������������������������������  80\n←←\nManagement's Review\nSustainability Statement\nFinancial Statements \nParent Company Financial Statements\nAdditional Information\n75"
+        },
+        {
+          "page": 43,
+          "text": "Financial \nStatements\n  Consolidated Financial Statements\n→   Statement of Profit or Loss \n→   Statement of Comprehensive Income\n→   Statement of Financial Position \n→   Statement of Changes in Equity \n→   Statement of Cash Flow\n→   Notes\n   Parent Company Financial Statements\n→   Statement of Profit or Loss\n→   Statement of Financial Position\n→   Statement of Changes in Equity \n→   Notes\n←←\nManagement's Review\nSustainability Statement\nFinancial Statements\nAdditional Information\n43"
+        }
+      ],
+      "review": "pending",
+      "corrected_value": null
+    },
+    {
+      "key": "net_profit",
+      "label": "Net profit",
+      "extraction": {
+        "reasoning": "The Statement of Profit or Loss for the Parent Company provides the Net profit for the fiscal period 1 January – 31 December. For the latest reporting year (2025), the net profit is 16,710 mDKK. The passage does not specify if this is attributable to shareholders.",
+        "found": true,
+        "value_text": "16,710 mDKK for the period 1 January – 31 December 2025",
+        "numeric_value": 16710.0,
+        "unit": "mDKK",
+        "currency": "DKK",
+        "period": "1 January – 31 December 2025",
+        "evidence_quote": "Net profit\nNote\n2025\n2024\n16,710\n13,721",
+        "page": 72,
+        "ambiguous": false,
+        "conflicting": false
+      },
+      "classification": {
+        "subcategory": "income_statement",
+        "rationale": "Net profit is a fundamental line item representing the bottom line of the income statement (Statement of Profit or Loss)."
+      },
+      "normalized_value": 16710000000.0,
+      "normalized_unit": "DKK",
+      "status": "flag",
+      "flag_reasons": [
+        "Quote not found verbatim in the source (possible hallucination)"
+      ],
+      "passages": [
+        {
+          "page": 72,
+          "text": "Parent Company  \nFinancial \nStatements \n→  Statement of Profit or Loss\n→  Statement of Financial Position\n→  Statement of Changes in Equity\n→  Notes \nStatement of Profit or Loss\n1 January – 31 December\n(mDKK)\nRevenue\nGross profit\nAdministrative expenses\nOperating profit\nNet profit from subsidiaries\nFinancial income\nFinancial expenses\nProfit before tax\nIncome tax expenses\nNet profit\nNote\n2025\n2024\n628\n628\n(386)\n242\n649\n649\n(442)\n207\n16,518\n13,512\n111\n(62)\n218\n(106)\n16,809\n13,831\n(99)\n16,710\n(110)\n13,721\n3�2\n2�2\n2�2\n2�3\n←←\nManagement's Review\nSustainability Statement\nFinancial Statements \nParent Company Financial Statements\nAdditional Information\n72"
+        },
+        {
+          "page": 43,
+          "text": "Financial \nStatements\n  Consolidated Financial Statements\n→   Statement of Profit or Loss \n→   Statement of Comprehensive Income\n→   Statement of Financial Position \n→   Statement of Changes in Equity \n→   Statement of Cash Flow\n→   Notes\n   Parent Company Financial Statements\n→   Statement of Profit or Loss\n→   Statement of Financial Position\n→   Statement of Changes in Equity \n→   Notes\n←←\nManagement's Review\nSustainability Statement\nFinancial Statements\nAdditional Information\n43"
+        },
+        {
+          "page": 75,
+          "text": "bution of net profit  �������������������������������  80\n←←\nManagement's Review\nSustainability Statement\nFinancial Statements \nParent Company Financial Statements\nAdditional Information\n75"
+        },
+        {
+          "page": 75,
+          "text": "Notes\nBasis of preparation\nStatement of Financial Position \n1�1 \n Basis of preparation ����������������������������������������������������������  76\n3�1  Property, plant and equipment ��������������������������������������  78\n3�2 \nInvestments in subsidiaries ���������������������������������������������  78\n3�3  Deferred tax ������������������������������������������������������������������������  79\n3�4  Share capital �����������������������������������������������������������������������  79\nStatement of Profit or Loss\n2�1  Employee costs �����������������������������������������������������������������  76\nOther disclosures\n2�2  Financial items �������������������������������������������������������������������  77\n4�1 \n Contingent liabilities and other obligations ���������������  80\n2�3 \nIncome tax expenses  �������������������������������������������������������  77\n4�2  Related parties �������������������������������������������������������������������  80\n4�3  Proposed distribution of net profit  �������������������������������  80\n←←\nManagement's Review\nSustainability Statement\nFinancial Statements \nParent Company Financial Statements\nAdditional Information\n75"
+        },
+        {
+          "page": 48,
+          "text": "Notes\nBasis of preparation\nOperating assets and liabilities\nOther disclosures\n1�1 \n General accounting policies  ��������������������������������������  49\n3�1  Property, plant and equipment  ���������������������������������  55\n5�1  Fees to independent auditor ��������������������������������������  67\n1�2 \n New and amended IFRS Accounting Standards  ����  50\n3�2 \nInventories  ���������������������������������������������������������������������  57\n5�2 \n Remuneration of Group Management  ���������������������  67\n1�3 \n Significant accounting estimates  \n3�3  Trade receivables  ���������������������������������������������������������  57\n5�3 \n Contingent liabilities and other obligations  �����������  68\nand judgements  ������������������������������������������������������������  50\n3�4  Other debt  ����������������������������������������������������������������������  59\n5�4  Related parties  ��������������������������������������������������������������  68\n3�5  Deferred income  �����������������������������������������������������������  59\n5�5  Acquisition of businesses  �������������������������������������������  70\nOperating Profit\n2�1  Revenue  ������������������������"
+        }
+      ],
+      "review": "pending",
+      "corrected_value": null
+    },
+    {
+      "key": "total_assets",
+      "label": "Total assets",
+      "extraction": {
+        "reasoning": "The user wants to extract 'Total assets' with currency, unit, and date. Looking at the Statement of Financial Position on page 45, 'Total assets' is listed for the year 2025 as 79,360 mDKK and for 2024 as 68,691 mDKK. Following the rule to prefer the latest reporting year, I will extract the 2025 value.",
+        "found": true,
+        "value_text": null,
+        "numeric_value": 79360.0,
+        "unit": "mDKK",
+        "currency": "DKK",
+        "period": "31 December 2025",
+        "evidence_quote": "Total assets\n79,360\n68,691",
+        "page": 45,
+        "ambiguous": false,
+        "conflicting": false
+      },
+      "classification": {
+        "subcategory": "balance_sheet",
+        "rationale": "The item 'Total assets' is a fundamental component of the balance sheet (Statement of Financial Position), representing the company's resources at a specific point in time."
+      },
+      "normalized_value": 79360000000.0,
+      "normalized_unit": "DKK",
+      "status": "flag",
+      "flag_reasons": [
+        "Quote not found verbatim in the source (possible hallucination)"
+      ],
+      "passages": [
+        {
+          "page": 45,
+          "text": "Statement of Financial Position\nat 31 December\n(mDKK)\nNote\n2025\n2024\n(mDKK)\nNote\n2025\n2024\nIntangible assets\nProperty, plant and equipment\nRight-of-use assets\nPrepayments\nOther receivables\nDeferred tax assets\nTotal non-current assets\nInventories\nTrade receivables\nReceivables from related parties\nPrepayments\nOther receivables\nIncome tax receivables\nLoans to related parties\nCash\nTotal current assets\nTotal assets\n3�1\n4�3\n2�4\n3�2\n3�3\n5�4\n5�4\n919\n37,470\n8,032\n262\n119\n1,063\n47,865\n6,349\n11,602\n423\n797\n2,561\n234\n8,480\n1,049\n735\n31,104\n6,385\n162\n105\n1,211\n39,702\n6,052\n10,834\n211\n746\n2,205\n217\n8,152\n572\nShare capital\nHedging reserve\nCurrency translation reserve\nRetained earnings\nTotal equity\nLease liabilities\nDeferred tax liabilities\nProvisions\nDeferred income\nOther debt\nTotal non-current liabilities\nBorrowings\nLease liabilities\nTrade payables\n31,495\n28,989\nIncome tax liabilities\n79,360\n68,691\nDeferred income\nProvisions\nDebt to related parties\nOther debt\nTotal current liabilities\nTotal liabilities\nTotal equity and liabilities\n4�2\n4�3\n2�4\n3�5\n3�4\n4�3\n3�5\n5�4\n3�4\n20\n147\n(1,053)\n50,221\n49,335\n20\n(217)\n(556)\n42,524\n41,771\n7,118\n5,314\n159\n391\n356\n304\n130\n295\n392\n194\n8,328\n6,325\n-\n952\n118\n965\n7,6"
+        },
+        {
+          "page": 56,
+          "text": "3�1\nProperty, plant and equipment (continued)\nLand,  buildings \nOther  fixtures  \nFixed assets under\nand fittings, tools  \nconstruction  \nand installations\nPlant and machinery\nand equipment\nand  pre payments\nTotal\n(mDKK)\n2024\nCost at 1 January \nAdditions\nDisposals\nTransfers\nForeign exchange adjustments\nCost at 31 December\nDepreciation and impairment losses  \nat 1 January\nDepreciation\nImpairment losses\nDisposals\nForeign exchange adjustments\nDepreciation and impairment losses  \nat 31 December\nCarrying amount at 31 December\n10,975\n957\n(23)\n3,110\n(648)\n14,371\n2,433\n374\n8\n(22)\n(106)\n2,687\n11,684\n13,607\n915\n(367)\n815\n(95)\n14,875\n8,980\n1,137\n20\n(325)\n(69)\n9,743\n5,132\n4,558\n439\n(84)\n149\n(134)\n4,928\n2,256\n405\n10\n(74)\n(26)\n2,571\n2,357\nDepreciation and impairment \nDepreciation is calculated on a straight-line \nbasis to allocate the cost of each asset to its \nresidual value� Property, plant and equipment \nis tested for impairment when indications of \nimpairment exist� Management performs an \nannual assessment of the assets' future use e�g�, \nin relation to changes in building, product and \nproduction setup or restructuring� \nLand is not depreciated�\nLeasehold improvement is depreciated accordi"
+        },
+        {
+          "page": 45,
+          "text": "ies\nTotal equity and liabilities\n4�2\n4�3\n2�4\n3�5\n3�4\n4�3\n3�5\n5�4\n3�4\n20\n147\n(1,053)\n50,221\n49,335\n20\n(217)\n(556)\n42,524\n41,771\n7,118\n5,314\n159\n391\n356\n304\n130\n295\n392\n194\n8,328\n6,325\n-\n952\n118\n965\n7,658\n7,362\n717\n220\n1,444\n310\n10,396\n21,697\n561\n51\n1,243\n292\n10,003\n20,595\n30,025\n26,920\n79,360\n68,691\n←←\nManagement's Review\nSustainability Statement\nFinancial Statements \nConsolidated Financial Statement\nAdditional Information\n45"
+        },
+        {
+          "page": 61,
+          "text": "4�3\nLeases\nRight-of-use assets\n(mDKK)\n2025\nCost at 1 January\nAdditions \nRemeasurements\nDisposals\nForeign exchange adjustments\nCost at 31 December\nDepreciation at 1 January\nDepreciation\nDisposals\nForeign exchange adjustments\nDepreciation at 31 December\nCarrying amount at 31 December\nRental of premises\nOther assets\nTotal\n(mDKK)\nRental of premises\nOther assets\nTotal\n9,870\n2,153\n906\n(258)\n(504)\n12,167\n3,831\n1,092\n(241)\n(200)\n4,482\n7,685\n608\n170\n15\n(152)\n6\n647\n262\n162\n(127)\n3\n300\n347\n2024\n10,478\nCost at 1 January\n2,323\n921\n(410)\n(498)\nAdditions \nRemeasurements\nDisposals\nForeign exchange adjustments\n12,814\nCost at 31 December\n4,093\n1,254\n(368)\n(197)\n4,782\nDepreciation at 1 January\nDepreciation\nDisposals\nForeign exchange adjustments\nDepreciation at 31 December\n8,032\nCarrying amount at 31 December\n7,820\n1,344\n680\n(117)\n143\n9,870\n2,889\n1,007\n(101)\n36\n3,831\n6,039\n544\n228\n8\n(164)\n(8)\n608\n259\n124\n(117)\n(4)\n262\n346\n8,364\n1,572\n688\n(281)\n135\n10,478\n3,148\n1,131\n(218)\n32\n4,093\n6,385\n→\n←←\nManagement's Review\nSustainability Statement\nFinancial Statements \nConsolidated Financial Statement\nAdditional Information\n61"
+        },
+        {
+          "page": 55,
+          "text": "3�1\nProperty, plant and equipment\n(mDKK)\n2025\nCost at 1 January \nAdditions\nDisposals\nTransfers\nForeign exchange adjustments\nCost at 31 December\nDepreciation and impairment losses  \nat 1 January\nDepreciation\nImpairment losses\nDisposals\nForeign exchange adjustments\nDepreciation and impairment losses  \nat 31 December\nCarrying amount at 31 December\nLand,  buildings and \nOther  fixtures and \nFixed assets under\nfittings, tools and \nconstruction  \ninstallations\nPlant and machinery\nequipment\nand  pre payments\nTotal\n14,371\n824\n(45)\n3,739\n106\n18,995\n2,687\n521\n-\n(30)\n31\n3,209\n15,786\n14,875\n1,323\n(482)\n1,698\n70\n17,484\n9,743\n1,034\n18\n(426)\n66\n10,435\n7,049\n4,928\n498\n(136)\n252\n(106)\n5,436\n2,571\n389\n25\n(129)\n(78)\n2,778\n2,658\n11,931\n6,358\n-\n(5,689)\n(623)\n11,977\n-\n-\n-\n-\n-\n-\n46,105\n9,003\n(663)\n-\n(553)\n53,892\n15,001\n1,944\n43\n(585)\n19\n16,422\n11,977\n37,470\n→\n§  Accounting policies\nLand, buildings and installations comprise mainly \nfactories, warehouses and offices� Plant and \nmachinery is mainly moulds, moulding machines, \nprocessing and packing equipment, whilst other \nfixtures, fittings, tools and equipment mainly \ncomprise high bay warehouse equipment, \nleasehold improvements, measuring and testing \n"
+        }
+      ],
+      "review": "pending",
+      "corrected_value": null
+    },
+    {
+      "key": "equity",
+      "label": "Equity",
+      "extraction": {
+        "reasoning": "The user wants to extract the 'Total equity' at the balance sheet date. Looking at the 'Statement of Financial Position' on page 45, the 'Total equity' for the latest reporting year (2025) is explicitly listed as 50,221 mDKK. The currency is mDKK and the date is 31 December 2025.",
+        "found": true,
+        "value_text": null,
+        "numeric_value": 50221.0,
+        "unit": "mDKK",
+        "currency": "DKK",
+        "period": "31 December 2025",
+        "evidence_quote": "Total equity\n50,221",
+        "page": 45,
+        "ambiguous": false,
+        "conflicting": false
+      },
+      "classification": {
+        "subcategory": "balance_sheet",
+        "rationale": "The item 'Equity' (specifically 'Total equity') is a fundamental component of the Statement of Financial Position, which represents the company's assets, liabilities, and equity at a specific point in time."
+      },
+      "normalized_value": 50221000000.0,
+      "normalized_unit": "DKK",
+      "status": "flag",
+      "flag_reasons": [
+        "Quote not found verbatim in the source (possible hallucination)"
+      ],
+      "passages": [
+        {
+          "page": 45,
+          "text": "ies\nTotal equity and liabilities\n4�2\n4�3\n2�4\n3�5\n3�4\n4�3\n3�5\n5�4\n3�4\n20\n147\n(1,053)\n50,221\n49,335\n20\n(217)\n(556)\n42,524\n41,771\n7,118\n5,314\n159\n391\n356\n304\n130\n295\n392\n194\n8,328\n6,325\n-\n952\n118\n965\n7,658\n7,362\n717\n220\n1,444\n310\n10,396\n21,697\n561\n51\n1,243\n292\n10,003\n20,595\n30,025\n26,920\n79,360\n68,691\n←←\nManagement's Review\nSustainability Statement\nFinancial Statements \nConsolidated Financial Statement\nAdditional Information\n45"
+        },
+        {
+          "page": 45,
+          "text": "Statement of Financial Position\nat 31 December\n(mDKK)\nNote\n2025\n2024\n(mDKK)\nNote\n2025\n2024\nIntangible assets\nProperty, plant and equipment\nRight-of-use assets\nPrepayments\nOther receivables\nDeferred tax assets\nTotal non-current assets\nInventories\nTrade receivables\nReceivables from related parties\nPrepayments\nOther receivables\nIncome tax receivables\nLoans to related parties\nCash\nTotal current assets\nTotal assets\n3�1\n4�3\n2�4\n3�2\n3�3\n5�4\n5�4\n919\n37,470\n8,032\n262\n119\n1,063\n47,865\n6,349\n11,602\n423\n797\n2,561\n234\n8,480\n1,049\n735\n31,104\n6,385\n162\n105\n1,211\n39,702\n6,052\n10,834\n211\n746\n2,205\n217\n8,152\n572\nShare capital\nHedging reserve\nCurrency translation reserve\nRetained earnings\nTotal equity\nLease liabilities\nDeferred tax liabilities\nProvisions\nDeferred income\nOther debt\nTotal non-current liabilities\nBorrowings\nLease liabilities\nTrade payables\n31,495\n28,989\nIncome tax liabilities\n79,360\n68,691\nDeferred income\nProvisions\nDebt to related parties\nOther debt\nTotal current liabilities\nTotal liabilities\nTotal equity and liabilities\n4�2\n4�3\n2�4\n3�5\n3�4\n4�3\n3�5\n5�4\n3�4\n20\n147\n(1,053)\n50,221\n49,335\n20\n(217)\n(556)\n42,524\n41,771\n7,118\n5,314\n159\n391\n356\n304\n130\n295\n392\n194\n8,328\n6,325\n-\n952\n118\n965\n7,6"
+        },
+        {
+          "page": 46,
+          "text": "Statement of Changes in Equity\nat 31 December\n(mDKK)\n2025\nEquity at 1 January\nNet profit\nComprehensive income\nDividend paid to shareholders\nEquity at 31 December\n2024\nEquity at 1 January\nNet profit\nComprehensive income\nDividend paid to shareholders\nEquity at 31 December\nShare capital\nHedging reserve\ntranslation reserve\nRetained earnings\nTotal equity\nCurrency  \n20\n-\n-\n-\n20\n20\n-\n-\n-\n20\n(217)\n-\n364\n-\n147\n54\n-\n(271)\n-\n(217)\n(556)\n-\n(497)\n-\n(1,053)\n(144)\n-\n(412)\n-\n(556)\n42,524\n16,710\n(13)\n(9,000)\n50,221\n37,732\n13,792\n-\n(9,000)\n42,524\n41,771\n16,710\n(146)\n(9,000)\n49,335\n37,662\n13,792\n(683)\n(9,000)\n41,771\n§  Accounting policies\nHedging reserve\nThe hedging reserve consists of the effective \nportion of gains and losses on hedging \ninstruments designated as cash flow hedges�\nCurrency translation reserve\nThe currency translation reserve consists of \nforeign exchange rate differences that occur \nwhen translating the foreign subsidiaries' financial \nstatements from their functional currency into \nthe LEGO Group's presentation currency� On \ndisposal of the net investment, the currency \ntranslation reserve of that foreign subsidiary \nis recognised in the Statement of Profit or Loss� \n←←\nManagement"
+        },
+        {
+          "page": 74,
+          "text": "Statement of Changes in Equity\nat 31 December\n(mDKK)\n2025\nEquity at 1 January\nDividend paid to shareholders\nNet profit\nCurrency translation adjustments\nItems recognised on equity in subsidiaries\nEquity at 31 December\n2024\nEquity at 1 January\nDividend paid to shareholders\nNet profit\nCurrency translation adjustments\nItems recognised on equity in subsidiaries\nEquity at 31 December\n Share capital \nEquity method reserve\nRetained earnings\nProposed dividend\nTotal equity\n20\n-\n-\n-\n-\n20\n20\n-\n-\n-\n-\n20\n12,139\n-\n14,407\n(497)\n351\n26,400\n9,903\n-\n2,919\n(412)\n(271)\n12,139\n20,226\n-\n(5,697)\n-\n-\n14,529\n18,424\n-\n1,802\n-\n-\n20,226\n9,000\n(9,000)\n8,000\n-\n-\n8,000\n9,000\n(9,000)\n9,000\n-\n-\n9,000\n41,385\n(9,000)\n16,710\n(497)\n351\n48,949\n37,347\n(9,000)\n13,721\n(412)\n(271)\n41,385\n←←\nManagement's Review\nSustainability Statement\nFinancial Statements \nParent Company Financial Statements\nAdditional Information\n74"
+        },
+        {
+          "page": 6,
+          "text": "3\n14\n68�3\n25�2\n18�6\n34�7\n52�0\n60�8\n2\n3\n68�1\n26�0\n19�9\n36�8\n57�1\n64�0\n17\n11\n68�8\n27�7\n21�3\n44�0\n77�8\n60�8\n27\n 28 \n 69�6 \n 30�8 \n 24�0 \n 50�4 \n 94�0 \n 60�7 \nCash flow from operating activities\n19,931\n19,150\n15,397\n15,304\n 16,048 \nEquity ratio\nPurchase of property, plant, \nequipment and intangible assets\nFree cash flow\nFree cash flow, adjusted\n(9,190)\n(8,960)\n(8,466)\n(5,976)\n (3,159)\nDefinitions of Financial ratios are disclosed in note 1.1� Parentheses denote negative figures�\n10,783\n9,649\n10,193\n9,135\n6,934\n5,578\n9,332\n8,464\n 12,892 \n12,195\n←\nManagement's Review\nFinancial Highlights\nSustainability Statement\nFinancial Statements \nAdditional Information\n6"
+        }
+      ],
+      "review": "pending",
+      "corrected_value": null
+    },
+    {
+      "key": "total_liabilities",
+      "label": "Total liabilities",
+      "extraction": {
+        "reasoning": "The user wants the Total liabilities at the balance sheet date. I found two different 'Total liabilities' values in the provided passages: one in the Consolidated Financial Statement (Page 45) for 2025 and one in the Parent Company Financial Statements (Page 73) for 2025. Since the prompt does not specify which statement to use, and both are valid 'Total liabilities' from different perspectives (Consolidated vs Parent), this is ambiguous.",
+        "found": false,
+        "value_text": null,
+        "numeric_value": null,
+        "unit": null,
+        "currency": null,
+        "period": null,
+        "evidence_quote": "Total liabilities\n79,360\n68,691",
+        "page": 45,
+        "ambiguous": true,
+        "conflicting": false
+      },
+      "classification": {
+        "subcategory": "balance_sheet",
+        "rationale": "The item 'Total liabilities' is a fundamental component of the balance sheet, representing the company's total financial obligations at a specific point in time."
+      },
+      "normalized_value": null,
+      "normalized_unit": null,
+      "status": "flag",
+      "flag_reasons": [
+        "Not found in the retrieved passages"
+      ],
+      "passages": [
+        {
+          "page": 45,
+          "text": "ies\nTotal equity and liabilities\n4�2\n4�3\n2�4\n3�5\n3�4\n4�3\n3�5\n5�4\n3�4\n20\n147\n(1,053)\n50,221\n49,335\n20\n(217)\n(556)\n42,524\n41,771\n7,118\n5,314\n159\n391\n356\n304\n130\n295\n392\n194\n8,328\n6,325\n-\n952\n118\n965\n7,658\n7,362\n717\n220\n1,444\n310\n10,396\n21,697\n561\n51\n1,243\n292\n10,003\n20,595\n30,025\n26,920\n79,360\n68,691\n←←\nManagement's Review\nSustainability Statement\nFinancial Statements \nConsolidated Financial Statement\nAdditional Information\n45"
+        },
+        {
+          "page": 45,
+          "text": "Statement of Financial Position\nat 31 December\n(mDKK)\nNote\n2025\n2024\n(mDKK)\nNote\n2025\n2024\nIntangible assets\nProperty, plant and equipment\nRight-of-use assets\nPrepayments\nOther receivables\nDeferred tax assets\nTotal non-current assets\nInventories\nTrade receivables\nReceivables from related parties\nPrepayments\nOther receivables\nIncome tax receivables\nLoans to related parties\nCash\nTotal current assets\nTotal assets\n3�1\n4�3\n2�4\n3�2\n3�3\n5�4\n5�4\n919\n37,470\n8,032\n262\n119\n1,063\n47,865\n6,349\n11,602\n423\n797\n2,561\n234\n8,480\n1,049\n735\n31,104\n6,385\n162\n105\n1,211\n39,702\n6,052\n10,834\n211\n746\n2,205\n217\n8,152\n572\nShare capital\nHedging reserve\nCurrency translation reserve\nRetained earnings\nTotal equity\nLease liabilities\nDeferred tax liabilities\nProvisions\nDeferred income\nOther debt\nTotal non-current liabilities\nBorrowings\nLease liabilities\nTrade payables\n31,495\n28,989\nIncome tax liabilities\n79,360\n68,691\nDeferred income\nProvisions\nDebt to related parties\nOther debt\nTotal current liabilities\nTotal liabilities\nTotal equity and liabilities\n4�2\n4�3\n2�4\n3�5\n3�4\n4�3\n3�5\n5�4\n3�4\n20\n147\n(1,053)\n50,221\n49,335\n20\n(217)\n(556)\n42,524\n41,771\n7,118\n5,314\n159\n391\n356\n304\n130\n295\n392\n194\n8,328\n6,325\n-\n952\n118\n965\n7,6"
+        },
+        {
+          "page": 48,
+          "text": "Notes\nBasis of preparation\nOperating assets and liabilities\nOther disclosures\n1�1 \n General accounting policies  ��������������������������������������  49\n3�1  Property, plant and equipment  ���������������������������������  55\n5�1  Fees to independent auditor ��������������������������������������  67\n1�2 \n New and amended IFRS Accounting Standards  ����  50\n3�2 \nInventories  ���������������������������������������������������������������������  57\n5�2 \n Remuneration of Group Management  ���������������������  67\n1�3 \n Significant accounting estimates  \n3�3  Trade receivables  ���������������������������������������������������������  57\n5�3 \n Contingent liabilities and other obligations  �����������  68\nand judgements  ������������������������������������������������������������  50\n3�4  Other debt  ����������������������������������������������������������������������  59\n5�4  Related parties  ��������������������������������������������������������������  68\n3�5  Deferred income  �����������������������������������������������������������  59\n5�5  Acquisition of businesses  �������������������������������������������  70\nOperating Profit\n2�1  Revenue  ������������������������"
+        },
+        {
+          "page": 47,
+          "text": "783\n10,193\nRepayments of borrowings\nPayments of lease liabilities\nRepayments from related parties\nPayments to related parties\nDividend paid to shareholders\nCash flow used in financing activities\nNet cash flow\nCash at 1 January\nNet cash flow\nForeign exchange adjustments\nCash at 31 December\n4�3\n5�4\n5�4\n4�2\n(106)\n(1,134)\n17,473\n(17,801)\n(9,000)\n(10,568)\n215\n572\n215\n262\n1,049\n-\n(1,058)\n17,274\n(17,849)\n(9,000)\n(10,633)\n(440)\n1,249\n(440)\n(237)\n572\n(mDKK)\nFree cash flow\nPayments of lease liabilities\nFree cash flow, adjusted\n2025\n2024\n10,783\n(1,134)\n9,649\n10,193\n(1,058)\n9,135\n←←\nManagement's Review\nSustainability Statement\nFinancial Statements \nConsolidated Financial Statement\nAdditional Information\n47"
+        },
+        {
+          "page": 73,
+          "text": "Statement of Financial Position\nat 31 December\n(mDKK)\nNote\n2025\n2024\n(mDKK)\nNote\n2025\n2024\nProperty, plant and equipment\nInvestments in subsidiaries\nDeferred tax assets\nReceivables from subsidiaries\nTotal non-current assets\nReceivables from subsidiaries\nReceivables from related parties\nOther receivables\nTotal current assets\nTotal assets\n3�1\n3�2\n3�3\n4\n5\nShare capital\n48,260\n40,578\nEquity method reserve\n59\n155\n51\n122\nRetained earnings\nProposed dividend\n48,478\n40,756\nTotal equity\n1,034\n1,171\nOther debt\n8\n10\n8\n1\nTotal non-current liabilities\n1,052\n1,180\nTrade payables\n49,530\n41,936\nDebt to subsidiaries\nIncome tax liabilities\nOther debt\nTotal current liabilities\nTotal liabilities\n3�4\n20\n26,400\n14,529\n8,000\n48,949\n20\n12,139\n20,226\n9,000\n41,385\n269\n269\n18\n94\n1\n199\n312\n581\n195\n195\n22\n103\n20\n211\n356\n551\nTotal equity and liabilities\n49,530\n41,936\n←←\nManagement's Review\nSustainability Statement\nFinancial Statements \nParent Company Financial Statements\nAdditional Information\n73"
+        }
+      ],
+      "review": "pending",
+      "corrected_value": null
+    },
+    {
+      "key": "cash",
+      "label": "Cash and cash equivalents",
+      "extraction": {
+        "reasoning": "The user wants to extract 'Cash and cash equivalents' at the balance sheet date. Looking at the Statement of Financial Position (Page 45), there is a line item 'Cash' for the year 2025 and 2024. The values are 8,480 mDKK for 2025 and 735 mDKK for 2024. The Statement of Cash Flow (Page 47) also provides 'Cash at 31 December' which matches these values (17,274 for 2025 and 1,249 for 2024 - wait, let me re-check). \n\nRe-checking Page 45: \nCash 2025: 8,480 (mDKK)\nCash 2024: 735 (mDKK)\n\nRe-checking Page 47 (Statement of Cash Flow):\nCash at 31 December 2025: 17,274 (mDKK)\nCash at 31 December 2024: 1,249 (mDKK)\n\nThere is a contradiction between the 'Cash' line in the Statement of Financial Position and the 'Cash at 31 December' line in the Statement of Cash Flow. However, the 'Cash' line in the Statement of Financial Position is the standard location for the balance sheet date value. I will flag this as conflicting.",
+        "found": true,
+        "value_text": null,
+        "numeric_value": null,
+        "unit": "mDKK",
+        "currency": "DKK",
+        "period": "31 December 2025",
+        "evidence_quote": "Cash\n8,480\n735",
+        "page": 45,
+        "ambiguous": false,
+        "conflicting": true
+      },
+      "classification": {
+        "subcategory": "balance_sheet",
+        "rationale": "The item 'Cash and cash equivalents' (referred to as 'Cash' in the evidence) represents an asset held at a specific point in time, which is a fundamental component of the balance sheet (Statement of Financial Position)."
+      },
+      "normalized_value": null,
+      "normalized_unit": null,
+      "status": "flag",
+      "flag_reasons": [
+        "Conflicting values in the report",
+        "Quote not found verbatim in the source (possible hallucination)",
+        "Missing numeric value"
+      ],
+      "passages": [
+        {
+          "page": 45,
+          "text": "Statement of Financial Position\nat 31 December\n(mDKK)\nNote\n2025\n2024\n(mDKK)\nNote\n2025\n2024\nIntangible assets\nProperty, plant and equipment\nRight-of-use assets\nPrepayments\nOther receivables\nDeferred tax assets\nTotal non-current assets\nInventories\nTrade receivables\nReceivables from related parties\nPrepayments\nOther receivables\nIncome tax receivables\nLoans to related parties\nCash\nTotal current assets\nTotal assets\n3�1\n4�3\n2�4\n3�2\n3�3\n5�4\n5�4\n919\n37,470\n8,032\n262\n119\n1,063\n47,865\n6,349\n11,602\n423\n797\n2,561\n234\n8,480\n1,049\n735\n31,104\n6,385\n162\n105\n1,211\n39,702\n6,052\n10,834\n211\n746\n2,205\n217\n8,152\n572\nShare capital\nHedging reserve\nCurrency translation reserve\nRetained earnings\nTotal equity\nLease liabilities\nDeferred tax liabilities\nProvisions\nDeferred income\nOther debt\nTotal non-current liabilities\nBorrowings\nLease liabilities\nTrade payables\n31,495\n28,989\nIncome tax liabilities\n79,360\n68,691\nDeferred income\nProvisions\nDebt to related parties\nOther debt\nTotal current liabilities\nTotal liabilities\nTotal equity and liabilities\n4�2\n4�3\n2�4\n3�5\n3�4\n4�3\n3�5\n5�4\n3�4\n20\n147\n(1,053)\n50,221\n49,335\n20\n(217)\n(556)\n42,524\n41,771\n7,118\n5,314\n159\n391\n356\n304\n130\n295\n392\n194\n8,328\n6,325\n-\n952\n118\n965\n7,6"
+        },
+        {
+          "page": 47,
+          "text": "783\n10,193\nRepayments of borrowings\nPayments of lease liabilities\nRepayments from related parties\nPayments to related parties\nDividend paid to shareholders\nCash flow used in financing activities\nNet cash flow\nCash at 1 January\nNet cash flow\nForeign exchange adjustments\nCash at 31 December\n4�3\n5�4\n5�4\n4�2\n(106)\n(1,134)\n17,473\n(17,801)\n(9,000)\n(10,568)\n215\n572\n215\n262\n1,049\n-\n(1,058)\n17,274\n(17,849)\n(9,000)\n(10,633)\n(440)\n1,249\n(440)\n(237)\n572\n(mDKK)\nFree cash flow\nPayments of lease liabilities\nFree cash flow, adjusted\n2025\n2024\n10,783\n(1,134)\n9,649\n10,193\n(1,058)\n9,135\n←←\nManagement's Review\nSustainability Statement\nFinancial Statements \nConsolidated Financial Statement\nAdditional Information\n47"
+        },
+        {
+          "page": 47,
+          "text": "Statement of Cash Flow\n1 January – 31 December\n(mDKK)\nOperating profit\nDepreciation, amortisation and impairment losses\nOther non-cash items\nChange in working capital\nInterest received\nInterest paid \nIncome tax paid\nCash flow from operating activities\nPurchase of intangible assets\nPurchase of property, plant and equipment \n3�1\nProceeds from sale of property, plant and equipment\nCash flow used in investing activities\nNote\n2025\n2024\n§  Accounting policies \nThe Statement of Cash Flow has been prepared \nusing the indirect method, and shows the \nconsolidated cash flow from operating, investing \nand financing activities for the year and the \nconsolidated cash at the beginning and end of \nthe year� The Statement of Cash Flow cannot be \nderived directly from the Statement of Profit or \nLoss and the Statement of Financial Position�\n22,034\n3,243\n244\n(664)\n182\n(287)\n(4,821)\n19,931\n(187)\n(9,003)\n42\n(9,148)\n18,741\n3,098\n(102)\n1,627\n281\n(216)\n(4,279)\n19,150\n(143)\n(8,817)\n3\n(8,957)\nFree cash flow\n10,783\n10,193\nRepayments of borrowings\nPayments of lease liabilities\nRepayments from related parties\nPayments to related parties\nDividend paid to shareholders\nCash flow used in financing activities\nNet c"
+        },
+        {
+          "page": 49,
+          "text": "ency as follows:\nThe Consolidated Financial Statements of \nPosition and notes have been restated to match \n•  Assets and liabilities for each subsidiary are \nthe LEGO Group have been prepared on a going \nthis year's presentation� The change has no \ntranslated into DKK at the exchange rates at \nconcern basis and in accordance with IFRS \nimpact on total assets�\nthe reporting date�\nAccounting Standards as adopted by the EU \n• \nIncome and expenses for each subsidiary are \nand further requirements in the Danish Financial \nThe adjustments of comparative figures are not \ntranslated into DKK at the exchange rate at \nStatements Act applying to enterprises of \na change in accounting policies�\ntransaction date� An average exchange rate \nreporting class C (large)�\nApplying materiality\nper month is used as equivalent to the extent \nit does not deviate significantly from the \nThe Consolidated Financial Statements are \nNotes and accounting policies within the financial \nactual exchange rate at transaction date�\npresented in Danish kroner (DKK), which is the \nstatements aim to disclose information that \nfunctional currency of the Parent Company� All \nis considered of material importance to the \nFi"
+        },
+        {
+          "page": 6,
+          "text": "3\n14\n68�3\n25�2\n18�6\n34�7\n52�0\n60�8\n2\n3\n68�1\n26�0\n19�9\n36�8\n57�1\n64�0\n17\n11\n68�8\n27�7\n21�3\n44�0\n77�8\n60�8\n27\n 28 \n 69�6 \n 30�8 \n 24�0 \n 50�4 \n 94�0 \n 60�7 \nCash flow from operating activities\n19,931\n19,150\n15,397\n15,304\n 16,048 \nEquity ratio\nPurchase of property, plant, \nequipment and intangible assets\nFree cash flow\nFree cash flow, adjusted\n(9,190)\n(8,960)\n(8,466)\n(5,976)\n (3,159)\nDefinitions of Financial ratios are disclosed in note 1.1� Parentheses denote negative figures�\n10,783\n9,649\n10,193\n9,135\n6,934\n5,578\n9,332\n8,464\n 12,892 \n12,195\n←\nManagement's Review\nFinancial Highlights\nSustainability Statement\nFinancial Statements \nAdditional Information\n6"
+        }
+      ],
+      "review": "pending",
+      "corrected_value": null
+    },
+    {
+      "key": "inventories",
+      "label": "Inventories",
+      "extraction": {
+        "reasoning": "The user wants to extract 'Inventories' at the balance sheet date with currency, unit, and date. Page 45 provides the 'Statement of Financial Position' at 31 December 2025 and 2024. It lists 'Inventories' as 6,349 mDKK for 2025 and 6,052 mDKK for 2024. Page 57 provides a breakdown of inventories (Raw materials, Work in progress, Finished goods) for the same periods. The latest reporting year is 2025.",
+        "found": true,
+        "value_text": "6,349 mDKK at 31 December 2025",
+        "numeric_value": 6349.0,
+        "unit": "mDKK",
+        "currency": "DKK",
+        "period": "31 December 2025",
+        "evidence_quote": "Inventories\n6,349\n6,052",
+        "page": 45,
+        "ambiguous": false,
+        "conflicting": false
+      },
+      "classification": {
+        "subcategory": "balance_sheet",
+        "rationale": "The item 'Inventories' represents an asset held by the company at a specific point in time, which is a fundamental component of the balance sheet (Statement of Financial Position)."
+      },
+      "normalized_value": 6349000000.0,
+      "normalized_unit": "DKK",
+      "status": "flag",
+      "flag_reasons": [
+        "Quote not found verbatim in the source (possible hallucination)"
+      ],
+      "passages": [
+        {
+          "page": 45,
+          "text": "Statement of Financial Position\nat 31 December\n(mDKK)\nNote\n2025\n2024\n(mDKK)\nNote\n2025\n2024\nIntangible assets\nProperty, plant and equipment\nRight-of-use assets\nPrepayments\nOther receivables\nDeferred tax assets\nTotal non-current assets\nInventories\nTrade receivables\nReceivables from related parties\nPrepayments\nOther receivables\nIncome tax receivables\nLoans to related parties\nCash\nTotal current assets\nTotal assets\n3�1\n4�3\n2�4\n3�2\n3�3\n5�4\n5�4\n919\n37,470\n8,032\n262\n119\n1,063\n47,865\n6,349\n11,602\n423\n797\n2,561\n234\n8,480\n1,049\n735\n31,104\n6,385\n162\n105\n1,211\n39,702\n6,052\n10,834\n211\n746\n2,205\n217\n8,152\n572\nShare capital\nHedging reserve\nCurrency translation reserve\nRetained earnings\nTotal equity\nLease liabilities\nDeferred tax liabilities\nProvisions\nDeferred income\nOther debt\nTotal non-current liabilities\nBorrowings\nLease liabilities\nTrade payables\n31,495\n28,989\nIncome tax liabilities\n79,360\n68,691\nDeferred income\nProvisions\nDebt to related parties\nOther debt\nTotal current liabilities\nTotal liabilities\nTotal equity and liabilities\n4�2\n4�3\n2�4\n3�5\n3�4\n4�3\n3�5\n5�4\n3�4\n20\n147\n(1,053)\n50,221\n49,335\n20\n(217)\n(556)\n42,524\n41,771\n7,118\n5,314\n159\n391\n356\n304\n130\n295\n392\n194\n8,328\n6,325\n-\n952\n118\n965\n7,6"
+        },
+        {
+          "page": 56,
+          "text": "3�1\nProperty, plant and equipment (continued)\nLand,  buildings \nOther  fixtures  \nFixed assets under\nand fittings, tools  \nconstruction  \nand installations\nPlant and machinery\nand equipment\nand  pre payments\nTotal\n(mDKK)\n2024\nCost at 1 January \nAdditions\nDisposals\nTransfers\nForeign exchange adjustments\nCost at 31 December\nDepreciation and impairment losses  \nat 1 January\nDepreciation\nImpairment losses\nDisposals\nForeign exchange adjustments\nDepreciation and impairment losses  \nat 31 December\nCarrying amount at 31 December\n10,975\n957\n(23)\n3,110\n(648)\n14,371\n2,433\n374\n8\n(22)\n(106)\n2,687\n11,684\n13,607\n915\n(367)\n815\n(95)\n14,875\n8,980\n1,137\n20\n(325)\n(69)\n9,743\n5,132\n4,558\n439\n(84)\n149\n(134)\n4,928\n2,256\n405\n10\n(74)\n(26)\n2,571\n2,357\nDepreciation and impairment \nDepreciation is calculated on a straight-line \nbasis to allocate the cost of each asset to its \nresidual value� Property, plant and equipment \nis tested for impairment when indications of \nimpairment exist� Management performs an \nannual assessment of the assets' future use e�g�, \nin relation to changes in building, product and \nproduction setup or restructuring� \nLand is not depreciated�\nLeasehold improvement is depreciated accordi"
+        },
+        {
+          "page": 57,
+          "text": "3�2\nInventories\n3�3\nTrade receivables\n(mDKK)\nRaw materials \nWork in progress\nFinished goods\n2025\n2024\n(mDKK)\n696\n2,731\n2,922\n6,349\n720\n2,595\n2,737\n6,052\nTrade receivables, gross\nLoss allowance for bad debts at 1 January\nChange in loss allowance, net\nRealised losses\nConfirmed losses provided for in previous years\nForeign exchange adjustments\n2025\n2024\n12,076\n11,329\n(495)\n(25)\n5\n9\n32\n(494)\n(33)\n22\n13\n (3)\nInventories recognised as an expense amounted \nCost comprises direct materials, direct labour \nto DKK 17,904 million (DKK 14,921 million in 2024)� \nand an appropriate proportion of variable and \nThese are included in production costs in the \nfixed overhead expenditure (indirect production \nStatement of Profit or Loss� \n§  Accounting policies\ncosts), the latter being allocated on the basis of \nnormal production capacity� Costs of purchased \ninventory are determined after deducting rebates \nand discounts� \nLoss allowance for bad debts at 31 December\n(474)\n(495)\nTrade receivables, net\n11,602\n10,834\n→\nInventories are measured at the lower of cost \nAll trade receivables fall due within 12 months� \nThe LEGO Group has no significant trade \nand net realisable value� Cost is accounted for \nN"
+        },
+        {
+          "page": 48,
+          "text": "Notes\nBasis of preparation\nOperating assets and liabilities\nOther disclosures\n1�1 \n General accounting policies  ��������������������������������������  49\n3�1  Property, plant and equipment  ���������������������������������  55\n5�1  Fees to independent auditor ��������������������������������������  67\n1�2 \n New and amended IFRS Accounting Standards  ����  50\n3�2 \nInventories  ���������������������������������������������������������������������  57\n5�2 \n Remuneration of Group Management  ���������������������  67\n1�3 \n Significant accounting estimates  \n3�3  Trade receivables  ���������������������������������������������������������  57\n5�3 \n Contingent liabilities and other obligations  �����������  68\nand judgements  ������������������������������������������������������������  50\n3�4  Other debt  ����������������������������������������������������������������������  59\n5�4  Related parties  ��������������������������������������������������������������  68\n3�5  Deferred income  �����������������������������������������������������������  59\n5�5  Acquisition of businesses  �������������������������������������������  70\nOperating Profit\n2�1  Revenue  ������������������������"
+        },
+        {
+          "page": 49,
+          "text": "ction date�\npresented in Danish kroner (DKK), which is the \nstatements aim to disclose information that \nfunctional currency of the Parent Company� All \nis considered of material importance to the \nFinancial highlights\namounts are rounded to the nearest million DKK�\nstakeholders in a simple and structured way�\nRevenue growth in constant currency is \nThe Consolidated Financial Statements have \nConsolidation practice\nbeen prepared in accordance with the historical \nThe Consolidated Financial Statements comprise \ncalculated as revenue growth adjusted for \nimpacts of exchange rate translation�\ncost convention, with the exception of financial \nthe LEGO A/S (Parent Company) and entities \nFinancial ratios have been calculated in \nassets and financial liabilities, which are \ncontrolled by LEGO A/S, together referred to \naccordance with the guidelines from the \nmeasured at fair value�\nas the LEGO Group�\nCFA Society Denmark�\nThe accounting policies are unchanged from last \nForeign currency translation\nyear, except for new standards or amendments \nas described in note 1.2�\nFunctional currency\nItems included in the financial statements of \neach of the LEGO Group's entities are measured \nFree c"
+        }
+      ],
+      "review": "pending",
+      "corrected_value": null
+    },
+    {
+      "key": "cf_operating",
+      "label": "Operating cash flow",
+      "extraction": {
+        "reasoning": "The user wants the 'Operating cash flow' for the latest reporting year. Looking at the Statement of Cash Flow on page 47, the latest year provided is 2025. The value for 'Cash flow from operating activities' for 2025 is 19,931 mDKK. The currency is mDKK as indicated in the header of the Statement of Cash Flow.",
+        "found": true,
+        "value_text": "19,931 mDKK for the period 1 January – 31 December 2025",
+        "numeric_value": 19931.0,
+        "unit": "mDKK",
+        "currency": "DKK",
+        "period": "1 January – 31 December 2025",
+        "evidence_quote": "Cash flow from operating activities\n\n2025\n\n19,931",
+        "page": 47,
+        "ambiguous": false,
+        "conflicting": false
+      },
+      "classification": {
+        "subcategory": "cash_flow",
+        "rationale": "The item 'Operating cash flow' (identified in the data as 'Cash flow from operating activities') is a fundamental component of the Statement of Cash Flows, representing the cash generated or used by a company's core business operations."
+      },
+      "normalized_value": 19931000000.0,
+      "normalized_unit": "DKK",
+      "status": "flag",
+      "flag_reasons": [
+        "Quote not found verbatim in the source (possible hallucination)"
+      ],
+      "passages": [
+        {
+          "page": 47,
+          "text": "Statement of Cash Flow\n1 January – 31 December\n(mDKK)\nOperating profit\nDepreciation, amortisation and impairment losses\nOther non-cash items\nChange in working capital\nInterest received\nInterest paid \nIncome tax paid\nCash flow from operating activities\nPurchase of intangible assets\nPurchase of property, plant and equipment \n3�1\nProceeds from sale of property, plant and equipment\nCash flow used in investing activities\nNote\n2025\n2024\n§  Accounting policies \nThe Statement of Cash Flow has been prepared \nusing the indirect method, and shows the \nconsolidated cash flow from operating, investing \nand financing activities for the year and the \nconsolidated cash at the beginning and end of \nthe year� The Statement of Cash Flow cannot be \nderived directly from the Statement of Profit or \nLoss and the Statement of Financial Position�\n22,034\n3,243\n244\n(664)\n182\n(287)\n(4,821)\n19,931\n(187)\n(9,003)\n42\n(9,148)\n18,741\n3,098\n(102)\n1,627\n281\n(216)\n(4,279)\n19,150\n(143)\n(8,817)\n3\n(8,957)\nFree cash flow\n10,783\n10,193\nRepayments of borrowings\nPayments of lease liabilities\nRepayments from related parties\nPayments to related parties\nDividend paid to shareholders\nCash flow used in financing activities\nNet c"
+        },
+        {
+          "page": 6,
+          "text": "3\n14\n68�3\n25�2\n18�6\n34�7\n52�0\n60�8\n2\n3\n68�1\n26�0\n19�9\n36�8\n57�1\n64�0\n17\n11\n68�8\n27�7\n21�3\n44�0\n77�8\n60�8\n27\n 28 \n 69�6 \n 30�8 \n 24�0 \n 50�4 \n 94�0 \n 60�7 \nCash flow from operating activities\n19,931\n19,150\n15,397\n15,304\n 16,048 \nEquity ratio\nPurchase of property, plant, \nequipment and intangible assets\nFree cash flow\nFree cash flow, adjusted\n(9,190)\n(8,960)\n(8,466)\n(5,976)\n (3,159)\nDefinitions of Financial ratios are disclosed in note 1.1� Parentheses denote negative figures�\n10,783\n9,649\n10,193\n9,135\n6,934\n5,578\n9,332\n8,464\n 12,892 \n12,195\n←\nManagement's Review\nFinancial Highlights\nSustainability Statement\nFinancial Statements \nAdditional Information\n6"
+        },
+        {
+          "page": 49,
+          "text": "lation\nyear, except for new standards or amendments \nas described in note 1.2�\nFunctional currency\nItems included in the financial statements of \neach of the LEGO Group's entities are measured \nFree cash flow\nCash flow from operating activities -\nCash flow used in investing activities\nFree cash flow, adjusted\nFree cash flow - \nPayment of lease liabilites\nGross margin\nGross profit x 100\nRevenue\nOperating margin\nOperating profit x 100\nRevenue\nNet profit margin\nNet profit x 100\nRevenue\nReturn on equity (ROE)\nNet profit x 100\nAverage equity\nReturn on invested capital (ROIC)\nOperating profit x 100\nAverage invested capital\nEquity ratio\nEquity x 100\nTotal equity and liabilities\n←←\nManagement's Review\nSustainability Statement\nFinancial Statements \nConsolidated Financial Statement\nAdditional Information\n49"
+        },
+        {
+          "page": 47,
+          "text": "783\n10,193\nRepayments of borrowings\nPayments of lease liabilities\nRepayments from related parties\nPayments to related parties\nDividend paid to shareholders\nCash flow used in financing activities\nNet cash flow\nCash at 1 January\nNet cash flow\nForeign exchange adjustments\nCash at 31 December\n4�3\n5�4\n5�4\n4�2\n(106)\n(1,134)\n17,473\n(17,801)\n(9,000)\n(10,568)\n215\n572\n215\n262\n1,049\n-\n(1,058)\n17,274\n(17,849)\n(9,000)\n(10,633)\n(440)\n1,249\n(440)\n(237)\n572\n(mDKK)\nFree cash flow\nPayments of lease liabilities\nFree cash flow, adjusted\n2025\n2024\n10,783\n(1,134)\n9,649\n10,193\n(1,058)\n9,135\n←←\nManagement's Review\nSustainability Statement\nFinancial Statements \nConsolidated Financial Statement\nAdditional Information\n47"
+        },
+        {
+          "page": 48,
+          "text": " �����������������������������������������������������������  59\n5�5  Acquisition of businesses  �������������������������������������������  70\nOperating Profit\n2�1  Revenue  ��������������������������������������������������������������������������  51\n2�2  Expenses by nature  ������������������������������������������������������  52\n4�1  Financial items ���������������������������������������������������������������  60\n2�3  Employee costs �������������������������������������������������������������  53\n4�2  Share capital  ������������������������������������������������������������������  60\n2�4  Tax  ������������������������������������������������������������������������������������  53\n4�3  Leases  �����������������������������������������������������������������������������  61\nCapital structure and financing\n4�4  Financial risks  ����������������������������������������������������������������  63 \n4�5  Derivative financial instruments  �������������������������������  66\n5�6 \n Events occurring after the reporting period  ����������  70\n5�7 \n Group structure��������������������������������������������������������������  71\n←←\nManagement's Review\nSustainability Statement\n"
+        }
+      ],
+      "review": "pending",
+      "corrected_value": null
+    },
+    {
+      "key": "free_cash_flow",
+      "label": "Free cash flow",
+      "extraction": {
+        "reasoning": "The user wants the definition of Free cash flow for the latest reporting year (2025). Looking at Page 49, the company provides a definition for 'Free cash flow' as 'Cash flow from operating activities - Cash flow used in investing activities'. The value for 2025 is found on Page 47 in the Statement of Cash Flow as 10,783 mDKK.",
+        "found": true,
+        "value_text": "Cash flow from operating activities - Cash flow used in investing activities; 10,783 mDKK; 2025",
+        "numeric_value": 10783.0,
+        "unit": "mDKK",
+        "currency": "DKK",
+        "period": "2025",
+        "evidence_quote": "Free cash flow\nCash flow from operating activities -\nCash flow used in investing activities",
+        "page": 49,
+        "ambiguous": false,
+        "conflicting": false
+      },
+      "classification": {
+        "subcategory": "cash_flow",
+        "rationale": "The item 'Free cash flow' is a fundamental metric derived from the statement of cash flows, representing the cash generated after accounting for capital expenditures."
+      },
+      "normalized_value": 10783000000.0,
+      "normalized_unit": "DKK",
+      "status": "ok",
+      "flag_reasons": [],
+      "passages": [
+        {
+          "page": 47,
+          "text": "Statement of Cash Flow\n1 January – 31 December\n(mDKK)\nOperating profit\nDepreciation, amortisation and impairment losses\nOther non-cash items\nChange in working capital\nInterest received\nInterest paid \nIncome tax paid\nCash flow from operating activities\nPurchase of intangible assets\nPurchase of property, plant and equipment \n3�1\nProceeds from sale of property, plant and equipment\nCash flow used in investing activities\nNote\n2025\n2024\n§  Accounting policies \nThe Statement of Cash Flow has been prepared \nusing the indirect method, and shows the \nconsolidated cash flow from operating, investing \nand financing activities for the year and the \nconsolidated cash at the beginning and end of \nthe year� The Statement of Cash Flow cannot be \nderived directly from the Statement of Profit or \nLoss and the Statement of Financial Position�\n22,034\n3,243\n244\n(664)\n182\n(287)\n(4,821)\n19,931\n(187)\n(9,003)\n42\n(9,148)\n18,741\n3,098\n(102)\n1,627\n281\n(216)\n(4,279)\n19,150\n(143)\n(8,817)\n3\n(8,957)\nFree cash flow\n10,783\n10,193\nRepayments of borrowings\nPayments of lease liabilities\nRepayments from related parties\nPayments to related parties\nDividend paid to shareholders\nCash flow used in financing activities\nNet c"
+        },
+        {
+          "page": 49,
+          "text": "lation\nyear, except for new standards or amendments \nas described in note 1.2�\nFunctional currency\nItems included in the financial statements of \neach of the LEGO Group's entities are measured \nFree cash flow\nCash flow from operating activities -\nCash flow used in investing activities\nFree cash flow, adjusted\nFree cash flow - \nPayment of lease liabilites\nGross margin\nGross profit x 100\nRevenue\nOperating margin\nOperating profit x 100\nRevenue\nNet profit margin\nNet profit x 100\nRevenue\nReturn on equity (ROE)\nNet profit x 100\nAverage equity\nReturn on invested capital (ROIC)\nOperating profit x 100\nAverage invested capital\nEquity ratio\nEquity x 100\nTotal equity and liabilities\n←←\nManagement's Review\nSustainability Statement\nFinancial Statements \nConsolidated Financial Statement\nAdditional Information\n49"
+        },
+        {
+          "page": 6,
+          "text": "3\n14\n68�3\n25�2\n18�6\n34�7\n52�0\n60�8\n2\n3\n68�1\n26�0\n19�9\n36�8\n57�1\n64�0\n17\n11\n68�8\n27�7\n21�3\n44�0\n77�8\n60�8\n27\n 28 \n 69�6 \n 30�8 \n 24�0 \n 50�4 \n 94�0 \n 60�7 \nCash flow from operating activities\n19,931\n19,150\n15,397\n15,304\n 16,048 \nEquity ratio\nPurchase of property, plant, \nequipment and intangible assets\nFree cash flow\nFree cash flow, adjusted\n(9,190)\n(8,960)\n(8,466)\n(5,976)\n (3,159)\nDefinitions of Financial ratios are disclosed in note 1.1� Parentheses denote negative figures�\n10,783\n9,649\n10,193\n9,135\n6,934\n5,578\n9,332\n8,464\n 12,892 \n12,195\n←\nManagement's Review\nFinancial Highlights\nSustainability Statement\nFinancial Statements \nAdditional Information\n6"
+        },
+        {
+          "page": 43,
+          "text": "Financial \nStatements\n  Consolidated Financial Statements\n→   Statement of Profit or Loss \n→   Statement of Comprehensive Income\n→   Statement of Financial Position \n→   Statement of Changes in Equity \n→   Statement of Cash Flow\n→   Notes\n   Parent Company Financial Statements\n→   Statement of Profit or Loss\n→   Statement of Financial Position\n→   Statement of Changes in Equity \n→   Notes\n←←\nManagement's Review\nSustainability Statement\nFinancial Statements\nAdditional Information\n43"
+        },
+        {
+          "page": 47,
+          "text": "783\n10,193\nRepayments of borrowings\nPayments of lease liabilities\nRepayments from related parties\nPayments to related parties\nDividend paid to shareholders\nCash flow used in financing activities\nNet cash flow\nCash at 1 January\nNet cash flow\nForeign exchange adjustments\nCash at 31 December\n4�3\n5�4\n5�4\n4�2\n(106)\n(1,134)\n17,473\n(17,801)\n(9,000)\n(10,568)\n215\n572\n215\n262\n1,049\n-\n(1,058)\n17,274\n(17,849)\n(9,000)\n(10,633)\n(440)\n1,249\n(440)\n(237)\n572\n(mDKK)\nFree cash flow\nPayments of lease liabilities\nFree cash flow, adjusted\n2025\n2024\n10,783\n(1,134)\n9,649\n10,193\n(1,058)\n9,135\n←←\nManagement's Review\nSustainability Statement\nFinancial Statements \nConsolidated Financial Statement\nAdditional Information\n47"
+        }
+      ],
+      "review": "pending",
+      "corrected_value": null
+    },
+    {
+      "key": "capex",
+      "label": "CAPEX",
+      "extraction": {
+        "reasoning": "The user wants CAPEX (Capital expenditure/investments in PPE) for the latest reporting year. The latest year available in the passages is 2025. In the Statement of Cash Flow (Page 47), 'Purchase of property, plant and equipment' for the period 1 January – 31 December 2025 is listed as (9,003) mDKK. Note that the value is presented as a cash outflow (negative).",
+        "found": true,
+        "value_text": "9,003 mDKK for the period 1 January – 31 December 2025",
+        "numeric_value": 9003.0,
+        "unit": "mDKK",
+        "currency": "DKK",
+        "period": "1 January – 31 December 2025",
+        "evidence_quote": "Purchase of property, plant and equipment\n3 1\n2025\n(9,003)",
+        "page": 47,
+        "ambiguous": false,
+        "conflicting": false
+      },
+      "classification": {
+        "subcategory": "cash_flow",
+        "rationale": "The item refers to 'Purchase of property, plant and equipment' (CAPEX), which is a standard component of cash outflows in the Statement of Cash Flows."
+      },
+      "normalized_value": 9003000000.0,
+      "normalized_unit": "DKK",
+      "status": "flag",
+      "flag_reasons": [
+        "Quote not found verbatim in the source (possible hallucination)"
+      ],
+      "passages": [
+        {
+          "page": 56,
+          "text": "3�1\nProperty, plant and equipment (continued)\nLand,  buildings \nOther  fixtures  \nFixed assets under\nand fittings, tools  \nconstruction  \nand installations\nPlant and machinery\nand equipment\nand  pre payments\nTotal\n(mDKK)\n2024\nCost at 1 January \nAdditions\nDisposals\nTransfers\nForeign exchange adjustments\nCost at 31 December\nDepreciation and impairment losses  \nat 1 January\nDepreciation\nImpairment losses\nDisposals\nForeign exchange adjustments\nDepreciation and impairment losses  \nat 31 December\nCarrying amount at 31 December\n10,975\n957\n(23)\n3,110\n(648)\n14,371\n2,433\n374\n8\n(22)\n(106)\n2,687\n11,684\n13,607\n915\n(367)\n815\n(95)\n14,875\n8,980\n1,137\n20\n(325)\n(69)\n9,743\n5,132\n4,558\n439\n(84)\n149\n(134)\n4,928\n2,256\n405\n10\n(74)\n(26)\n2,571\n2,357\nDepreciation and impairment \nDepreciation is calculated on a straight-line \nbasis to allocate the cost of each asset to its \nresidual value� Property, plant and equipment \nis tested for impairment when indications of \nimpairment exist� Management performs an \nannual assessment of the assets' future use e�g�, \nin relation to changes in building, product and \nproduction setup or restructuring� \nLand is not depreciated�\nLeasehold improvement is depreciated accordi"
+        },
+        {
+          "page": 47,
+          "text": "Statement of Cash Flow\n1 January – 31 December\n(mDKK)\nOperating profit\nDepreciation, amortisation and impairment losses\nOther non-cash items\nChange in working capital\nInterest received\nInterest paid \nIncome tax paid\nCash flow from operating activities\nPurchase of intangible assets\nPurchase of property, plant and equipment \n3�1\nProceeds from sale of property, plant and equipment\nCash flow used in investing activities\nNote\n2025\n2024\n§  Accounting policies \nThe Statement of Cash Flow has been prepared \nusing the indirect method, and shows the \nconsolidated cash flow from operating, investing \nand financing activities for the year and the \nconsolidated cash at the beginning and end of \nthe year� The Statement of Cash Flow cannot be \nderived directly from the Statement of Profit or \nLoss and the Statement of Financial Position�\n22,034\n3,243\n244\n(664)\n182\n(287)\n(4,821)\n19,931\n(187)\n(9,003)\n42\n(9,148)\n18,741\n3,098\n(102)\n1,627\n281\n(216)\n(4,279)\n19,150\n(143)\n(8,817)\n3\n(8,957)\nFree cash flow\n10,783\n10,193\nRepayments of borrowings\nPayments of lease liabilities\nRepayments from related parties\nPayments to related parties\nDividend paid to shareholders\nCash flow used in financing activities\nNet c"
+        },
+        {
+          "page": 55,
+          "text": "3�1\nProperty, plant and equipment\n(mDKK)\n2025\nCost at 1 January \nAdditions\nDisposals\nTransfers\nForeign exchange adjustments\nCost at 31 December\nDepreciation and impairment losses  \nat 1 January\nDepreciation\nImpairment losses\nDisposals\nForeign exchange adjustments\nDepreciation and impairment losses  \nat 31 December\nCarrying amount at 31 December\nLand,  buildings and \nOther  fixtures and \nFixed assets under\nfittings, tools and \nconstruction  \ninstallations\nPlant and machinery\nequipment\nand  pre payments\nTotal\n14,371\n824\n(45)\n3,739\n106\n18,995\n2,687\n521\n-\n(30)\n31\n3,209\n15,786\n14,875\n1,323\n(482)\n1,698\n70\n17,484\n9,743\n1,034\n18\n(426)\n66\n10,435\n7,049\n4,928\n498\n(136)\n252\n(106)\n5,436\n2,571\n389\n25\n(129)\n(78)\n2,778\n2,658\n11,931\n6,358\n-\n(5,689)\n(623)\n11,977\n-\n-\n-\n-\n-\n-\n46,105\n9,003\n(663)\n-\n(553)\n53,892\n15,001\n1,944\n43\n(585)\n19\n16,422\n11,977\n37,470\n→\n§  Accounting policies\nLand, buildings and installations comprise mainly \nfactories, warehouses and offices� Plant and \nmachinery is mainly moulds, moulding machines, \nprocessing and packing equipment, whilst other \nfixtures, fittings, tools and equipment mainly \ncomprise high bay warehouse equipment, \nleasehold improvements, measuring and testing \n"
+        },
+        {
+          "page": 55,
+          "text": "lding machines, \nprocessing and packing equipment, whilst other \nfixtures, fittings, tools and equipment mainly \ncomprise high bay warehouse equipment, \nleasehold improvements, measuring and testing \nequipment, furniture and IT hardware�\nProperty, plant and equipment is measured \nat cost, less subsequent depreciation and \nimpairment, except for land, which is measured \nat cost less impairment�\nGovernment grants for investments are offset \nagainst the cost of the assets to which the grants \nrelate, except in circumstances where the asset \nis donated free of charge� In these circumstances \na deferred income is recognised, disclosed in \nnote 3.5�\n←←\nManagement's Review\nSustainability Statement\nFinancial Statements \nConsolidated Financial Statement\nAdditional Information\n55"
+        },
+        {
+          "page": 43,
+          "text": "Financial \nStatements\n  Consolidated Financial Statements\n→   Statement of Profit or Loss \n→   Statement of Comprehensive Income\n→   Statement of Financial Position \n→   Statement of Changes in Equity \n→   Statement of Cash Flow\n→   Notes\n   Parent Company Financial Statements\n→   Statement of Profit or Loss\n→   Statement of Financial Position\n→   Statement of Changes in Equity \n→   Notes\n←←\nManagement's Review\nSustainability Statement\nFinancial Statements\nAdditional Information\n43"
+        }
+      ],
+      "review": "pending",
+      "corrected_value": null
+    },
+    {
+      "key": "revenue_growth",
+      "label": "Revenue growth",
+      "extraction": {
+        "reasoning": "The user wants to extract revenue growth, defined as the percentage change compared to the previous year and the periods compared. The passages provide multiple values for revenue growth: 12% for 2025 vs 2024 (reported as 'Revenue increased 12 percent to DKK 83.5 billion compared to DKK 74.3 billion in 2024'), 14% for 2025 vs 2024 excluding currency, and a 'Revenue growth as reported' table on page 6 showing 12% for 2025. The most complete description of the reported growth is the 12% increase from 2024 to 2025.",
+        "found": true,
+        "value_text": "12 percent (2025 vs 2024)",
+        "numeric_value": 12.0,
+        "unit": "percent",
+        "currency": "DKK",
+        "period": "2025 vs 2024",
+        "evidence_quote": "Revenue increased 12 percent to DKK 83billion compared to DKK 743 billion in 2024",
+        "page": 11,
+        "ambiguous": false,
+        "conflicting": false
+      },
+      "classification": {
+        "subcategory": "growth",
+        "rationale": "The item 'Revenue growth' and the extracted data (12 percent increase from 2025 vs 2024) represent a year-on-year percentage change."
+      },
+      "normalized_value": 12.0,
+      "normalized_unit": "DKK",
+      "status": "flag",
+      "flag_reasons": [
+        "Quote not found verbatim in the source (possible hallucination)"
+      ],
+      "passages": [
+        {
+          "page": 11,
+          "text": "peal from children and adults alike� \nIn 2025, the LEGO Group gained market share \nas it significantly outperformed the toy industry, \nwhich grew with 7 percent vs a slight negative \n+22%\ngrowth last year�\n2021\n2022\n2023 \n2024\n2025 \nGROWTH\n+18%\nOperating Profit \n22.0\nbDKK\nRevenue\nRevenue increased 12 percent to DKK 83�5 \nbillion compared to DKK 74�3 billion in 2024, \nexceeding the projected single-digit growth� \nThis achievement builds on the strong results \nin 2024� Revenue growth, excluding the impact \nof currency, was 14 percent� Primary drivers \nincluded a strong product portfolio, excellent \nretail execution across owned and partner \nchannels, resulting in growth in all market groups \nwith notable performance in Western Europe, \nthe Americas and CEEMEA*� This was further \nsupported by a flexible and resilient global \nsupply chain�\nOperating profit\nOperating profit was DKK 22�0 billion in 2025, \nup 18 percent compared to DKK 18�7 billion \nin 2024� Excluding the impact of currency, \noperating profit grew by 17 percent against 2024� \nThis was driven by record top-line supported \nby production scale efficiencies, and successful \nproductivity initiatives� The operating margin \nincr"
+        },
+        {
+          "page": 11,
+          "text": "\noperating profit grew by 17 percent against 2024� \nThis was driven by record top-line supported \nby production scale efficiencies, and successful \nproductivity initiatives� The operating margin \nincreased from 25�2 percent in 2024 to \n26�4 percent in 2025�\nTax and effective tax rate\nIncome tax expenses amounted to DKK 5�0 billion \ncompared to DKK 4�3 billion in 2024 and the \neffective tax rate was 22�9 percent against 23�6 \npercent in 2024� \nNet profit\nNet profit increased by 21 percent and \nwas impacted by foreign currency losses, \nmainly unrealised, and ended at DKK 16�7 \nbillion in 2025 against DKK 13�8 billion in 2024, \nwhich was above expectations�\n*  Central & Eastern Europe, Middle East and Africa\n←\nManagement's Review\nFinancial Review\nSustainability Statement\nFinancial Statements \nAdditional Information\n11"
+        },
+        {
+          "page": 6,
+          "text": "3\n14\n68�3\n25�2\n18�6\n34�7\n52�0\n60�8\n2\n3\n68�1\n26�0\n19�9\n36�8\n57�1\n64�0\n17\n11\n68�8\n27�7\n21�3\n44�0\n77�8\n60�8\n27\n 28 \n 69�6 \n 30�8 \n 24�0 \n 50�4 \n 94�0 \n 60�7 \nCash flow from operating activities\n19,931\n19,150\n15,397\n15,304\n 16,048 \nEquity ratio\nPurchase of property, plant, \nequipment and intangible assets\nFree cash flow\nFree cash flow, adjusted\n(9,190)\n(8,960)\n(8,466)\n(5,976)\n (3,159)\nDefinitions of Financial ratios are disclosed in note 1.1� Parentheses denote negative figures�\n10,783\n9,649\n10,193\n9,135\n6,934\n5,578\n9,332\n8,464\n 12,892 \n12,195\n←\nManagement's Review\nFinancial Highlights\nSustainability Statement\nFinancial Statements \nAdditional Information\n6"
+        },
+        {
+          "page": 6,
+          "text": "Financial Highlights\n(mDKK)\n2025\n2024\n2023\n2022\n2021\n2025\n2024\n2023\n2022\n2021\nStatement of Profit or Loss\nEmployees\n83,530\n74,325\n65,914\n64,647\n 55,294 \nAverage number (full-time)\n(61,496)\n(55,584)\n(48,806)\n(46,726)\n (38,250)\nHeadcount end of year\n29,112\n33,801\n26,765\n31,282\n25,136\n28,528\n23,775\n27,338\n 20,198 \n 24,484 \nRevenue\nExpenses\nOperating profit\nFinancial items\nProfit before tax\nNet profit\nStatement of Financial Position\nTotal assets\nTotal equity\nTotal liabilities\nStatement of Cash Flow\n22,034\n(347)\n21,687\n16,710\n79,360\n49,335\n30,025\n18,741\n(695)\n18,046\n13,792\n17,108\n(49)\n17,059\n13,109\n17,921\n(245)\n17,676\n13,782\n 17,044 \n (39)\n 17,005 \n 13,285 \nOther financials (%)\nRevenue growth as reported\nRevenue growth in constant currency \n68,691\n41,771\n26,920\n58,856\n37,662\n21,194\n55,192\n33,539\n21,653\n 47,991 \n 29,138 \n 18,853 \nFinancial ratios (%)\nGross margin\nOperating margin \nNet profit margin\nReturn on equity (ROE)\nReturn on invested capital (ROIC)\n12\n14\n67�8\n26�4\n20�0\n36�7\n51�1\n62�2\n13\n14\n68�3\n25�2\n18�6\n34�7\n52�0\n60�8\n2\n3\n68�1\n26�0\n19�9\n36�8\n57�1\n64�0\n17\n11\n68�8\n27�7\n21�3\n44�0\n77�8\n60�8\n27\n 28 \n 69�6 \n 30�8 \n 24�0 \n 50�4 \n 94�0 \n 60�7 \nCash flow from operating activities\n19,931\n19"
+        },
+        {
+          "page": 11,
+          "text": "Financial  \nReview\nGROWTH\n+12%\nRevenue\n83.5\nbDKK\nConsumer Sales\nIn constant currency\nGROWTH\n+16%\n+16%\n+12%\n+4%\n+12%\nThe LEGO Group's main activities are the \ndevelopment, manufacturing, sales and \ndistribution of play experiences, educational \nmaterials, and LEGO branded merchandise \naround the world�\n2025 was an outstanding year for the LEGO \nGroup� The company delivered record top- \nand bottom-line results, balancing creativity with \nhigh productivity, while funding investments in \nsupply chain and increasing significant spending \nin short- and long-term strategic initiatives, \nincluding sustainability and digital technology�\nCommercial momentum and market share\nThe LEGO Group increased its consumer sales \nby 16 percent in 2025, up from 12 percent \nthe previous year� The continued commercial \nsuccess was mainly driven by a strong and \ninnovative product line-up, with about half of its \nproducts being new vs last year� High-performing \nnovelties across all market groups saw strong \nappeal from children and adults alike� \nIn 2025, the LEGO Group gained market share \nas it significantly outperformed the toy industry, \nwhich grew with 7 percent vs a slight negative \n+22%\ngrowth last "
+        }
+      ],
+      "review": "pending",
+      "corrected_value": null
+    },
+    {
+      "key": "gross_margin",
+      "label": "Gross margin",
+      "extraction": {
+        "reasoning": "The user wants the Gross margin in percent for the latest reporting year (2025). Looking at Page 6, there is a table of 'Financial ratios (%)' for various years. For the year 2025, the 'Gross margin' is listed as 67%8 (which appears to be a formatting artifact for 67.8%).",
+        "found": true,
+        "value_text": null,
+        "numeric_value": 67.8,
+        "unit": "percent",
+        "currency": null,
+        "period": "2025",
+        "evidence_quote": "Gross margin\r\n67¾8",
+        "page": 6,
+        "ambiguous": false,
+        "conflicting": false
+      },
+      "classification": {
+        "subcategory": "ratio",
+        "rationale": "The item 'Gross margin' is explicitly identified as a financial ratio (percentage-based profitability metric) within the extracted data."
+      },
+      "normalized_value": 67.8,
+      "normalized_unit": "percent",
+      "status": "flag",
+      "flag_reasons": [
+        "Quote not found verbatim in the source (possible hallucination)"
+      ],
+      "passages": [
+        {
+          "page": 6,
+          "text": "3\n14\n68�3\n25�2\n18�6\n34�7\n52�0\n60�8\n2\n3\n68�1\n26�0\n19�9\n36�8\n57�1\n64�0\n17\n11\n68�8\n27�7\n21�3\n44�0\n77�8\n60�8\n27\n 28 \n 69�6 \n 30�8 \n 24�0 \n 50�4 \n 94�0 \n 60�7 \nCash flow from operating activities\n19,931\n19,150\n15,397\n15,304\n 16,048 \nEquity ratio\nPurchase of property, plant, \nequipment and intangible assets\nFree cash flow\nFree cash flow, adjusted\n(9,190)\n(8,960)\n(8,466)\n(5,976)\n (3,159)\nDefinitions of Financial ratios are disclosed in note 1.1� Parentheses denote negative figures�\n10,783\n9,649\n10,193\n9,135\n6,934\n5,578\n9,332\n8,464\n 12,892 \n12,195\n←\nManagement's Review\nFinancial Highlights\nSustainability Statement\nFinancial Statements \nAdditional Information\n6"
+        },
+        {
+          "page": 80,
+          "text": "tion to Key Management Personnel is \ndisclosed in note 2.1�\nTransactions with related parties were carried out \non an arm's length basis�\n4�3\nProposed distribution of net profit\n(mDKK)\nProposed dividend\nEquity method reserve\nRetained earnings\n(2)\n(3)\n39\n8\n41\n8\n2025\n2024\n8,000\n14,407\n(5,697)\n16,710\n9,000\n2,919\n1,802\n13,721\n←←\nManagement's Review\nSustainability Statement\nFinancial Statements \nParent Company Financial Statements\nAdditional Information\n80"
+        },
+        {
+          "page": 11,
+          "text": "\noperating profit grew by 17 percent against 2024� \nThis was driven by record top-line supported \nby production scale efficiencies, and successful \nproductivity initiatives� The operating margin \nincreased from 25�2 percent in 2024 to \n26�4 percent in 2025�\nTax and effective tax rate\nIncome tax expenses amounted to DKK 5�0 billion \ncompared to DKK 4�3 billion in 2024 and the \neffective tax rate was 22�9 percent against 23�6 \npercent in 2024� \nNet profit\nNet profit increased by 21 percent and \nwas impacted by foreign currency losses, \nmainly unrealised, and ended at DKK 16�7 \nbillion in 2025 against DKK 13�8 billion in 2024, \nwhich was above expectations�\n*  Central & Eastern Europe, Middle East and Africa\n←\nManagement's Review\nFinancial Review\nSustainability Statement\nFinancial Statements \nAdditional Information\n11"
+        },
+        {
+          "page": 6,
+          "text": "Financial Highlights\n(mDKK)\n2025\n2024\n2023\n2022\n2021\n2025\n2024\n2023\n2022\n2021\nStatement of Profit or Loss\nEmployees\n83,530\n74,325\n65,914\n64,647\n 55,294 \nAverage number (full-time)\n(61,496)\n(55,584)\n(48,806)\n(46,726)\n (38,250)\nHeadcount end of year\n29,112\n33,801\n26,765\n31,282\n25,136\n28,528\n23,775\n27,338\n 20,198 \n 24,484 \nRevenue\nExpenses\nOperating profit\nFinancial items\nProfit before tax\nNet profit\nStatement of Financial Position\nTotal assets\nTotal equity\nTotal liabilities\nStatement of Cash Flow\n22,034\n(347)\n21,687\n16,710\n79,360\n49,335\n30,025\n18,741\n(695)\n18,046\n13,792\n17,108\n(49)\n17,059\n13,109\n17,921\n(245)\n17,676\n13,782\n 17,044 \n (39)\n 17,005 \n 13,285 \nOther financials (%)\nRevenue growth as reported\nRevenue growth in constant currency \n68,691\n41,771\n26,920\n58,856\n37,662\n21,194\n55,192\n33,539\n21,653\n 47,991 \n 29,138 \n 18,853 \nFinancial ratios (%)\nGross margin\nOperating margin \nNet profit margin\nReturn on equity (ROE)\nReturn on invested capital (ROIC)\n12\n14\n67�8\n26�4\n20�0\n36�7\n51�1\n62�2\n13\n14\n68�3\n25�2\n18�6\n34�7\n52�0\n60�8\n2\n3\n68�1\n26�0\n19�9\n36�8\n57�1\n64�0\n17\n11\n68�8\n27�7\n21�3\n44�0\n77�8\n60�8\n27\n 28 \n 69�6 \n 30�8 \n 24�0 \n 50�4 \n 94�0 \n 60�7 \nCash flow from operating activities\n19,931\n19"
+        },
+        {
+          "page": 53,
+          "text": "r years\nCorporate withholding taxes\nOther corporate taxes\nEffective tax rate\n2025\n2024\n4,817\n57\n3\n(6)\n82\n24\n4,322\n53\n(150)\n9\n(38)\n58\n4,977\n4,254\n21,687\n18,046\n22�0%\n0�3%\n0�1%\n(0�1%)\n0�4%\n0�1%\n0�1%\n22.9%\n22�0%\n0�4%\n0�4%\n0�7%\n0�1%\n0�1%\n(0�1%)\n23.6%\n→\nWhenever you see the  \nsmall arrow, just follow \nthe note to the next page�\n←←\nManagement's Review\nSustainability Statement\nFinancial Statements \nConsolidated Financial Statement\nAdditional Information\n53"
+        }
+      ],
+      "review": "pending",
+      "corrected_value": null
+    },
+    {
+      "key": "ebit_margin",
+      "label": "EBIT margin",
+      "extraction": {
+        "reasoning": "The passage on page 11 explicitly states the operating margin for the latest reporting year (2025) as 26.4 percent.",
+        "found": true,
+        "value_text": null,
+        "numeric_value": null,
+        "unit": "percent",
+        "currency": null,
+        "period": "2025",
+        "evidence_quote": "The operating margin increased from 25¢2 percent in 2024 to 26¤4 percent in 2025¢",
+        "page": 11,
+        "ambiguous": false,
+        "conflicting": false
+      },
+      "classification": {
+        "subcategory": "ratio",
+        "rationale": "The item 'EBIT margin' represents a profitability ratio (margin) derived from income statement components."
+      },
+      "normalized_value": null,
+      "normalized_unit": null,
+      "status": "flag",
+      "flag_reasons": [
+        "Quote not found verbatim in the source (possible hallucination)",
+        "Missing numeric value"
+      ],
+      "passages": [
+        {
+          "page": 48,
+          "text": " �����������������������������������������������������������  59\n5�5  Acquisition of businesses  �������������������������������������������  70\nOperating Profit\n2�1  Revenue  ��������������������������������������������������������������������������  51\n2�2  Expenses by nature  ������������������������������������������������������  52\n4�1  Financial items ���������������������������������������������������������������  60\n2�3  Employee costs �������������������������������������������������������������  53\n4�2  Share capital  ������������������������������������������������������������������  60\n2�4  Tax  ������������������������������������������������������������������������������������  53\n4�3  Leases  �����������������������������������������������������������������������������  61\nCapital structure and financing\n4�4  Financial risks  ����������������������������������������������������������������  63 \n4�5  Derivative financial instruments  �������������������������������  66\n5�6 \n Events occurring after the reporting period  ����������  70\n5�7 \n Group structure��������������������������������������������������������������  71\n←←\nManagement's Review\nSustainability Statement\n"
+        },
+        {
+          "page": 48,
+          "text": "Notes\nBasis of preparation\nOperating assets and liabilities\nOther disclosures\n1�1 \n General accounting policies  ��������������������������������������  49\n3�1  Property, plant and equipment  ���������������������������������  55\n5�1  Fees to independent auditor ��������������������������������������  67\n1�2 \n New and amended IFRS Accounting Standards  ����  50\n3�2 \nInventories  ���������������������������������������������������������������������  57\n5�2 \n Remuneration of Group Management  ���������������������  67\n1�3 \n Significant accounting estimates  \n3�3  Trade receivables  ���������������������������������������������������������  57\n5�3 \n Contingent liabilities and other obligations  �����������  68\nand judgements  ������������������������������������������������������������  50\n3�4  Other debt  ����������������������������������������������������������������������  59\n5�4  Related parties  ��������������������������������������������������������������  68\n3�5  Deferred income  �����������������������������������������������������������  59\n5�5  Acquisition of businesses  �������������������������������������������  70\nOperating Profit\n2�1  Revenue  ������������������������"
+        },
+        {
+          "page": 43,
+          "text": "Financial \nStatements\n  Consolidated Financial Statements\n→   Statement of Profit or Loss \n→   Statement of Comprehensive Income\n→   Statement of Financial Position \n→   Statement of Changes in Equity \n→   Statement of Cash Flow\n→   Notes\n   Parent Company Financial Statements\n→   Statement of Profit or Loss\n→   Statement of Financial Position\n→   Statement of Changes in Equity \n→   Notes\n←←\nManagement's Review\nSustainability Statement\nFinancial Statements\nAdditional Information\n43"
+        },
+        {
+          "page": 11,
+          "text": "\noperating profit grew by 17 percent against 2024� \nThis was driven by record top-line supported \nby production scale efficiencies, and successful \nproductivity initiatives� The operating margin \nincreased from 25�2 percent in 2024 to \n26�4 percent in 2025�\nTax and effective tax rate\nIncome tax expenses amounted to DKK 5�0 billion \ncompared to DKK 4�3 billion in 2024 and the \neffective tax rate was 22�9 percent against 23�6 \npercent in 2024� \nNet profit\nNet profit increased by 21 percent and \nwas impacted by foreign currency losses, \nmainly unrealised, and ended at DKK 16�7 \nbillion in 2025 against DKK 13�8 billion in 2024, \nwhich was above expectations�\n*  Central & Eastern Europe, Middle East and Africa\n←\nManagement's Review\nFinancial Review\nSustainability Statement\nFinancial Statements \nAdditional Information\n11"
+        },
+        {
+          "page": 6,
+          "text": "3\n14\n68�3\n25�2\n18�6\n34�7\n52�0\n60�8\n2\n3\n68�1\n26�0\n19�9\n36�8\n57�1\n64�0\n17\n11\n68�8\n27�7\n21�3\n44�0\n77�8\n60�8\n27\n 28 \n 69�6 \n 30�8 \n 24�0 \n 50�4 \n 94�0 \n 60�7 \nCash flow from operating activities\n19,931\n19,150\n15,397\n15,304\n 16,048 \nEquity ratio\nPurchase of property, plant, \nequipment and intangible assets\nFree cash flow\nFree cash flow, adjusted\n(9,190)\n(8,960)\n(8,466)\n(5,976)\n (3,159)\nDefinitions of Financial ratios are disclosed in note 1.1� Parentheses denote negative figures�\n10,783\n9,649\n10,193\n9,135\n6,934\n5,578\n9,332\n8,464\n 12,892 \n12,195\n←\nManagement's Review\nFinancial Highlights\nSustainability Statement\nFinancial Statements \nAdditional Information\n6"
+        }
+      ],
+      "review": "pending",
+      "corrected_value": null
+    },
+    {
+      "key": "roe",
+      "label": "Return on equity (ROE)",
+      "extraction": {
+        "reasoning": "The user wants the Return on Equity (ROE) for the latest reporting year (2025). I have scanned the provided passages. Page 74 contains the Statement of Changes in Equity, which lists Net profit and Total equity for 2025, but does not explicitly state the ROE percentage. Page 53 contains various percentages (effective tax rate, etc.) but no ROE. Page 6 contains financial highlights including 'Equity ratio' and 'Free cash flow', but no 'Return on equity' or 'ROE' value is explicitly listed in the text provided. Therefore, the item cannot be found.",
+        "found": false,
+        "value_text": null,
+        "numeric_value": null,
+        "unit": null,
+        "currency": null,
+        "period": null,
+        "evidence_quote": null,
+        "page": null,
+        "ambiguous": false,
+        "conflicting": false
+      },
+      "classification": {
+        "subcategory": "ratio",
+        "rationale": "The item name 'Return on equity (ROE)' refers to a financial metric used to measure profitability relative to shareholders' equity, which falls under the category of financial ratios."
+      },
+      "normalized_value": null,
+      "normalized_unit": null,
+      "status": "flag",
+      "flag_reasons": [
+        "Not found in the retrieved passages"
+      ],
+      "passages": [
+        {
+          "page": 74,
+          "text": "Statement of Changes in Equity\nat 31 December\n(mDKK)\n2025\nEquity at 1 January\nDividend paid to shareholders\nNet profit\nCurrency translation adjustments\nItems recognised on equity in subsidiaries\nEquity at 31 December\n2024\nEquity at 1 January\nDividend paid to shareholders\nNet profit\nCurrency translation adjustments\nItems recognised on equity in subsidiaries\nEquity at 31 December\n Share capital \nEquity method reserve\nRetained earnings\nProposed dividend\nTotal equity\n20\n-\n-\n-\n-\n20\n20\n-\n-\n-\n-\n20\n12,139\n-\n14,407\n(497)\n351\n26,400\n9,903\n-\n2,919\n(412)\n(271)\n12,139\n20,226\n-\n(5,697)\n-\n-\n14,529\n18,424\n-\n1,802\n-\n-\n20,226\n9,000\n(9,000)\n8,000\n-\n-\n8,000\n9,000\n(9,000)\n9,000\n-\n-\n9,000\n41,385\n(9,000)\n16,710\n(497)\n351\n48,949\n37,347\n(9,000)\n13,721\n(412)\n(271)\n41,385\n←←\nManagement's Review\nSustainability Statement\nFinancial Statements \nParent Company Financial Statements\nAdditional Information\n74"
+        },
+        {
+          "page": 53,
+          "text": "r years\nCorporate withholding taxes\nOther corporate taxes\nEffective tax rate\n2025\n2024\n4,817\n57\n3\n(6)\n82\n24\n4,322\n53\n(150)\n9\n(38)\n58\n4,977\n4,254\n21,687\n18,046\n22�0%\n0�3%\n0�1%\n(0�1%)\n0�4%\n0�1%\n0�1%\n22.9%\n22�0%\n0�4%\n0�4%\n0�7%\n0�1%\n0�1%\n(0�1%)\n23.6%\n→\nWhenever you see the  \nsmall arrow, just follow \nthe note to the next page�\n←←\nManagement's Review\nSustainability Statement\nFinancial Statements \nConsolidated Financial Statement\nAdditional Information\n53"
+        },
+        {
+          "page": 80,
+          "text": "tion to Key Management Personnel is \ndisclosed in note 2.1�\nTransactions with related parties were carried out \non an arm's length basis�\n4�3\nProposed distribution of net profit\n(mDKK)\nProposed dividend\nEquity method reserve\nRetained earnings\n(2)\n(3)\n39\n8\n41\n8\n2025\n2024\n8,000\n14,407\n(5,697)\n16,710\n9,000\n2,919\n1,802\n13,721\n←←\nManagement's Review\nSustainability Statement\nFinancial Statements \nParent Company Financial Statements\nAdditional Information\n80"
+        },
+        {
+          "page": 46,
+          "text": "Statement of Changes in Equity\nat 31 December\n(mDKK)\n2025\nEquity at 1 January\nNet profit\nComprehensive income\nDividend paid to shareholders\nEquity at 31 December\n2024\nEquity at 1 January\nNet profit\nComprehensive income\nDividend paid to shareholders\nEquity at 31 December\nShare capital\nHedging reserve\ntranslation reserve\nRetained earnings\nTotal equity\nCurrency  \n20\n-\n-\n-\n20\n20\n-\n-\n-\n20\n(217)\n-\n364\n-\n147\n54\n-\n(271)\n-\n(217)\n(556)\n-\n(497)\n-\n(1,053)\n(144)\n-\n(412)\n-\n(556)\n42,524\n16,710\n(13)\n(9,000)\n50,221\n37,732\n13,792\n-\n(9,000)\n42,524\n41,771\n16,710\n(146)\n(9,000)\n49,335\n37,662\n13,792\n(683)\n(9,000)\n41,771\n§  Accounting policies\nHedging reserve\nThe hedging reserve consists of the effective \nportion of gains and losses on hedging \ninstruments designated as cash flow hedges�\nCurrency translation reserve\nThe currency translation reserve consists of \nforeign exchange rate differences that occur \nwhen translating the foreign subsidiaries' financial \nstatements from their functional currency into \nthe LEGO Group's presentation currency� On \ndisposal of the net investment, the currency \ntranslation reserve of that foreign subsidiary \nis recognised in the Statement of Profit or Loss� \n←←\nManagement"
+        },
+        {
+          "page": 6,
+          "text": "3\n14\n68�3\n25�2\n18�6\n34�7\n52�0\n60�8\n2\n3\n68�1\n26�0\n19�9\n36�8\n57�1\n64�0\n17\n11\n68�8\n27�7\n21�3\n44�0\n77�8\n60�8\n27\n 28 \n 69�6 \n 30�8 \n 24�0 \n 50�4 \n 94�0 \n 60�7 \nCash flow from operating activities\n19,931\n19,150\n15,397\n15,304\n 16,048 \nEquity ratio\nPurchase of property, plant, \nequipment and intangible assets\nFree cash flow\nFree cash flow, adjusted\n(9,190)\n(8,960)\n(8,466)\n(5,976)\n (3,159)\nDefinitions of Financial ratios are disclosed in note 1.1� Parentheses denote negative figures�\n10,783\n9,649\n10,193\n9,135\n6,934\n5,578\n9,332\n8,464\n 12,892 \n12,195\n←\nManagement's Review\nFinancial Highlights\nSustainability Statement\nFinancial Statements \nAdditional Information\n6"
+        }
+      ],
+      "review": "pending",
+      "corrected_value": null
+    },
+    {
+      "key": "equity_ratio",
+      "label": "Equity ratio",
+      "extraction": {
+        "reasoning": "The passage on page 6 contains a list of financial highlights including 'Equity ratio'. However, the values associated with this row are presented in a column format that is not clearly mapped to a specific year or period in the provided text, as the numbers are listed vertically without explicit year headers for that specific row. While page 45 and 46 provide balance sheet data for 2025 and 2024, the 'Equity ratio' value itself is not explicitly stated as a percentage in the provided text, only the label exists.",
+        "found": false,
+        "value_text": null,
+        "numeric_value": null,
+        "unit": null,
+        "currency": null,
+        "period": null,
+        "evidence_quote": "Equity ratio",
+        "page": 6,
+        "ambiguous": true,
+        "conflicting": false
+      },
+      "classification": {
+        "subcategory": "ratio",
+        "rationale": "The item 'Equity ratio' is a financial metric used to measure solvency and capital structure, which falls under the 'ratio' category."
+      },
+      "normalized_value": null,
+      "normalized_unit": null,
+      "status": "flag",
+      "flag_reasons": [
+        "Not found in the retrieved passages"
+      ],
+      "passages": [
+        {
+          "page": 6,
+          "text": "3\n14\n68�3\n25�2\n18�6\n34�7\n52�0\n60�8\n2\n3\n68�1\n26�0\n19�9\n36�8\n57�1\n64�0\n17\n11\n68�8\n27�7\n21�3\n44�0\n77�8\n60�8\n27\n 28 \n 69�6 \n 30�8 \n 24�0 \n 50�4 \n 94�0 \n 60�7 \nCash flow from operating activities\n19,931\n19,150\n15,397\n15,304\n 16,048 \nEquity ratio\nPurchase of property, plant, \nequipment and intangible assets\nFree cash flow\nFree cash flow, adjusted\n(9,190)\n(8,960)\n(8,466)\n(5,976)\n (3,159)\nDefinitions of Financial ratios are disclosed in note 1.1� Parentheses denote negative figures�\n10,783\n9,649\n10,193\n9,135\n6,934\n5,578\n9,332\n8,464\n 12,892 \n12,195\n←\nManagement's Review\nFinancial Highlights\nSustainability Statement\nFinancial Statements \nAdditional Information\n6"
+        },
+        {
+          "page": 45,
+          "text": "ies\nTotal equity and liabilities\n4�2\n4�3\n2�4\n3�5\n3�4\n4�3\n3�5\n5�4\n3�4\n20\n147\n(1,053)\n50,221\n49,335\n20\n(217)\n(556)\n42,524\n41,771\n7,118\n5,314\n159\n391\n356\n304\n130\n295\n392\n194\n8,328\n6,325\n-\n952\n118\n965\n7,658\n7,362\n717\n220\n1,444\n310\n10,396\n21,697\n561\n51\n1,243\n292\n10,003\n20,595\n30,025\n26,920\n79,360\n68,691\n←←\nManagement's Review\nSustainability Statement\nFinancial Statements \nConsolidated Financial Statement\nAdditional Information\n45"
+        },
+        {
+          "page": 45,
+          "text": "Statement of Financial Position\nat 31 December\n(mDKK)\nNote\n2025\n2024\n(mDKK)\nNote\n2025\n2024\nIntangible assets\nProperty, plant and equipment\nRight-of-use assets\nPrepayments\nOther receivables\nDeferred tax assets\nTotal non-current assets\nInventories\nTrade receivables\nReceivables from related parties\nPrepayments\nOther receivables\nIncome tax receivables\nLoans to related parties\nCash\nTotal current assets\nTotal assets\n3�1\n4�3\n2�4\n3�2\n3�3\n5�4\n5�4\n919\n37,470\n8,032\n262\n119\n1,063\n47,865\n6,349\n11,602\n423\n797\n2,561\n234\n8,480\n1,049\n735\n31,104\n6,385\n162\n105\n1,211\n39,702\n6,052\n10,834\n211\n746\n2,205\n217\n8,152\n572\nShare capital\nHedging reserve\nCurrency translation reserve\nRetained earnings\nTotal equity\nLease liabilities\nDeferred tax liabilities\nProvisions\nDeferred income\nOther debt\nTotal non-current liabilities\nBorrowings\nLease liabilities\nTrade payables\n31,495\n28,989\nIncome tax liabilities\n79,360\n68,691\nDeferred income\nProvisions\nDebt to related parties\nOther debt\nTotal current liabilities\nTotal liabilities\nTotal equity and liabilities\n4�2\n4�3\n2�4\n3�5\n3�4\n4�3\n3�5\n5�4\n3�4\n20\n147\n(1,053)\n50,221\n49,335\n20\n(217)\n(556)\n42,524\n41,771\n7,118\n5,314\n159\n391\n356\n304\n130\n295\n392\n194\n8,328\n6,325\n-\n952\n118\n965\n7,6"
+        },
+        {
+          "page": 74,
+          "text": "Statement of Changes in Equity\nat 31 December\n(mDKK)\n2025\nEquity at 1 January\nDividend paid to shareholders\nNet profit\nCurrency translation adjustments\nItems recognised on equity in subsidiaries\nEquity at 31 December\n2024\nEquity at 1 January\nDividend paid to shareholders\nNet profit\nCurrency translation adjustments\nItems recognised on equity in subsidiaries\nEquity at 31 December\n Share capital \nEquity method reserve\nRetained earnings\nProposed dividend\nTotal equity\n20\n-\n-\n-\n-\n20\n20\n-\n-\n-\n-\n20\n12,139\n-\n14,407\n(497)\n351\n26,400\n9,903\n-\n2,919\n(412)\n(271)\n12,139\n20,226\n-\n(5,697)\n-\n-\n14,529\n18,424\n-\n1,802\n-\n-\n20,226\n9,000\n(9,000)\n8,000\n-\n-\n8,000\n9,000\n(9,000)\n9,000\n-\n-\n9,000\n41,385\n(9,000)\n16,710\n(497)\n351\n48,949\n37,347\n(9,000)\n13,721\n(412)\n(271)\n41,385\n←←\nManagement's Review\nSustainability Statement\nFinancial Statements \nParent Company Financial Statements\nAdditional Information\n74"
+        },
+        {
+          "page": 46,
+          "text": "Statement of Changes in Equity\nat 31 December\n(mDKK)\n2025\nEquity at 1 January\nNet profit\nComprehensive income\nDividend paid to shareholders\nEquity at 31 December\n2024\nEquity at 1 January\nNet profit\nComprehensive income\nDividend paid to shareholders\nEquity at 31 December\nShare capital\nHedging reserve\ntranslation reserve\nRetained earnings\nTotal equity\nCurrency  \n20\n-\n-\n-\n20\n20\n-\n-\n-\n20\n(217)\n-\n364\n-\n147\n54\n-\n(271)\n-\n(217)\n(556)\n-\n(497)\n-\n(1,053)\n(144)\n-\n(412)\n-\n(556)\n42,524\n16,710\n(13)\n(9,000)\n50,221\n37,732\n13,792\n-\n(9,000)\n42,524\n41,771\n16,710\n(146)\n(9,000)\n49,335\n37,662\n13,792\n(683)\n(9,000)\n41,771\n§  Accounting policies\nHedging reserve\nThe hedging reserve consists of the effective \nportion of gains and losses on hedging \ninstruments designated as cash flow hedges�\nCurrency translation reserve\nThe currency translation reserve consists of \nforeign exchange rate differences that occur \nwhen translating the foreign subsidiaries' financial \nstatements from their functional currency into \nthe LEGO Group's presentation currency� On \ndisposal of the net investment, the currency \ntranslation reserve of that foreign subsidiary \nis recognised in the Statement of Profit or Loss� \n←←\nManagement"
+        }
+      ],
+      "review": "pending",
+      "corrected_value": null
+    },
+    {
+      "key": "employees",
+      "label": "Number of employees",
+      "extraction": {
+        "reasoning": "The user wants the number of employees. The provided passages contain several different metrics for employees: 'Average number (full-time)', 'Headcount end of year', and 'Employee headcount' (which is defined as headcount at the end of the reporting period). For the latest year (2025), the 'Average number (full-time)' is (61,496) and 'Headcount end of year' is 29,112. Since there are multiple valid interpretations of 'Number of employees' (average vs end-of-year) and multiple values provided for different years, I will flag this as ambiguous.",
+        "found": false,
+        "value_text": null,
+        "numeric_value": null,
+        "unit": null,
+        "currency": null,
+        "period": null,
+        "evidence_quote": "Average number (full-time)\n(61,496)\n(55,584)\n(48,806)\n(46,726)\n (38,250)",
+        "page": 6,
+        "ambiguous": true,
+        "conflicting": false
+      },
+      "classification": {
+        "subcategory": "other",
+        "rationale": "The item 'Number of employees' is a non-financial metric related to operational scale/workforce composition, which does not fall under income statement, balance sheet, cash flow, ratios, growth, shareholder return, outlook, or risk categories."
+      },
+      "normalized_value": null,
+      "normalized_unit": null,
+      "status": "flag",
+      "flag_reasons": [
+        "Not found in the retrieved passages"
+      ],
+      "passages": [
+        {
+          "page": 6,
+          "text": "Financial Highlights\n(mDKK)\n2025\n2024\n2023\n2022\n2021\n2025\n2024\n2023\n2022\n2021\nStatement of Profit or Loss\nEmployees\n83,530\n74,325\n65,914\n64,647\n 55,294 \nAverage number (full-time)\n(61,496)\n(55,584)\n(48,806)\n(46,726)\n (38,250)\nHeadcount end of year\n29,112\n33,801\n26,765\n31,282\n25,136\n28,528\n23,775\n27,338\n 20,198 \n 24,484 \nRevenue\nExpenses\nOperating profit\nFinancial items\nProfit before tax\nNet profit\nStatement of Financial Position\nTotal assets\nTotal equity\nTotal liabilities\nStatement of Cash Flow\n22,034\n(347)\n21,687\n16,710\n79,360\n49,335\n30,025\n18,741\n(695)\n18,046\n13,792\n17,108\n(49)\n17,059\n13,109\n17,921\n(245)\n17,676\n13,782\n 17,044 \n (39)\n 17,005 \n 13,285 \nOther financials (%)\nRevenue growth as reported\nRevenue growth in constant currency \n68,691\n41,771\n26,920\n58,856\n37,662\n21,194\n55,192\n33,539\n21,653\n 47,991 \n 29,138 \n 18,853 \nFinancial ratios (%)\nGross margin\nOperating margin \nNet profit margin\nReturn on equity (ROE)\nReturn on invested capital (ROIC)\n12\n14\n67�8\n26�4\n20�0\n36�7\n51�1\n62�2\n13\n14\n68�3\n25�2\n18�6\n34�7\n52�0\n60�8\n2\n3\n68�1\n26�0\n19�9\n36�8\n57�1\n64�0\n17\n11\n68�8\n27�7\n21�3\n44�0\n77�8\n60�8\n27\n 28 \n 69�6 \n 30�8 \n 24�0 \n 50�4 \n 94�0 \n 60�7 \nCash flow from operating activities\n19,931\n19"
+        },
+        {
+          "page": 67,
+          "text": "offs\nTotal remuneration\nAverage number of employees in Executive Leadership Team\nHeadcount of Executive Leadership Team at 31 December\nShort-term incentive plans are based on yearly \nperformance and long-term incentive plans are \nbased on long-term goals for value creation�\n2025\n2024\n80\n71\n2025\n2024\n80\n1\n81\n85\n247\n35\n282\n7\n7\n80\n1\n73\n67\n221\n-\n221\n7\n7\n←←\nManagement's Review\nSustainability Statement\nFinancial Statements \nConsolidated Financial Statement\nAdditional Information\n67"
+        },
+        {
+          "page": 37,
+          "text": "ted \nVice President, Senior Vice President, and CXO� \norders and suppliers of internal components of \nEmployee headcount is the total number of \nby subtracting vacations, sick leave, and \nfinished products are not audited�\ncontractors or those not supervised by the \nincludes roles such as Director, Senior Director, \na medium-risk country� New suppliers without \nemployees at the end of the reporting period� \npublic holidays from total contractual hours� \nGender distribution in the workforce \nThe scope of this KPI includes all employees, \nRecordable accidents, tracked in the Incident \nTotal number of employees at the LEGO \nexcept those in outsourced functions, such as \nManagement system, include fatalities, lost time \nGroup, categorised by gender and includes all \nthird-party catering and security workers, as well \ninjuries, restricted work injuries and medical \nemployees except those in outsourced functions, \nas any other roles that are not directly employed \ntreatment injuries� \nlike third-party catering or security�\nby the company� Employees who have been \n←←\nManagement's Review\nSustainability Statement\nSocial\nFinancial Statements \nAdditional Information\n37"
+        },
+        {
+          "page": 42,
+          "text": "Performance Data (continued)\nMetric\nMotivation and satisfaction\nEmployee headcount\nEmployee turnover rate\nGender distribution in the workforce (f/m)\nGender distribution at top management level (f/m)\nAge distribution in the workforce (29 and under/30-49/50 and over)\nNumber of fatalities in the workforce as result of work-related injuries \n/ill health\nLost time injury rate\nRate of recordable work-related accidents in own workforce\nNumber of days lost to work-related injuries/ill health\nSuppliers with higher risk non-conformities\nChildren impacted by Social Responsibility initiatives  \nUnit of measure\nIndex score\nNumber\n%\n%\n%\n%\nNumber\nRate\nRate\nThousands\n%\nTarget  \n2026\nTarget  \n2025\nResult \n2025\nResult \n2024\nResult  \n2023\n>75\n>75\n-\n-\n-\n-\n-\n-\n42�8/57�2\n42�0/58�0\n-\n0\n≤0�9\n-\n-\n≤30\n-\n0\n≤0�9\n-\n-\n≤33\n83\n33,801\n12�7\n54�2/45�3\n42�8/57�1\n31/55/14\n0\n0�8\n2�1\n1�6\n20\n81\nn/a\nn/a\nn/a\n80\nn/a\nn/a\nn/a\n41�9/57�9\n41�5/58�4\nn/a\n0\n0�7\nn/a\nn/a\n26\nn/a\n0\n0�6\nn/a\nn/a\n35\n9�9\n20\nn/a\n0\n(previously “Children impacted by Social Responsibility  \nMillions\n≥10�9\n≥10�2\n11�7\n12�7\nand Local Community Engagement activities”)\nUnique employees engaged in volunteering\nParent and caregiver engagement with Digital Empowerment"
+        },
+        {
+          "page": 55,
+          "text": "3�1\nProperty, plant and equipment\n(mDKK)\n2025\nCost at 1 January \nAdditions\nDisposals\nTransfers\nForeign exchange adjustments\nCost at 31 December\nDepreciation and impairment losses  \nat 1 January\nDepreciation\nImpairment losses\nDisposals\nForeign exchange adjustments\nDepreciation and impairment losses  \nat 31 December\nCarrying amount at 31 December\nLand,  buildings and \nOther  fixtures and \nFixed assets under\nfittings, tools and \nconstruction  \ninstallations\nPlant and machinery\nequipment\nand  pre payments\nTotal\n14,371\n824\n(45)\n3,739\n106\n18,995\n2,687\n521\n-\n(30)\n31\n3,209\n15,786\n14,875\n1,323\n(482)\n1,698\n70\n17,484\n9,743\n1,034\n18\n(426)\n66\n10,435\n7,049\n4,928\n498\n(136)\n252\n(106)\n5,436\n2,571\n389\n25\n(129)\n(78)\n2,778\n2,658\n11,931\n6,358\n-\n(5,689)\n(623)\n11,977\n-\n-\n-\n-\n-\n-\n46,105\n9,003\n(663)\n-\n(553)\n53,892\n15,001\n1,944\n43\n(585)\n19\n16,422\n11,977\n37,470\n→\n§  Accounting policies\nLand, buildings and installations comprise mainly \nfactories, warehouses and offices� Plant and \nmachinery is mainly moulds, moulding machines, \nprocessing and packing equipment, whilst other \nfixtures, fittings, tools and equipment mainly \ncomprise high bay warehouse equipment, \nleasehold improvements, measuring and testing \n"
+        }
+      ],
+      "review": "pending",
+      "corrected_value": null
+    },
+    {
+      "key": "dividend",
+      "label": "Dividend",
+      "extraction": {
+        "reasoning": "The passages provide several values for dividends. Page 60 explicitly states 'Dividend of DKK 9,000 million was paid in May 2025'. Page 80 and Page 74 show a 'Proposed dividend' of 8,000 mDKK for 2025 and 9,000 mDKK for 2024. Page 46 shows 'Dividend paid to shareholders' of (9,000) mDKK for both 2025 and 2024. Since the prompt asks for 'Proposed or paid dividend', and the most recent specific payment mentioned is DKK 9,000 million in May 2025, I will extract that. However, there is ambiguity between 'Proposed dividend' for 2025 (8,000 mDKK) and 'Dividend paid' in May 2025 (9,000 mDKK). I will mark as ambiguous.",
+        "found": true,
+        "value_text": null,
+        "numeric_value": null,
+        "unit": "mDKK",
+        "currency": "DKK",
+        "period": "May 2025",
+        "evidence_quote": "Dividend of DKK 9,000 million was paid in May 2025",
+        "page": 60,
+        "ambiguous": true,
+        "conflicting": false
+      },
+      "classification": {
+        "subcategory": "shareholder_return",
+        "rationale": "The item 'Dividend' refers to the distribution of profits to shareholders, which falls under the shareholder_return category."
+      },
+      "normalized_value": null,
+      "normalized_unit": null,
+      "status": "flag",
+      "flag_reasons": [
+        "Ambiguous: several possible interpretations",
+        "Quote not found verbatim in the source (possible hallucination)",
+        "Missing numeric value"
+      ],
+      "passages": [
+        {
+          "page": 80,
+          "text": "tion to Key Management Personnel is \ndisclosed in note 2.1�\nTransactions with related parties were carried out \non an arm's length basis�\n4�3\nProposed distribution of net profit\n(mDKK)\nProposed dividend\nEquity method reserve\nRetained earnings\n(2)\n(3)\n39\n8\n41\n8\n2025\n2024\n8,000\n14,407\n(5,697)\n16,710\n9,000\n2,919\n1,802\n13,721\n←←\nManagement's Review\nSustainability Statement\nFinancial Statements \nParent Company Financial Statements\nAdditional Information\n80"
+        },
+        {
+          "page": 74,
+          "text": "Statement of Changes in Equity\nat 31 December\n(mDKK)\n2025\nEquity at 1 January\nDividend paid to shareholders\nNet profit\nCurrency translation adjustments\nItems recognised on equity in subsidiaries\nEquity at 31 December\n2024\nEquity at 1 January\nDividend paid to shareholders\nNet profit\nCurrency translation adjustments\nItems recognised on equity in subsidiaries\nEquity at 31 December\n Share capital \nEquity method reserve\nRetained earnings\nProposed dividend\nTotal equity\n20\n-\n-\n-\n-\n20\n20\n-\n-\n-\n-\n20\n12,139\n-\n14,407\n(497)\n351\n26,400\n9,903\n-\n2,919\n(412)\n(271)\n12,139\n20,226\n-\n(5,697)\n-\n-\n14,529\n18,424\n-\n1,802\n-\n-\n20,226\n9,000\n(9,000)\n8,000\n-\n-\n8,000\n9,000\n(9,000)\n9,000\n-\n-\n9,000\n41,385\n(9,000)\n16,710\n(497)\n351\n48,949\n37,347\n(9,000)\n13,721\n(412)\n(271)\n41,385\n←←\nManagement's Review\nSustainability Statement\nFinancial Statements \nParent Company Financial Statements\nAdditional Information\n74"
+        },
+        {
+          "page": 60,
+          "text": "4�1\nFinancial items\n4�2\nShare capital\n(mDKK)\n2025\n2024\n(mDKK)\nInterest income from related parties\nInterest income\nOther financial income\nFinancial income\nInterest expenses related to lease liabilities\nInterest expenses to credit institutions\nForeign exchange losses, net\nOther financial expenses\nFinancial expenses\n135\n35\n12\n182\n251\n12\n205\n61\n529\n210\n35\n36\n281\n186\n7\n656\n127\n976\nA-shares \nB-shares \nC-shares \n2025\n2024\n1\n9\n10\n20\n1\n9\n10\n20\nThe share capital is divided into shares of DKK \nShareholders holding more than 5 percent of the \n1,000 or multiples hereof� The share capital is \nshare capital or 5 percent of the votes:\nfully paid�\n•  LEGO Holding A/S, Billund, Denmark\n•  LEGO Foundation Investments A/S,  \nA-shares carry 10 votes per DKK 1,000 share� \nBillund, Denmark\nBoth B-shares and C-shares carry 1 vote per \nDKK 1,000 share�\nDividend of DKK 9,000 million was paid in \n§  Accounting policies \nMay 2025 (DKK 9,000 million in May 2024), \nProposed dividends on ordinary shares are subject \ncorresponding to DKK 0�45 million per DKK 1,000 \nto approval at the annual general meeting and are \nof share capital�\nnot recognised as a liability as at 31 December�\nProposed dividend for 2025 is D"
+        },
+        {
+          "page": 46,
+          "text": "Statement of Changes in Equity\nat 31 December\n(mDKK)\n2025\nEquity at 1 January\nNet profit\nComprehensive income\nDividend paid to shareholders\nEquity at 31 December\n2024\nEquity at 1 January\nNet profit\nComprehensive income\nDividend paid to shareholders\nEquity at 31 December\nShare capital\nHedging reserve\ntranslation reserve\nRetained earnings\nTotal equity\nCurrency  \n20\n-\n-\n-\n20\n20\n-\n-\n-\n20\n(217)\n-\n364\n-\n147\n54\n-\n(271)\n-\n(217)\n(556)\n-\n(497)\n-\n(1,053)\n(144)\n-\n(412)\n-\n(556)\n42,524\n16,710\n(13)\n(9,000)\n50,221\n37,732\n13,792\n-\n(9,000)\n42,524\n41,771\n16,710\n(146)\n(9,000)\n49,335\n37,662\n13,792\n(683)\n(9,000)\n41,771\n§  Accounting policies\nHedging reserve\nThe hedging reserve consists of the effective \nportion of gains and losses on hedging \ninstruments designated as cash flow hedges�\nCurrency translation reserve\nThe currency translation reserve consists of \nforeign exchange rate differences that occur \nwhen translating the foreign subsidiaries' financial \nstatements from their functional currency into \nthe LEGO Group's presentation currency� On \ndisposal of the net investment, the currency \ntranslation reserve of that foreign subsidiary \nis recognised in the Statement of Profit or Loss� \n←←\nManagement"
+        },
+        {
+          "page": 43,
+          "text": "Financial \nStatements\n  Consolidated Financial Statements\n→   Statement of Profit or Loss \n→   Statement of Comprehensive Income\n→   Statement of Financial Position \n→   Statement of Changes in Equity \n→   Statement of Cash Flow\n→   Notes\n   Parent Company Financial Statements\n→   Statement of Profit or Loss\n→   Statement of Financial Position\n→   Statement of Changes in Equity \n→   Notes\n←←\nManagement's Review\nSustainability Statement\nFinancial Statements\nAdditional Information\n43"
+        }
+      ],
+      "review": "pending",
+      "corrected_value": null
+    },
+    {
+      "key": "ebitda",
+      "label": "EBITDA",
+      "extraction": {
+        "reasoning": "The provided passages contain the 'Operating profit' for the Parent Company for the year 2025, which is 218 mDKK. However, the definition of EBITDA requires 'earnings before interest, taxes, depreciation and amortisation'. While the passages provide 'Operating profit', they do not provide the specific values for depreciation or amortisation needed to calculate EBITDA from the operating profit, nor is an EBITDA figure explicitly stated in the text.",
+        "found": false,
+        "value_text": null,
+        "numeric_value": null,
+        "unit": null,
+        "currency": null,
+        "period": null,
+        "evidence_quote": null,
+        "page": null,
+        "ambiguous": false,
+        "conflicting": false
+      },
+      "classification": {
+        "subcategory": "ratio",
+        "rationale": "EBITDA is a measure of profitability used to assess a company's ability to cover its debt obligations and operational costs, making it a profitability ratio."
+      },
+      "normalized_value": null,
+      "normalized_unit": null,
+      "status": "flag",
+      "flag_reasons": [
+        "Not found in the retrieved passages"
+      ],
+      "passages": [
+        {
+          "page": 48,
+          "text": "Notes\nBasis of preparation\nOperating assets and liabilities\nOther disclosures\n1�1 \n General accounting policies  ��������������������������������������  49\n3�1  Property, plant and equipment  ���������������������������������  55\n5�1  Fees to independent auditor ��������������������������������������  67\n1�2 \n New and amended IFRS Accounting Standards  ����  50\n3�2 \nInventories  ���������������������������������������������������������������������  57\n5�2 \n Remuneration of Group Management  ���������������������  67\n1�3 \n Significant accounting estimates  \n3�3  Trade receivables  ���������������������������������������������������������  57\n5�3 \n Contingent liabilities and other obligations  �����������  68\nand judgements  ������������������������������������������������������������  50\n3�4  Other debt  ����������������������������������������������������������������������  59\n5�4  Related parties  ��������������������������������������������������������������  68\n3�5  Deferred income  �����������������������������������������������������������  59\n5�5  Acquisition of businesses  �������������������������������������������  70\nOperating Profit\n2�1  Revenue  ������������������������"
+        },
+        {
+          "page": 72,
+          "text": "Parent Company  \nFinancial \nStatements \n→  Statement of Profit or Loss\n→  Statement of Financial Position\n→  Statement of Changes in Equity\n→  Notes \nStatement of Profit or Loss\n1 January – 31 December\n(mDKK)\nRevenue\nGross profit\nAdministrative expenses\nOperating profit\nNet profit from subsidiaries\nFinancial income\nFinancial expenses\nProfit before tax\nIncome tax expenses\nNet profit\nNote\n2025\n2024\n628\n628\n(386)\n242\n649\n649\n(442)\n207\n16,518\n13,512\n111\n(62)\n218\n(106)\n16,809\n13,831\n(99)\n16,710\n(110)\n13,721\n3�2\n2�2\n2�2\n2�3\n←←\nManagement's Review\nSustainability Statement\nFinancial Statements \nParent Company Financial Statements\nAdditional Information\n72"
+        },
+        {
+          "page": 75,
+          "text": "Notes\nBasis of preparation\nStatement of Financial Position \n1�1 \n Basis of preparation ����������������������������������������������������������  76\n3�1  Property, plant and equipment ��������������������������������������  78\n3�2 \nInvestments in subsidiaries ���������������������������������������������  78\n3�3  Deferred tax ������������������������������������������������������������������������  79\n3�4  Share capital �����������������������������������������������������������������������  79\nStatement of Profit or Loss\n2�1  Employee costs �����������������������������������������������������������������  76\nOther disclosures\n2�2  Financial items �������������������������������������������������������������������  77\n4�1 \n Contingent liabilities and other obligations ���������������  80\n2�3 \nIncome tax expenses  �������������������������������������������������������  77\n4�2  Related parties �������������������������������������������������������������������  80\n4�3  Proposed distribution of net profit  �������������������������������  80\n←←\nManagement's Review\nSustainability Statement\nFinancial Statements \nParent Company Financial Statements\nAdditional Information\n75"
+        },
+        {
+          "page": 43,
+          "text": "Financial \nStatements\n  Consolidated Financial Statements\n→   Statement of Profit or Loss \n→   Statement of Comprehensive Income\n→   Statement of Financial Position \n→   Statement of Changes in Equity \n→   Statement of Cash Flow\n→   Notes\n   Parent Company Financial Statements\n→   Statement of Profit or Loss\n→   Statement of Financial Position\n→   Statement of Changes in Equity \n→   Notes\n←←\nManagement's Review\nSustainability Statement\nFinancial Statements\nAdditional Information\n43"
+        },
+        {
+          "page": 45,
+          "text": "Statement of Financial Position\nat 31 December\n(mDKK)\nNote\n2025\n2024\n(mDKK)\nNote\n2025\n2024\nIntangible assets\nProperty, plant and equipment\nRight-of-use assets\nPrepayments\nOther receivables\nDeferred tax assets\nTotal non-current assets\nInventories\nTrade receivables\nReceivables from related parties\nPrepayments\nOther receivables\nIncome tax receivables\nLoans to related parties\nCash\nTotal current assets\nTotal assets\n3�1\n4�3\n2�4\n3�2\n3�3\n5�4\n5�4\n919\n37,470\n8,032\n262\n119\n1,063\n47,865\n6,349\n11,602\n423\n797\n2,561\n234\n8,480\n1,049\n735\n31,104\n6,385\n162\n105\n1,211\n39,702\n6,052\n10,834\n211\n746\n2,205\n217\n8,152\n572\nShare capital\nHedging reserve\nCurrency translation reserve\nRetained earnings\nTotal equity\nLease liabilities\nDeferred tax liabilities\nProvisions\nDeferred income\nOther debt\nTotal non-current liabilities\nBorrowings\nLease liabilities\nTrade payables\n31,495\n28,989\nIncome tax liabilities\n79,360\n68,691\nDeferred income\nProvisions\nDebt to related parties\nOther debt\nTotal current liabilities\nTotal liabilities\nTotal equity and liabilities\n4�2\n4�3\n2�4\n3�5\n3�4\n4�3\n3�5\n5�4\n3�4\n20\n147\n(1,053)\n50,221\n49,335\n20\n(217)\n(556)\n42,524\n41,771\n7,118\n5,314\n159\n391\n356\n304\n130\n295\n392\n194\n8,328\n6,325\n-\n952\n118\n965\n7,6"
+        }
+      ],
+      "review": "pending",
+      "corrected_value": null
+    },
+    {
+      "key": "eps",
+      "label": "Earnings per share (EPS)",
+      "extraction": {
+        "reasoning": "I have reviewed all provided passages to find 'Earnings per share (EPS)'. The passages contain 'Net profit' and 'Net profit margin', but do not explicitly state 'Earnings per share' or 'EPS'.",
+        "found": false,
+        "value_text": null,
+        "numeric_value": null,
+        "unit": null,
+        "currency": null,
+        "period": null,
+        "evidence_quote": null,
+        "page": null,
+        "ambiguous": false,
+        "conflicting": false
+      },
+      "classification": {
+        "subcategory": "shareholder_return",
+        "rationale": "The item 'Earnings per share (EPS)' is a standard metric used to represent the portion of a company's profit allocated to each outstanding share of common stock, which falls under shareholder return metrics."
+      },
+      "normalized_value": null,
+      "normalized_unit": null,
+      "status": "flag",
+      "flag_reasons": [
+        "Not found in the retrieved passages"
+      ],
+      "passages": [
+        {
+          "page": 72,
+          "text": "Parent Company  \nFinancial \nStatements \n→  Statement of Profit or Loss\n→  Statement of Financial Position\n→  Statement of Changes in Equity\n→  Notes \nStatement of Profit or Loss\n1 January – 31 December\n(mDKK)\nRevenue\nGross profit\nAdministrative expenses\nOperating profit\nNet profit from subsidiaries\nFinancial income\nFinancial expenses\nProfit before tax\nIncome tax expenses\nNet profit\nNote\n2025\n2024\n628\n628\n(386)\n242\n649\n649\n(442)\n207\n16,518\n13,512\n111\n(62)\n218\n(106)\n16,809\n13,831\n(99)\n16,710\n(110)\n13,721\n3�2\n2�2\n2�2\n2�3\n←←\nManagement's Review\nSustainability Statement\nFinancial Statements \nParent Company Financial Statements\nAdditional Information\n72"
+        },
+        {
+          "page": 80,
+          "text": "tion to Key Management Personnel is \ndisclosed in note 2.1�\nTransactions with related parties were carried out \non an arm's length basis�\n4�3\nProposed distribution of net profit\n(mDKK)\nProposed dividend\nEquity method reserve\nRetained earnings\n(2)\n(3)\n39\n8\n41\n8\n2025\n2024\n8,000\n14,407\n(5,697)\n16,710\n9,000\n2,919\n1,802\n13,721\n←←\nManagement's Review\nSustainability Statement\nFinancial Statements \nParent Company Financial Statements\nAdditional Information\n80"
+        },
+        {
+          "page": 46,
+          "text": "Statement of Changes in Equity\nat 31 December\n(mDKK)\n2025\nEquity at 1 January\nNet profit\nComprehensive income\nDividend paid to shareholders\nEquity at 31 December\n2024\nEquity at 1 January\nNet profit\nComprehensive income\nDividend paid to shareholders\nEquity at 31 December\nShare capital\nHedging reserve\ntranslation reserve\nRetained earnings\nTotal equity\nCurrency  \n20\n-\n-\n-\n20\n20\n-\n-\n-\n20\n(217)\n-\n364\n-\n147\n54\n-\n(271)\n-\n(217)\n(556)\n-\n(497)\n-\n(1,053)\n(144)\n-\n(412)\n-\n(556)\n42,524\n16,710\n(13)\n(9,000)\n50,221\n37,732\n13,792\n-\n(9,000)\n42,524\n41,771\n16,710\n(146)\n(9,000)\n49,335\n37,662\n13,792\n(683)\n(9,000)\n41,771\n§  Accounting policies\nHedging reserve\nThe hedging reserve consists of the effective \nportion of gains and losses on hedging \ninstruments designated as cash flow hedges�\nCurrency translation reserve\nThe currency translation reserve consists of \nforeign exchange rate differences that occur \nwhen translating the foreign subsidiaries' financial \nstatements from their functional currency into \nthe LEGO Group's presentation currency� On \ndisposal of the net investment, the currency \ntranslation reserve of that foreign subsidiary \nis recognised in the Statement of Profit or Loss� \n←←\nManagement"
+        },
+        {
+          "page": 6,
+          "text": "Financial Highlights\n(mDKK)\n2025\n2024\n2023\n2022\n2021\n2025\n2024\n2023\n2022\n2021\nStatement of Profit or Loss\nEmployees\n83,530\n74,325\n65,914\n64,647\n 55,294 \nAverage number (full-time)\n(61,496)\n(55,584)\n(48,806)\n(46,726)\n (38,250)\nHeadcount end of year\n29,112\n33,801\n26,765\n31,282\n25,136\n28,528\n23,775\n27,338\n 20,198 \n 24,484 \nRevenue\nExpenses\nOperating profit\nFinancial items\nProfit before tax\nNet profit\nStatement of Financial Position\nTotal assets\nTotal equity\nTotal liabilities\nStatement of Cash Flow\n22,034\n(347)\n21,687\n16,710\n79,360\n49,335\n30,025\n18,741\n(695)\n18,046\n13,792\n17,108\n(49)\n17,059\n13,109\n17,921\n(245)\n17,676\n13,782\n 17,044 \n (39)\n 17,005 \n 13,285 \nOther financials (%)\nRevenue growth as reported\nRevenue growth in constant currency \n68,691\n41,771\n26,920\n58,856\n37,662\n21,194\n55,192\n33,539\n21,653\n 47,991 \n 29,138 \n 18,853 \nFinancial ratios (%)\nGross margin\nOperating margin \nNet profit margin\nReturn on equity (ROE)\nReturn on invested capital (ROIC)\n12\n14\n67�8\n26�4\n20�0\n36�7\n51�1\n62�2\n13\n14\n68�3\n25�2\n18�6\n34�7\n52�0\n60�8\n2\n3\n68�1\n26�0\n19�9\n36�8\n57�1\n64�0\n17\n11\n68�8\n27�7\n21�3\n44�0\n77�8\n60�8\n27\n 28 \n 69�6 \n 30�8 \n 24�0 \n 50�4 \n 94�0 \n 60�7 \nCash flow from operating activities\n19,931\n19"
+        },
+        {
+          "page": 76,
+          "text": " disclosures on tax assets and \ninvestments in subsidiaries, see the respective \nnotes� \nThe accounting policies for the Financial \nStatements of the Parent Company remain \nunchanged from last year�\n(mDKK)\nSalaries\nPension costs\nSocial security and other costs\nRecognised as follows:\nAdministrative expenses\nAverage number of full-time employees\n2025\n2024\n157\n152\n-\n-\n-\n1\n157\n153\n157\n157\n5\n153\n153\n5\nRemuneration to Executive Management and the Board of Directors\nSalaries and other remuneration\n80\n71\nExecutive Management consists of one member� \nTherefore, remuneration of the Chief Executive \nOfficer (Executive Management) and the Board \nof Directors is disclosed collectively with \nreference to section 98b paragraph 3 of the \nDanish Financial Statements Act�\n←←\nManagement's Review\nSustainability Statement\nFinancial Statements \nParent Company Financial Statements\nAdditional Information\n76"
+        }
+      ],
+      "review": "pending",
+      "corrected_value": null
+    },
+    {
+      "key": "buyback",
+      "label": "Share buy-back",
+      "extraction": {
+        "reasoning": "I have reviewed all provided passages to find information regarding a share buy-back programme size or amount executed. The passages contain information on dividends, net profit, cash flows, and related party transactions, but there is no mention of a share buy-back programme or amount.",
+        "found": false,
+        "value_text": null,
+        "numeric_value": null,
+        "unit": null,
+        "currency": null,
+        "period": null,
+        "evidence_quote": null,
+        "page": null,
+        "ambiguous": false,
+        "conflicting": false
+      },
+      "classification": {
+        "subcategory": "shareholder_return",
+        "rationale": "The item name 'Share buy-back' explicitly refers to a method of returning capital to shareholders."
+      },
+      "normalized_value": null,
+      "normalized_unit": null,
+      "status": "flag",
+      "flag_reasons": [
+        "Not found in the retrieved passages"
+      ],
+      "passages": [
+        {
+          "page": 46,
+          "text": "Statement of Changes in Equity\nat 31 December\n(mDKK)\n2025\nEquity at 1 January\nNet profit\nComprehensive income\nDividend paid to shareholders\nEquity at 31 December\n2024\nEquity at 1 January\nNet profit\nComprehensive income\nDividend paid to shareholders\nEquity at 31 December\nShare capital\nHedging reserve\ntranslation reserve\nRetained earnings\nTotal equity\nCurrency  \n20\n-\n-\n-\n20\n20\n-\n-\n-\n20\n(217)\n-\n364\n-\n147\n54\n-\n(271)\n-\n(217)\n(556)\n-\n(497)\n-\n(1,053)\n(144)\n-\n(412)\n-\n(556)\n42,524\n16,710\n(13)\n(9,000)\n50,221\n37,732\n13,792\n-\n(9,000)\n42,524\n41,771\n16,710\n(146)\n(9,000)\n49,335\n37,662\n13,792\n(683)\n(9,000)\n41,771\n§  Accounting policies\nHedging reserve\nThe hedging reserve consists of the effective \nportion of gains and losses on hedging \ninstruments designated as cash flow hedges�\nCurrency translation reserve\nThe currency translation reserve consists of \nforeign exchange rate differences that occur \nwhen translating the foreign subsidiaries' financial \nstatements from their functional currency into \nthe LEGO Group's presentation currency� On \ndisposal of the net investment, the currency \ntranslation reserve of that foreign subsidiary \nis recognised in the Statement of Profit or Loss� \n←←\nManagement"
+        },
+        {
+          "page": 42,
+          "text": " by Social Responsibility  \nMillions\n≥10�9\n≥10�2\n11�7\n12�7\nand Local Community Engagement activities”)\nUnique employees engaged in volunteering\nParent and caregiver engagement with Digital Empowerment\nProduct recalls\n%\nMillions\nNumber\n≥22\n≥3�5\n0\n≥22\n≥3�5\n0\n22\n3�6\n0\n24\nn/a\n0\nMetric\nUnit of measure\nTarget  \n2026\nTarget  \n2025\nResult \n2025\nResult \n2024\nResult  \n2023\nConvictions and fines (previously “Fines and settlements for \nNumber\nnon-compliances with anti-bribery and corruption laws”)\nPolitical contributions\nDKK amount\n0\n0\n0\n0\n0\n0\n0\nn/a\n0\nn/a\n←←\nManagement's Review\nSustainability Statement\nPerformance Data\nFinancial Statements \nAdditional Information\n42"
+        },
+        {
+          "page": 80,
+          "text": "tion to Key Management Personnel is \ndisclosed in note 2.1�\nTransactions with related parties were carried out \non an arm's length basis�\n4�3\nProposed distribution of net profit\n(mDKK)\nProposed dividend\nEquity method reserve\nRetained earnings\n(2)\n(3)\n39\n8\n41\n8\n2025\n2024\n8,000\n14,407\n(5,697)\n16,710\n9,000\n2,919\n1,802\n13,721\n←←\nManagement's Review\nSustainability Statement\nFinancial Statements \nParent Company Financial Statements\nAdditional Information\n80"
+        },
+        {
+          "page": 47,
+          "text": "Statement of Cash Flow\n1 January – 31 December\n(mDKK)\nOperating profit\nDepreciation, amortisation and impairment losses\nOther non-cash items\nChange in working capital\nInterest received\nInterest paid \nIncome tax paid\nCash flow from operating activities\nPurchase of intangible assets\nPurchase of property, plant and equipment \n3�1\nProceeds from sale of property, plant and equipment\nCash flow used in investing activities\nNote\n2025\n2024\n§  Accounting policies \nThe Statement of Cash Flow has been prepared \nusing the indirect method, and shows the \nconsolidated cash flow from operating, investing \nand financing activities for the year and the \nconsolidated cash at the beginning and end of \nthe year� The Statement of Cash Flow cannot be \nderived directly from the Statement of Profit or \nLoss and the Statement of Financial Position�\n22,034\n3,243\n244\n(664)\n182\n(287)\n(4,821)\n19,931\n(187)\n(9,003)\n42\n(9,148)\n18,741\n3,098\n(102)\n1,627\n281\n(216)\n(4,279)\n19,150\n(143)\n(8,817)\n3\n(8,957)\nFree cash flow\n10,783\n10,193\nRepayments of borrowings\nPayments of lease liabilities\nRepayments from related parties\nPayments to related parties\nDividend paid to shareholders\nCash flow used in financing activities\nNet c"
+        },
+        {
+          "page": 69,
+          "text": "5�4\nRelated parties (continued)\n(mDKK)\nKIRKBI A/S\nOther transactions\nDividend\nReceivables at 31 December \nLoan at 31 December\nDebt at 31 December\nLease liability 31 December\nKIRKBI Invest A/S \nSale of goods\nOther transactions\nReceivables at 31 December \nLoans at 31 December\nDebt at 31 December\nLease liability 31 December\nMotion JVco Limited (Merlin Entertainments)\nSale of goods\nRoyalty\nOther transactions\nReceivables at 31 December\nDebt at 31 December\nLEGO Foundation\nSale of goods\nOther transactions\nDonations received\nReceivables at 31 December\nDebt at 31 December\n2025\n2024\n(177)\n(6,750)\n1\n8,480\n(17)\n(152)\n(6,750)\n1\n-\n(10)\n(1,668)\n(1,739)\n38\n(105)\n9\n-\n(7)\n(123)\n777\n-\n(29)\n78\n(19)\n21\n40\n-\n38\n-\n-\n(79)\n34\n8,152\n-\n(124)\n848\n41\n(32)\n100\n(14)\n-\n43\n270\n22\n(4)\nThe LEGO Group has had and has the following loans (deposit agreement):\n(mDKK)\nLoan at 1 January \nLoans advanced\nRepayments\nInterest\nLoan at 31 December\nKIRKBI A/S\nKIRKBI Invest A/S\n2025\n2024\n2025\n2024\n-\n17,657\n(9,296)\n119\n8,480\n-\n-\n-\n-\n-\n8,152\n-\n7,577\n17,631\n(8,177)\n(17,274)\n25\n-\n218\n8,152\nNo loss allowance was recognised in relation \nTerms and conditions\nto balances or loans with related parties during \nAll transactions were made on"
+        }
+      ],
+      "review": "pending",
+      "corrected_value": null
+    },
+    {
+      "key": "net_debt",
+      "label": "Net interest-bearing debt",
+      "extraction": {
+        "reasoning": "The user wants to extract 'Net interest-bearing debt'. Looking at the Statement of Financial Position on page 45, interest-bearing liabilities include 'Borrowings' and 'Lease liabilities'. For 2025, Borrowings are 7,118 mDKK and Lease liabilities are 159 mDKK. Cash is 8,480 mDKK. Net interest-bearing debt = (Borrowings + Lease liabilities) - Cash. Calculation: (7,118 + 159) - 8,480 = -1,203 mDKK. However, the prompt asks for the value as stated in the passages. The passages do not explicitly state a single line item for 'Net interest-bearing debt'. I must check if 'Net debt' or 'Net interest-bearing debt' is explicitly provided. It is not. I will check if I can derive it from the components provided. The components are present, but the specific term 'Net interest-bearing debt' is not in the text. Therefore, found=false.",
+        "found": false,
+        "value_text": null,
+        "numeric_value": null,
+        "unit": null,
+        "currency": null,
+        "period": null,
+        "evidence_quote": null,
+        "page": null,
+        "ambiguous": false,
+        "conflicting": false
+      },
+      "classification": {
+        "subcategory": "balance_sheet",
+        "rationale": "Net interest-bearing debt is a measure of a company's financial leverage, representing the difference between total interest-bearing liabilities and cash/cash equivalents. This type of metric is a component of the balance sheet (Statement of Financial Position)."
+      },
+      "normalized_value": null,
+      "normalized_unit": null,
+      "status": "flag",
+      "flag_reasons": [
+        "Not found in the retrieved passages"
+      ],
+      "passages": [
+        {
+          "page": 45,
+          "text": "Statement of Financial Position\nat 31 December\n(mDKK)\nNote\n2025\n2024\n(mDKK)\nNote\n2025\n2024\nIntangible assets\nProperty, plant and equipment\nRight-of-use assets\nPrepayments\nOther receivables\nDeferred tax assets\nTotal non-current assets\nInventories\nTrade receivables\nReceivables from related parties\nPrepayments\nOther receivables\nIncome tax receivables\nLoans to related parties\nCash\nTotal current assets\nTotal assets\n3�1\n4�3\n2�4\n3�2\n3�3\n5�4\n5�4\n919\n37,470\n8,032\n262\n119\n1,063\n47,865\n6,349\n11,602\n423\n797\n2,561\n234\n8,480\n1,049\n735\n31,104\n6,385\n162\n105\n1,211\n39,702\n6,052\n10,834\n211\n746\n2,205\n217\n8,152\n572\nShare capital\nHedging reserve\nCurrency translation reserve\nRetained earnings\nTotal equity\nLease liabilities\nDeferred tax liabilities\nProvisions\nDeferred income\nOther debt\nTotal non-current liabilities\nBorrowings\nLease liabilities\nTrade payables\n31,495\n28,989\nIncome tax liabilities\n79,360\n68,691\nDeferred income\nProvisions\nDebt to related parties\nOther debt\nTotal current liabilities\nTotal liabilities\nTotal equity and liabilities\n4�2\n4�3\n2�4\n3�5\n3�4\n4�3\n3�5\n5�4\n3�4\n20\n147\n(1,053)\n50,221\n49,335\n20\n(217)\n(556)\n42,524\n41,771\n7,118\n5,314\n159\n391\n356\n304\n130\n295\n392\n194\n8,328\n6,325\n-\n952\n118\n965\n7,6"
+        },
+        {
+          "page": 48,
+          "text": "Notes\nBasis of preparation\nOperating assets and liabilities\nOther disclosures\n1�1 \n General accounting policies  ��������������������������������������  49\n3�1  Property, plant and equipment  ���������������������������������  55\n5�1  Fees to independent auditor ��������������������������������������  67\n1�2 \n New and amended IFRS Accounting Standards  ����  50\n3�2 \nInventories  ���������������������������������������������������������������������  57\n5�2 \n Remuneration of Group Management  ���������������������  67\n1�3 \n Significant accounting estimates  \n3�3  Trade receivables  ���������������������������������������������������������  57\n5�3 \n Contingent liabilities and other obligations  �����������  68\nand judgements  ������������������������������������������������������������  50\n3�4  Other debt  ����������������������������������������������������������������������  59\n5�4  Related parties  ��������������������������������������������������������������  68\n3�5  Deferred income  �����������������������������������������������������������  59\n5�5  Acquisition of businesses  �������������������������������������������  70\nOperating Profit\n2�1  Revenue  ������������������������"
+        },
+        {
+          "page": 45,
+          "text": "ies\nTotal equity and liabilities\n4�2\n4�3\n2�4\n3�5\n3�4\n4�3\n3�5\n5�4\n3�4\n20\n147\n(1,053)\n50,221\n49,335\n20\n(217)\n(556)\n42,524\n41,771\n7,118\n5,314\n159\n391\n356\n304\n130\n295\n392\n194\n8,328\n6,325\n-\n952\n118\n965\n7,658\n7,362\n717\n220\n1,444\n310\n10,396\n21,697\n561\n51\n1,243\n292\n10,003\n20,595\n30,025\n26,920\n79,360\n68,691\n←←\nManagement's Review\nSustainability Statement\nFinancial Statements \nConsolidated Financial Statement\nAdditional Information\n45"
+        },
+        {
+          "page": 47,
+          "text": "783\n10,193\nRepayments of borrowings\nPayments of lease liabilities\nRepayments from related parties\nPayments to related parties\nDividend paid to shareholders\nCash flow used in financing activities\nNet cash flow\nCash at 1 January\nNet cash flow\nForeign exchange adjustments\nCash at 31 December\n4�3\n5�4\n5�4\n4�2\n(106)\n(1,134)\n17,473\n(17,801)\n(9,000)\n(10,568)\n215\n572\n215\n262\n1,049\n-\n(1,058)\n17,274\n(17,849)\n(9,000)\n(10,633)\n(440)\n1,249\n(440)\n(237)\n572\n(mDKK)\nFree cash flow\nPayments of lease liabilities\nFree cash flow, adjusted\n2025\n2024\n10,783\n(1,134)\n9,649\n10,193\n(1,058)\n9,135\n←←\nManagement's Review\nSustainability Statement\nFinancial Statements \nConsolidated Financial Statement\nAdditional Information\n47"
+        },
+        {
+          "page": 72,
+          "text": "Parent Company  \nFinancial \nStatements \n→  Statement of Profit or Loss\n→  Statement of Financial Position\n→  Statement of Changes in Equity\n→  Notes \nStatement of Profit or Loss\n1 January – 31 December\n(mDKK)\nRevenue\nGross profit\nAdministrative expenses\nOperating profit\nNet profit from subsidiaries\nFinancial income\nFinancial expenses\nProfit before tax\nIncome tax expenses\nNet profit\nNote\n2025\n2024\n628\n628\n(386)\n242\n649\n649\n(442)\n207\n16,518\n13,512\n111\n(62)\n218\n(106)\n16,809\n13,831\n(99)\n16,710\n(110)\n13,721\n3�2\n2�2\n2�2\n2�3\n←←\nManagement's Review\nSustainability Statement\nFinancial Statements \nParent Company Financial Statements\nAdditional Information\n72"
+        }
+      ],
+      "review": "pending",
+      "corrected_value": null
+    }
+  ],
+  "summary": "For the 2025 period, the free cash flow, calculated as cash flow from operating activities minus cash flow used in investing activities, was 10,783 mDKK (p. 49)."
+}

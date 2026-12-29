@@ -1,0 +1,1077 @@
+{
+  "file_name": "vestas-annual-report-2025-1.pdf",
+  "n_pages": 195,
+  "findings": [
+    {
+      "key": "revenue",
+      "label": "Revenue",
+      "extraction": {
+        "reasoning": "The user wants to extract the Revenue for the latest reporting year. Looking at the provided passages, Page 179 contains an income statement for the period 1 January – 31 December with a 2025 column. It lists Revenue as 3,109 mEUR. Page 8 and Page 135 contain different figures for Revenue (18,822 mEUR for 2025). However, Page 179 is the most direct income statement provided for a specific entity's 2025 period. There is a conflict between the values in Page 179 (3,109 mEUR) and Page 135 (18,822 mEUR) for the 2025 period. Because the passages provide different values for 'Revenue' for the same latest year (2025), I must set conflicting=true.",
+        "found": true,
+        "value_text": null,
+        "numeric_value": null,
+        "unit": "mEUR",
+        "currency": "mEUR",
+        "period": "2025",
+        "evidence_quote": "Revenue\nProduction costs\nGross profit/(loss)\nAdministration costs \nOther operating income/(loss)\nOperating profit/(loss) (EBIT)\nIncome/(loss) from investments in subsidiaries\nIncome/(loss) from investments in associates\nNet financial items\nProfit/(loss) before tax\nIncome tax\nProfit/(loss) for the year\nProposed distribution of profit:\nReserve for net revaluation under the equity method\nRetained earnings\nProposed dividends\nProfit/(loss) for the year\nNote\n1.1\n1.2\n1.2\n3.4\n3.4\n4.4\n5.1\n2025\n3,109",
+        "page": 179,
+        "ambiguous": false,
+        "conflicting": true
+      },
+      "classification": {
+        "subcategory": "income_statement",
+        "rationale": "The item 'Revenue' is a primary line item found in an income statement, representing the top-line earnings of a company for a specific period."
+      },
+      "normalized_value": null,
+      "normalized_unit": null,
+      "status": "flag",
+      "flag_reasons": [
+        "Conflicting values in the report",
+        "Missing numeric value"
+      ],
+      "passages": [
+        {
+          "page": 179,
+          "text": "Our business\nSustainability statement\nFinancial statements\nAuditor and management statements\nIncome statement \n1 January – 31 December\nmEUR\nRevenue\nProduction costs\nGross profit/(loss)\nAdministration costs \nOther operating income/(loss)\nOperating profit/(loss) (EBIT)\nIncome/(loss) from investments in subsidiaries\nIncome/(loss) from investments in associates\nNet financial items\nProfit/(loss) before tax\nIncome tax\nProfit/(loss) for the year\nProposed distribution of profit:\nReserve for net revaluation under the equity method\nRetained earnings\nProposed dividends\nProfit/(loss) for the year\nNote\n1.1\n1.2\n1.2\n3.4\n3.4\n4.4\n5.1\n2025\n3,109\n(2,157)\n952\n(762)\n-\n190\n703\n4\n(94)\n803\n(91)\n712\n707\n(95)\n100\n712\n2024\n2,436\n(1,931)\n505\n(642)\n(14)\n(151)\n630\n4\n(63)\n420\n(16)\n404\n634\n(305)\n75\n404\n179"
+        },
+        {
+          "page": 134,
+          "text": "Our business\nSustainability statement\nFinancial statements\nAuditor and management statements\nConsolidated financial statements\nConsolidated financial statements\nIncome statement  ........................................................................................................ 135\nStatement of comprehensive income  ............................................................. 135\nBalance sheet  .................................................................................................................  136\nStatement of changes in equity  .......................................................................... 137\nStatement of cash flows  ..........................................................................................  138\nNotes\n1.  Result for the year  ............................................................................................. 139\n1.1  Segment information  ..................................................................................... 139\n1.2  Revenue  ................................................................................................................... 141\n1.3  Government grants  .........................................."
+        },
+        {
+          "page": 168,
+          "text": "Our business\nSustainability statement\nFinancial statements\nAuditor and management statements\n5  Tax\n→ 5.1 Income tax\n→ 5.2 Deferred tax\n5.1 Income tax\nIncome tax for the year\nmEUR\nCurrent tax on profit for the year\nDeferred tax on profit for the year\nTaxes withheld at source\nTax on profit for the year\nChange in income tax rate\nAdjustments relating to previous years (net)\nIncome tax for the year recognised in the income statement, expense/(income)\nDeferred tax on other comprehensive income for the year\nTax recognised in other comprehensive income, expense/(income)\nDeferred tax on equity transactions\nTax recognised in equity\nTotal income taxes for the year, expense/(income)\n2025\n2024\n219\n(66)\n99\n252\n2\n5\n259\n(6)\n(6)\n(12)\n(12)\n241\n39\n106\n48\n193\n-\n18\n211\n27\n27\n9\n9\n247\n  Key accounting estimates \nEstimates of income taxes and uncertain tax position\nThe Group continuously wants to be a compliant corporate tax \ncitizen in collaboration with our operations and stakeholders \nand to support shareholder interest and our reputation.  \nTo ensure compliance, national and international tax laws as \nwell as the OECD Guidelines are acknowledged and followed \nthroughout the world.\nThe Group is subjec"
+        },
+        {
+          "page": 8,
+          "text": "Our business\nIn brief\nSustainability statement\nFinancial statements\nAuditor and management statements\nFinancial and operational key figures\nFinancial key figures (mEUR)\n2025\n2024\n2023\n2022\n20211\nFinancial ratios2\n2025\n2024\n2023\n2022\n20211\nIncome statement\nRevenue\nGross profit\nEBITDA before special items\nOperating profit/(loss) (EBIT) before special \nitems\nEBITDA\nOperating profit/(loss) (EBIT)\nNet operating profit after tax (NOPAT)\nNet financial items\nProfit/(loss) before tax \nProfit/(loss) for the year\nBalance sheet\nBalance sheet total\nEquity\nInvestments in property, plant and \nequipment\nNet working capital\nCapital employed\nInterest-bearing position (net)\nInterest-bearing debt\nStatement of cash flows\nCash flow from operating activities\nCash flow from investing activities\nFree cash flow\nAdjusted free cash flow\n18,822\n2,497\n2,105\n1,067\n2,053\n1,015\n763\n17\n1,039\n780\n25,732\n3,881\n821\n(3,127)\n7,255\n1,174\n3,374\n2,286\n(1,164)\n1,122\n830\n17,295\n2,057\n1,605\n741\n1,658\n794\n556\n(86)\n705\n494\n24,644\n3,542\n670\n(2,297)\n6,813\n809\n3,271\n2,332\n(1,341)\n991\n1,095\n15,382\n1,283\n1,028\n231\n1,089\n292\n223\n(164)\n102\n78\n22,514\n3,042\n457\n(1,507)\n6,429\n32 \n3,387\n1,027\n(782)\n245\n(51)\n14,486\n118\n(63)\n(1,152)\n(437)\n("
+        },
+        {
+          "page": 135,
+          "text": "Our business\nSustainability statement\nFinancial statements\nAuditor and management statements\nIncome statement \n1 January – 31 December\n Statement of comprehensive income \n1 January – 31 December\nmEUR\nRevenue\nProduction costs\nGross profit\nNote\n2025\n2024\nmEUR\n1.1, 1.2\n1.3, 1.4, 1.5, 2.1\n18,822\n(16,325)\n2,497\n17,295\n(15,238)\nProfit/(loss) for the year\nOther comprehensive income\n2,057\nItems that may be subsequently reclassified to the income statement:\nResearch and development costs\nDistribution costs\nAdministration costs\nIncome/(loss) from investments in joint ventures and associates\nOperating profit/(loss) (EBIT) before special items\n1.3, 1.4, 1.5\n1.3, 1.4, 1.5\n1.4, 1.5\n3.4\nSpecial items\nOperating profit/(loss) (EBIT)\nIncome/(loss) from investments in joint ventures and associates\nNet financial items\nProfit/(loss) before tax\nIncome tax\nProfit/(loss) for the year\nProfit/(loss) is attributable to:\nShareholders of Vestas Wind Systems A/S\nNon-controlling interests\nEarnings per share (EPS)\nEarnings per share (EUR), basic\nEarnings per share (EUR), diluted\n1.7\n3.4\n1.8\n5.1\n4.5\n(424)\n(545)\n(461)\n0\n1,067\n(52)\n1,015\n7\n17\n1,039\n(259)\n780\n778\n2\n0.78\n0.77\n(380)\n(535)\n(403)\n2\n741\n53\n794\n(3)\n(86)\n70"
+        }
+      ],
+      "review": "pending",
+      "corrected_value": null
+    },
+    {
+      "key": "gross_profit",
+      "label": "Gross profit",
+      "extraction": {
+        "reasoning": "The user wants the Gross profit for the latest reporting year. Looking at the provided passages, Page 179 contains an Income Statement for the period 1 January – 31 December. The latest year listed is 2025. In that table, 'Gross profit/(loss)' for 2025 is 952 mEUR. Page 8 also contains a 'Gross profit' row for 2025, but it is part of a different financial summary (likely a different company or different scope) and the value is 2,497 mEUR. However, Page 179 provides a complete Income Statement structure with the specific period (1 January - 31 December) and currency (mEUR) clearly linked to the 'Gross profit/(loss)' line item. I will use the value from the most detailed Income Statement provided for the latest year (2025).",
+        "found": true,
+        "value_text": "952 mEUR for the period 1 January – 31 December 2025",
+        "numeric_value": 952.0,
+        "unit": "mEUR",
+        "currency": "mEUR",
+        "period": "1 January – 31 December 2025",
+        "evidence_quote": "Gross profit/(loss)\n3.4\n952",
+        "page": 179,
+        "ambiguous": false,
+        "conflicting": false
+      },
+      "classification": {
+        "subcategory": "income_statement",
+        "rationale": "The item 'Gross profit' is a standard line item found in the income statement, representing revenue minus the cost of goods sold."
+      },
+      "normalized_value": 952000000.0,
+      "normalized_unit": "MEUR",
+      "status": "flag",
+      "flag_reasons": [
+        "Quote not found verbatim in the source (possible hallucination)"
+      ],
+      "passages": [
+        {
+          "page": 179,
+          "text": "Our business\nSustainability statement\nFinancial statements\nAuditor and management statements\nIncome statement \n1 January – 31 December\nmEUR\nRevenue\nProduction costs\nGross profit/(loss)\nAdministration costs \nOther operating income/(loss)\nOperating profit/(loss) (EBIT)\nIncome/(loss) from investments in subsidiaries\nIncome/(loss) from investments in associates\nNet financial items\nProfit/(loss) before tax\nIncome tax\nProfit/(loss) for the year\nProposed distribution of profit:\nReserve for net revaluation under the equity method\nRetained earnings\nProposed dividends\nProfit/(loss) for the year\nNote\n1.1\n1.2\n1.2\n3.4\n3.4\n4.4\n5.1\n2025\n3,109\n(2,157)\n952\n(762)\n-\n190\n703\n4\n(94)\n803\n(91)\n712\n707\n(95)\n100\n712\n2024\n2,436\n(1,931)\n505\n(642)\n(14)\n(151)\n630\n4\n(63)\n420\n(16)\n404\n634\n(305)\n75\n404\n179"
+        },
+        {
+          "page": 134,
+          "text": "Our business\nSustainability statement\nFinancial statements\nAuditor and management statements\nConsolidated financial statements\nConsolidated financial statements\nIncome statement  ........................................................................................................ 135\nStatement of comprehensive income  ............................................................. 135\nBalance sheet  .................................................................................................................  136\nStatement of changes in equity  .......................................................................... 137\nStatement of cash flows  ..........................................................................................  138\nNotes\n1.  Result for the year  ............................................................................................. 139\n1.1  Segment information  ..................................................................................... 139\n1.2  Revenue  ................................................................................................................... 141\n1.3  Government grants  .........................................."
+        },
+        {
+          "page": 8,
+          "text": "Our business\nIn brief\nSustainability statement\nFinancial statements\nAuditor and management statements\nFinancial and operational key figures\nFinancial key figures (mEUR)\n2025\n2024\n2023\n2022\n20211\nFinancial ratios2\n2025\n2024\n2023\n2022\n20211\nIncome statement\nRevenue\nGross profit\nEBITDA before special items\nOperating profit/(loss) (EBIT) before special \nitems\nEBITDA\nOperating profit/(loss) (EBIT)\nNet operating profit after tax (NOPAT)\nNet financial items\nProfit/(loss) before tax \nProfit/(loss) for the year\nBalance sheet\nBalance sheet total\nEquity\nInvestments in property, plant and \nequipment\nNet working capital\nCapital employed\nInterest-bearing position (net)\nInterest-bearing debt\nStatement of cash flows\nCash flow from operating activities\nCash flow from investing activities\nFree cash flow\nAdjusted free cash flow\n18,822\n2,497\n2,105\n1,067\n2,053\n1,015\n763\n17\n1,039\n780\n25,732\n3,881\n821\n(3,127)\n7,255\n1,174\n3,374\n2,286\n(1,164)\n1,122\n830\n17,295\n2,057\n1,605\n741\n1,658\n794\n556\n(86)\n705\n494\n24,644\n3,542\n670\n(2,297)\n6,813\n809\n3,271\n2,332\n(1,341)\n991\n1,095\n15,382\n1,283\n1,028\n231\n1,089\n292\n223\n(164)\n102\n78\n22,514\n3,042\n457\n(1,507)\n6,429\n32 \n3,387\n1,027\n(782)\n245\n(51)\n14,486\n118\n(63)\n(1,152)\n(437)\n("
+        },
+        {
+          "page": 168,
+          "text": "Our business\nSustainability statement\nFinancial statements\nAuditor and management statements\n5  Tax\n→ 5.1 Income tax\n→ 5.2 Deferred tax\n5.1 Income tax\nIncome tax for the year\nmEUR\nCurrent tax on profit for the year\nDeferred tax on profit for the year\nTaxes withheld at source\nTax on profit for the year\nChange in income tax rate\nAdjustments relating to previous years (net)\nIncome tax for the year recognised in the income statement, expense/(income)\nDeferred tax on other comprehensive income for the year\nTax recognised in other comprehensive income, expense/(income)\nDeferred tax on equity transactions\nTax recognised in equity\nTotal income taxes for the year, expense/(income)\n2025\n2024\n219\n(66)\n99\n252\n2\n5\n259\n(6)\n(6)\n(12)\n(12)\n241\n39\n106\n48\n193\n-\n18\n211\n27\n27\n9\n9\n247\n  Key accounting estimates \nEstimates of income taxes and uncertain tax position\nThe Group continuously wants to be a compliant corporate tax \ncitizen in collaboration with our operations and stakeholders \nand to support shareholder interest and our reputation.  \nTo ensure compliance, national and international tax laws as \nwell as the OECD Guidelines are acknowledged and followed \nthroughout the world.\nThe Group is subjec"
+        },
+        {
+          "page": 138,
+          "text": "Our business\nSustainability statement\nFinancial statements\nAuditor and management statements\nStatement of cash flows\n1 January – 31 December\nmEUR\nProfit/(loss) for the year\nAdjustments for non-cash transactions\nInterest received\nInterest paid\nIncome tax paid\nCash flow from operating activities before change in net working capital\nChange in net working capital\nCash flow from operating activities\nPurchase of intangible assets\nPurchase of property, plant and equipment\nProceeds from receipt of grants\nProceeds from sale of property, plant and equipment\nDividends from investments in joint ventures and associates\nPurchase of shares in joint ventures and associates\nPurchase of other financial assets\nProceeds from sale of other financial assets\nAcquisition of businesses\nProceeds from sale of investments in joint ventures and associates\nPurchase/disposal of financial investments\nCash flow from investing activities\nNote\n6.3\n5.1\n2.2\n3.1\n3.2\n1.3, 3.2\n3.4\n3.4\n3.4\n2025\n780\n1,153\n165\n(117)\n(275)\n1,706\n580\n2,286\n(457)\n(821)\n25\n2\n19\n(4)\n-\n-\n(19)\n-\n91\n(1,164)\n2024\nmEUR\nNote\n2025\n2024\n4.4\n4.1\n4.1\n4.1\n4.1\n(282)\n(74)\n(216)\n150\n(122)\n(544)\n578\n3,817\n(11)\n4,384\n(40)\n-\n(177)\n84\n(345)\n(478)\n513\n3,318\n(14)\n3"
+        }
+      ],
+      "review": "pending",
+      "corrected_value": null
+    },
+    {
+      "key": "ebitda",
+      "label": "EBITDA",
+      "extraction": {
+        "reasoning": "The user wants to extract EBITDA for the latest reporting year. Looking at the provided passages, Page 8 contains a table of 'Financial key figures (mEUR)' which includes 'EBITDA' for multiple years. The latest reporting year listed is 2025. For 2025, the EBITDA value is 1,039 mEUR.",
+        "found": true,
+        "value_text": null,
+        "numeric_value": 1039.0,
+        "unit": "mEUR",
+        "currency": "EUR",
+        "period": "2025",
+        "evidence_quote": "EBITDA\n1,039",
+        "page": 8,
+        "ambiguous": false,
+        "conflicting": false
+      },
+      "classification": {
+        "subcategory": "income_statement",
+        "rationale": "EBITDA (Earnings Before Interest, Taxes, Depreciation, and Amortization) is a measure of a company's operating performance and is a component of the income statement."
+      },
+      "normalized_value": 1039000000.0,
+      "normalized_unit": "EUR",
+      "status": "flag",
+      "flag_reasons": [
+        "Quote not found verbatim in the source (possible hallucination)"
+      ],
+      "passages": [
+        {
+          "page": 179,
+          "text": "Our business\nSustainability statement\nFinancial statements\nAuditor and management statements\nIncome statement \n1 January – 31 December\nmEUR\nRevenue\nProduction costs\nGross profit/(loss)\nAdministration costs \nOther operating income/(loss)\nOperating profit/(loss) (EBIT)\nIncome/(loss) from investments in subsidiaries\nIncome/(loss) from investments in associates\nNet financial items\nProfit/(loss) before tax\nIncome tax\nProfit/(loss) for the year\nProposed distribution of profit:\nReserve for net revaluation under the equity method\nRetained earnings\nProposed dividends\nProfit/(loss) for the year\nNote\n1.1\n1.2\n1.2\n3.4\n3.4\n4.4\n5.1\n2025\n3,109\n(2,157)\n952\n(762)\n-\n190\n703\n4\n(94)\n803\n(91)\n712\n707\n(95)\n100\n712\n2024\n2,436\n(1,931)\n505\n(642)\n(14)\n(151)\n630\n4\n(63)\n420\n(16)\n404\n634\n(305)\n75\n404\n179"
+        },
+        {
+          "page": 134,
+          "text": "Our business\nSustainability statement\nFinancial statements\nAuditor and management statements\nConsolidated financial statements\nConsolidated financial statements\nIncome statement  ........................................................................................................ 135\nStatement of comprehensive income  ............................................................. 135\nBalance sheet  .................................................................................................................  136\nStatement of changes in equity  .......................................................................... 137\nStatement of cash flows  ..........................................................................................  138\nNotes\n1.  Result for the year  ............................................................................................. 139\n1.1  Segment information  ..................................................................................... 139\n1.2  Revenue  ................................................................................................................... 141\n1.3  Government grants  .........................................."
+        },
+        {
+          "page": 8,
+          "text": "Our business\nIn brief\nSustainability statement\nFinancial statements\nAuditor and management statements\nFinancial and operational key figures\nFinancial key figures (mEUR)\n2025\n2024\n2023\n2022\n20211\nFinancial ratios2\n2025\n2024\n2023\n2022\n20211\nIncome statement\nRevenue\nGross profit\nEBITDA before special items\nOperating profit/(loss) (EBIT) before special \nitems\nEBITDA\nOperating profit/(loss) (EBIT)\nNet operating profit after tax (NOPAT)\nNet financial items\nProfit/(loss) before tax \nProfit/(loss) for the year\nBalance sheet\nBalance sheet total\nEquity\nInvestments in property, plant and \nequipment\nNet working capital\nCapital employed\nInterest-bearing position (net)\nInterest-bearing debt\nStatement of cash flows\nCash flow from operating activities\nCash flow from investing activities\nFree cash flow\nAdjusted free cash flow\n18,822\n2,497\n2,105\n1,067\n2,053\n1,015\n763\n17\n1,039\n780\n25,732\n3,881\n821\n(3,127)\n7,255\n1,174\n3,374\n2,286\n(1,164)\n1,122\n830\n17,295\n2,057\n1,605\n741\n1,658\n794\n556\n(86)\n705\n494\n24,644\n3,542\n670\n(2,297)\n6,813\n809\n3,271\n2,332\n(1,341)\n991\n1,095\n15,382\n1,283\n1,028\n231\n1,089\n292\n223\n(164)\n102\n78\n22,514\n3,042\n457\n(1,507)\n6,429\n32 \n3,387\n1,027\n(782)\n245\n(51)\n14,486\n118\n(63)\n(1,152)\n(437)\n("
+        },
+        {
+          "page": 168,
+          "text": "Our business\nSustainability statement\nFinancial statements\nAuditor and management statements\n5  Tax\n→ 5.1 Income tax\n→ 5.2 Deferred tax\n5.1 Income tax\nIncome tax for the year\nmEUR\nCurrent tax on profit for the year\nDeferred tax on profit for the year\nTaxes withheld at source\nTax on profit for the year\nChange in income tax rate\nAdjustments relating to previous years (net)\nIncome tax for the year recognised in the income statement, expense/(income)\nDeferred tax on other comprehensive income for the year\nTax recognised in other comprehensive income, expense/(income)\nDeferred tax on equity transactions\nTax recognised in equity\nTotal income taxes for the year, expense/(income)\n2025\n2024\n219\n(66)\n99\n252\n2\n5\n259\n(6)\n(6)\n(12)\n(12)\n241\n39\n106\n48\n193\n-\n18\n211\n27\n27\n9\n9\n247\n  Key accounting estimates \nEstimates of income taxes and uncertain tax position\nThe Group continuously wants to be a compliant corporate tax \ncitizen in collaboration with our operations and stakeholders \nand to support shareholder interest and our reputation.  \nTo ensure compliance, national and international tax laws as \nwell as the OECD Guidelines are acknowledged and followed \nthroughout the world.\nThe Group is subjec"
+        },
+        {
+          "page": 178,
+          "text": "Our business\nSustainability statement\nFinancial statements\nAuditor and management statements\nParent company financial \nstatements and notes\nIncome statement  ........................................................................................................ 179\nBalance sheet  .................................................................................................................. 180\nStatement of changes in equity  .......................................................................... 181\nTax  ..............................................................................................................................  186\n5. \n5.1 \nIncome tax  .............................................................................................................. 186\n5.2  Deferred tax  .......................................................................................................... 186\n6.  Other disclosures  ............................................................................................. 187\n6.1  Audit fees  ............................................................................................................... 187\n6.2  Related party transactions"
+        }
+      ],
+      "review": "pending",
+      "corrected_value": null
+    },
+    {
+      "key": "operating_profit",
+      "label": "Operating profit (EBIT)",
+      "extraction": {
+        "reasoning": "The user wants the Operating profit (EBIT) for the latest reporting year. Looking at the provided passages, Page 179 contains an income statement for the period 1 January – 31 December with columns for 2025 and 2024. The latest year is 2025. The value for 'Operating profit/(loss) (EBIT)' for 2025 is 190 mEUR. Page 8 also contains EBIT values, but they appear to be for a different entity or context (different numbers), and Page 179 provides a direct income statement for the 2025 period.",
+        "found": true,
+        "value_text": null,
+        "numeric_value": null,
+        "unit": "mEUR",
+        "currency": "EUR",
+        "period": "1 January – 31 December 2025",
+        "evidence_quote": "Operating profit/(loss) (EBIT)\n...\n2025\n190",
+        "page": 179,
+        "ambiguous": false,
+        "conflicting": false
+      },
+      "classification": {
+        "subcategory": "income_statement",
+        "rationale": "Operating profit (EBIT) is a standard line item found in the income statement representing earnings before interest and taxes."
+      },
+      "normalized_value": null,
+      "normalized_unit": null,
+      "status": "flag",
+      "flag_reasons": [
+        "Quote not found verbatim in the source (possible hallucination)",
+        "Missing numeric value"
+      ],
+      "passages": [
+        {
+          "page": 179,
+          "text": "Our business\nSustainability statement\nFinancial statements\nAuditor and management statements\nIncome statement \n1 January – 31 December\nmEUR\nRevenue\nProduction costs\nGross profit/(loss)\nAdministration costs \nOther operating income/(loss)\nOperating profit/(loss) (EBIT)\nIncome/(loss) from investments in subsidiaries\nIncome/(loss) from investments in associates\nNet financial items\nProfit/(loss) before tax\nIncome tax\nProfit/(loss) for the year\nProposed distribution of profit:\nReserve for net revaluation under the equity method\nRetained earnings\nProposed dividends\nProfit/(loss) for the year\nNote\n1.1\n1.2\n1.2\n3.4\n3.4\n4.4\n5.1\n2025\n3,109\n(2,157)\n952\n(762)\n-\n190\n703\n4\n(94)\n803\n(91)\n712\n707\n(95)\n100\n712\n2024\n2,436\n(1,931)\n505\n(642)\n(14)\n(151)\n630\n4\n(63)\n420\n(16)\n404\n634\n(305)\n75\n404\n179"
+        },
+        {
+          "page": 134,
+          "text": "Our business\nSustainability statement\nFinancial statements\nAuditor and management statements\nConsolidated financial statements\nConsolidated financial statements\nIncome statement  ........................................................................................................ 135\nStatement of comprehensive income  ............................................................. 135\nBalance sheet  .................................................................................................................  136\nStatement of changes in equity  .......................................................................... 137\nStatement of cash flows  ..........................................................................................  138\nNotes\n1.  Result for the year  ............................................................................................. 139\n1.1  Segment information  ..................................................................................... 139\n1.2  Revenue  ................................................................................................................... 141\n1.3  Government grants  .........................................."
+        },
+        {
+          "page": 8,
+          "text": "Our business\nIn brief\nSustainability statement\nFinancial statements\nAuditor and management statements\nFinancial and operational key figures\nFinancial key figures (mEUR)\n2025\n2024\n2023\n2022\n20211\nFinancial ratios2\n2025\n2024\n2023\n2022\n20211\nIncome statement\nRevenue\nGross profit\nEBITDA before special items\nOperating profit/(loss) (EBIT) before special \nitems\nEBITDA\nOperating profit/(loss) (EBIT)\nNet operating profit after tax (NOPAT)\nNet financial items\nProfit/(loss) before tax \nProfit/(loss) for the year\nBalance sheet\nBalance sheet total\nEquity\nInvestments in property, plant and \nequipment\nNet working capital\nCapital employed\nInterest-bearing position (net)\nInterest-bearing debt\nStatement of cash flows\nCash flow from operating activities\nCash flow from investing activities\nFree cash flow\nAdjusted free cash flow\n18,822\n2,497\n2,105\n1,067\n2,053\n1,015\n763\n17\n1,039\n780\n25,732\n3,881\n821\n(3,127)\n7,255\n1,174\n3,374\n2,286\n(1,164)\n1,122\n830\n17,295\n2,057\n1,605\n741\n1,658\n794\n556\n(86)\n705\n494\n24,644\n3,542\n670\n(2,297)\n6,813\n809\n3,271\n2,332\n(1,341)\n991\n1,095\n15,382\n1,283\n1,028\n231\n1,089\n292\n223\n(164)\n102\n78\n22,514\n3,042\n457\n(1,507)\n6,429\n32 \n3,387\n1,027\n(782)\n245\n(51)\n14,486\n118\n(63)\n(1,152)\n(437)\n("
+        },
+        {
+          "page": 138,
+          "text": "Our business\nSustainability statement\nFinancial statements\nAuditor and management statements\nStatement of cash flows\n1 January – 31 December\nmEUR\nProfit/(loss) for the year\nAdjustments for non-cash transactions\nInterest received\nInterest paid\nIncome tax paid\nCash flow from operating activities before change in net working capital\nChange in net working capital\nCash flow from operating activities\nPurchase of intangible assets\nPurchase of property, plant and equipment\nProceeds from receipt of grants\nProceeds from sale of property, plant and equipment\nDividends from investments in joint ventures and associates\nPurchase of shares in joint ventures and associates\nPurchase of other financial assets\nProceeds from sale of other financial assets\nAcquisition of businesses\nProceeds from sale of investments in joint ventures and associates\nPurchase/disposal of financial investments\nCash flow from investing activities\nNote\n6.3\n5.1\n2.2\n3.1\n3.2\n1.3, 3.2\n3.4\n3.4\n3.4\n2025\n780\n1,153\n165\n(117)\n(275)\n1,706\n580\n2,286\n(457)\n(821)\n25\n2\n19\n(4)\n-\n-\n(19)\n-\n91\n(1,164)\n2024\nmEUR\nNote\n2025\n2024\n4.4\n4.1\n4.1\n4.1\n4.1\n(282)\n(74)\n(216)\n150\n(122)\n(544)\n578\n3,817\n(11)\n4,384\n(40)\n-\n(177)\n84\n(345)\n(478)\n513\n3,318\n(14)\n3"
+        },
+        {
+          "page": 55,
+          "text": "investing activities.\nGross margin\nGross profit as a percentage of revenue. \nIAS\nInternational Accounting Standards. \nIASB\nInternational Accounting Standards Board.\nEBIT margin\nOperating profit/(loss) as a percentage of revenue.\nIFRS\nInternational Financial Reporting Standards. \nEBIT margin before special items\nOperating profit/(loss) before special items as a percentage  \nof revenue. \nEBITDA margin\nOperating profit/(loss) before amortisation, depreciation and \nimpairment as a percentage of revenue. \niXBRL\niXBRL tags (or inline XBRL tags) are hidden meta-information \nembedded in the source code of an XHTML document in \naccor dance with the inline XBRL 1.1 specification, which \nenables the conversion of XHTML-formatted information into a \nmachine-readable XBRL data record by appropriate software.\nManagement commentary\nIn this report, management commentary comprises:\nOur business\nSustainability statement\nNet interest-bearing debt (NIBD)\nNet interest-bearing debt is the sum of cash and cash \nequivalents and financial investments less financial debts.\nPay-out ratio\nTotal dividend distribution divided by profit/(loss) for the year. \nReporting segments \nIn a reporting context, we disting"
+        }
+      ],
+      "review": "pending",
+      "corrected_value": null
+    },
+    {
+      "key": "profit_before_tax",
+      "label": "Profit before tax",
+      "extraction": {
+        "reasoning": "The latest reporting year is 2025. The income statement on page 179 provides the 'Profit/(loss) before tax' for 2025 as 703 mEUR.",
+        "found": true,
+        "value_text": "703 mEUR for the period 1 January – 31 December 2025",
+        "numeric_value": 703.0,
+        "unit": "mEUR",
+        "currency": "EUR",
+        "period": "1 January – 31 December 2025",
+        "evidence_quote": "Profit/(loss) before tax\n4\n(94)\n803\n(91)\n712\n2025\n3,109\n(2,157)\n952\n(762)\n-",
+        "page": 179,
+        "ambiguous": false,
+        "conflicting": false
+      },
+      "classification": {
+        "subcategory": "income_statement",
+        "rationale": "The item 'Profit before tax' is a standard line item found in the income statement, representing the company's earnings after operating expenses but before tax provisions."
+      },
+      "normalized_value": 703000000.0,
+      "normalized_unit": "EUR",
+      "status": "flag",
+      "flag_reasons": [
+        "Quote not found verbatim in the source (possible hallucination)"
+      ],
+      "passages": [
+        {
+          "page": 179,
+          "text": "Our business\nSustainability statement\nFinancial statements\nAuditor and management statements\nIncome statement \n1 January – 31 December\nmEUR\nRevenue\nProduction costs\nGross profit/(loss)\nAdministration costs \nOther operating income/(loss)\nOperating profit/(loss) (EBIT)\nIncome/(loss) from investments in subsidiaries\nIncome/(loss) from investments in associates\nNet financial items\nProfit/(loss) before tax\nIncome tax\nProfit/(loss) for the year\nProposed distribution of profit:\nReserve for net revaluation under the equity method\nRetained earnings\nProposed dividends\nProfit/(loss) for the year\nNote\n1.1\n1.2\n1.2\n3.4\n3.4\n4.4\n5.1\n2025\n3,109\n(2,157)\n952\n(762)\n-\n190\n703\n4\n(94)\n803\n(91)\n712\n707\n(95)\n100\n712\n2024\n2,436\n(1,931)\n505\n(642)\n(14)\n(151)\n630\n4\n(63)\n420\n(16)\n404\n634\n(305)\n75\n404\n179"
+        },
+        {
+          "page": 168,
+          "text": "Our business\nSustainability statement\nFinancial statements\nAuditor and management statements\n5  Tax\n→ 5.1 Income tax\n→ 5.2 Deferred tax\n5.1 Income tax\nIncome tax for the year\nmEUR\nCurrent tax on profit for the year\nDeferred tax on profit for the year\nTaxes withheld at source\nTax on profit for the year\nChange in income tax rate\nAdjustments relating to previous years (net)\nIncome tax for the year recognised in the income statement, expense/(income)\nDeferred tax on other comprehensive income for the year\nTax recognised in other comprehensive income, expense/(income)\nDeferred tax on equity transactions\nTax recognised in equity\nTotal income taxes for the year, expense/(income)\n2025\n2024\n219\n(66)\n99\n252\n2\n5\n259\n(6)\n(6)\n(12)\n(12)\n241\n39\n106\n48\n193\n-\n18\n211\n27\n27\n9\n9\n247\n  Key accounting estimates \nEstimates of income taxes and uncertain tax position\nThe Group continuously wants to be a compliant corporate tax \ncitizen in collaboration with our operations and stakeholders \nand to support shareholder interest and our reputation.  \nTo ensure compliance, national and international tax laws as \nwell as the OECD Guidelines are acknowledged and followed \nthroughout the world.\nThe Group is subjec"
+        },
+        {
+          "page": 134,
+          "text": "Our business\nSustainability statement\nFinancial statements\nAuditor and management statements\nConsolidated financial statements\nConsolidated financial statements\nIncome statement  ........................................................................................................ 135\nStatement of comprehensive income  ............................................................. 135\nBalance sheet  .................................................................................................................  136\nStatement of changes in equity  .......................................................................... 137\nStatement of cash flows  ..........................................................................................  138\nNotes\n1.  Result for the year  ............................................................................................. 139\n1.1  Segment information  ..................................................................................... 139\n1.2  Revenue  ................................................................................................................... 141\n1.3  Government grants  .........................................."
+        },
+        {
+          "page": 8,
+          "text": "Our business\nIn brief\nSustainability statement\nFinancial statements\nAuditor and management statements\nFinancial and operational key figures\nFinancial key figures (mEUR)\n2025\n2024\n2023\n2022\n20211\nFinancial ratios2\n2025\n2024\n2023\n2022\n20211\nIncome statement\nRevenue\nGross profit\nEBITDA before special items\nOperating profit/(loss) (EBIT) before special \nitems\nEBITDA\nOperating profit/(loss) (EBIT)\nNet operating profit after tax (NOPAT)\nNet financial items\nProfit/(loss) before tax \nProfit/(loss) for the year\nBalance sheet\nBalance sheet total\nEquity\nInvestments in property, plant and \nequipment\nNet working capital\nCapital employed\nInterest-bearing position (net)\nInterest-bearing debt\nStatement of cash flows\nCash flow from operating activities\nCash flow from investing activities\nFree cash flow\nAdjusted free cash flow\n18,822\n2,497\n2,105\n1,067\n2,053\n1,015\n763\n17\n1,039\n780\n25,732\n3,881\n821\n(3,127)\n7,255\n1,174\n3,374\n2,286\n(1,164)\n1,122\n830\n17,295\n2,057\n1,605\n741\n1,658\n794\n556\n(86)\n705\n494\n24,644\n3,542\n670\n(2,297)\n6,813\n809\n3,271\n2,332\n(1,341)\n991\n1,095\n15,382\n1,283\n1,028\n231\n1,089\n292\n223\n(164)\n102\n78\n22,514\n3,042\n457\n(1,507)\n6,429\n32 \n3,387\n1,027\n(782)\n245\n(51)\n14,486\n118\n(63)\n(1,152)\n(437)\n("
+        },
+        {
+          "page": 178,
+          "text": "Our business\nSustainability statement\nFinancial statements\nAuditor and management statements\nParent company financial \nstatements and notes\nIncome statement  ........................................................................................................ 179\nBalance sheet  .................................................................................................................. 180\nStatement of changes in equity  .......................................................................... 181\nTax  ..............................................................................................................................  186\n5. \n5.1 \nIncome tax  .............................................................................................................. 186\n5.2  Deferred tax  .......................................................................................................... 186\n6.  Other disclosures  ............................................................................................. 187\n6.1  Audit fees  ............................................................................................................... 187\n6.2  Related party transactions"
+        }
+      ],
+      "review": "pending",
+      "corrected_value": null
+    },
+    {
+      "key": "net_profit",
+      "label": "Net profit",
+      "extraction": {
+        "reasoning": "The user wants the Net profit for the latest reporting year. Looking at the provided passages, Page 179 and Page 135 both contain income statements for 2025 and 2024. Page 135 is the most complete as it explicitly states the attribution of 'Profit/(loss) for the year' to 'Shareholders of Vestas Wind Systems A/S' and 'Non-controlling interests'. For the latest year (2025), the profit for the year is 780 mEUR, and the portion attributable to shareholders is 741 mEUR.",
+        "found": true,
+        "value_text": "741 mEUR for the fiscal period 1 January – 31 December 2025 (attributable to shareholders of Vestas Wind Systems A/S)",
+        "numeric_value": 741.0,
+        "unit": "mEUR",
+        "currency": "EUR",
+        "period": "1 January – 31 December 2025",
+        "evidence_quote": "Profit/(loss) for the year\nProfit/(loss) is attributable to:\nShareholders of Vestas Wind Systems A/S\nNon-controlling interests\n... 741\n53",
+        "page": 135,
+        "ambiguous": false,
+        "conflicting": false
+      },
+      "classification": {
+        "subcategory": "income_statement",
+        "rationale": "Net profit is a fundamental line item representing the bottom line of the income statement, reflecting the company's profitability after all expenses and taxes have been deducted."
+      },
+      "normalized_value": 741000000.0,
+      "normalized_unit": "EUR",
+      "status": "flag",
+      "flag_reasons": [
+        "Quote not found verbatim in the source (possible hallucination)"
+      ],
+      "passages": [
+        {
+          "page": 179,
+          "text": "Our business\nSustainability statement\nFinancial statements\nAuditor and management statements\nIncome statement \n1 January – 31 December\nmEUR\nRevenue\nProduction costs\nGross profit/(loss)\nAdministration costs \nOther operating income/(loss)\nOperating profit/(loss) (EBIT)\nIncome/(loss) from investments in subsidiaries\nIncome/(loss) from investments in associates\nNet financial items\nProfit/(loss) before tax\nIncome tax\nProfit/(loss) for the year\nProposed distribution of profit:\nReserve for net revaluation under the equity method\nRetained earnings\nProposed dividends\nProfit/(loss) for the year\nNote\n1.1\n1.2\n1.2\n3.4\n3.4\n4.4\n5.1\n2025\n3,109\n(2,157)\n952\n(762)\n-\n190\n703\n4\n(94)\n803\n(91)\n712\n707\n(95)\n100\n712\n2024\n2,436\n(1,931)\n505\n(642)\n(14)\n(151)\n630\n4\n(63)\n420\n(16)\n404\n634\n(305)\n75\n404\n179"
+        },
+        {
+          "page": 134,
+          "text": "Our business\nSustainability statement\nFinancial statements\nAuditor and management statements\nConsolidated financial statements\nConsolidated financial statements\nIncome statement  ........................................................................................................ 135\nStatement of comprehensive income  ............................................................. 135\nBalance sheet  .................................................................................................................  136\nStatement of changes in equity  .......................................................................... 137\nStatement of cash flows  ..........................................................................................  138\nNotes\n1.  Result for the year  ............................................................................................. 139\n1.1  Segment information  ..................................................................................... 139\n1.2  Revenue  ................................................................................................................... 141\n1.3  Government grants  .........................................."
+        },
+        {
+          "page": 135,
+          "text": "Our business\nSustainability statement\nFinancial statements\nAuditor and management statements\nIncome statement \n1 January – 31 December\n Statement of comprehensive income \n1 January – 31 December\nmEUR\nRevenue\nProduction costs\nGross profit\nNote\n2025\n2024\nmEUR\n1.1, 1.2\n1.3, 1.4, 1.5, 2.1\n18,822\n(16,325)\n2,497\n17,295\n(15,238)\nProfit/(loss) for the year\nOther comprehensive income\n2,057\nItems that may be subsequently reclassified to the income statement:\nResearch and development costs\nDistribution costs\nAdministration costs\nIncome/(loss) from investments in joint ventures and associates\nOperating profit/(loss) (EBIT) before special items\n1.3, 1.4, 1.5\n1.3, 1.4, 1.5\n1.4, 1.5\n3.4\nSpecial items\nOperating profit/(loss) (EBIT)\nIncome/(loss) from investments in joint ventures and associates\nNet financial items\nProfit/(loss) before tax\nIncome tax\nProfit/(loss) for the year\nProfit/(loss) is attributable to:\nShareholders of Vestas Wind Systems A/S\nNon-controlling interests\nEarnings per share (EPS)\nEarnings per share (EUR), basic\nEarnings per share (EUR), diluted\n1.7\n3.4\n1.8\n5.1\n4.5\n(424)\n(545)\n(461)\n0\n1,067\n(52)\n1,015\n7\n17\n1,039\n(259)\n780\n778\n2\n0.78\n0.77\n(380)\n(535)\n(403)\n2\n741\n53\n794\n(3)\n(86)\n70"
+        },
+        {
+          "page": 168,
+          "text": "Our business\nSustainability statement\nFinancial statements\nAuditor and management statements\n5  Tax\n→ 5.1 Income tax\n→ 5.2 Deferred tax\n5.1 Income tax\nIncome tax for the year\nmEUR\nCurrent tax on profit for the year\nDeferred tax on profit for the year\nTaxes withheld at source\nTax on profit for the year\nChange in income tax rate\nAdjustments relating to previous years (net)\nIncome tax for the year recognised in the income statement, expense/(income)\nDeferred tax on other comprehensive income for the year\nTax recognised in other comprehensive income, expense/(income)\nDeferred tax on equity transactions\nTax recognised in equity\nTotal income taxes for the year, expense/(income)\n2025\n2024\n219\n(66)\n99\n252\n2\n5\n259\n(6)\n(6)\n(12)\n(12)\n241\n39\n106\n48\n193\n-\n18\n211\n27\n27\n9\n9\n247\n  Key accounting estimates \nEstimates of income taxes and uncertain tax position\nThe Group continuously wants to be a compliant corporate tax \ncitizen in collaboration with our operations and stakeholders \nand to support shareholder interest and our reputation.  \nTo ensure compliance, national and international tax laws as \nwell as the OECD Guidelines are acknowledged and followed \nthroughout the world.\nThe Group is subjec"
+        },
+        {
+          "page": 137,
+          "text": "Our business\nSustainability statement\nFinancial statements\nAuditor and management statements\nStatement of changes in equity\n1 January – 31 December\n2025\nReserves\n2024\nReserves\nmEUR\nEquity as at 1 January\nProfit/(loss) for the year\nOther comprehensive income for the year\nTotal comprehensive income for the year\nTransfer of cash flow hedge reserve to the \ninitial carrying amount of hedged items, net\nTransactions with owners:\nDividends distributed\nDividends distributed related to treasury \nshares\nAcquisition of treasury shares\nShare-based payment\nTax on equity transactions\nTotal transactions with owners\nShare  \ncapital\nTranslation \nreserve\nCash flow  \nhedging  \nreserve\nOther\nreserves\nTotal\nreserves\nRetained  \nearnings \nNon- \ncontrolling \ninterest\n27\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n(48)\n-\n(200)\n(200)\n-\n-\n-\n-\n-\n-\n-\n(31)\n-\n27\n27\n35\n-\n-\n-\n-\n-\n-\n1\n-\n1\n1\n-\n-\n-\n-\n-\n-\n-\n(78)\n-\n(172)\n(172)\n3,580\n778\n-\n778\n35\n-\n-\n-\n-\n-\n-\n-\n(75)\n1\n(282)\n41\n12\n(303)\n13\n2\n(1)\n1\n-\n-\n-\n-\n-\n-\n-\nShare  \ncapital\nTranslation \nreserve\nCash flow  \nhedging  \nreserve\nOther\nreserves\nTotal\nreserves\nRetained  \nearnings \nNon- \ncontrolling \ninterest\n27\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n(80)\n-\n32\n32\n-\n-\n-\n-\n-\n-\n-\n(24)\n-\n10\n10\n(17)\n-\n-\n-\n-\n-\n-\n2\n-\n(1)\n(1)\n-"
+        }
+      ],
+      "review": "pending",
+      "corrected_value": null
+    },
+    {
+      "key": "rd_costs",
+      "label": "R&D costs",
+      "extraction": {
+        "reasoning": "I searched all provided passages for 'Research and development costs' or 'R&D costs'. While Page 144 provides a definition of what these costs comprise (employee costs, innovation, etc.), there is no numerical value provided for the R&D costs for the latest reporting year (2025) or any other year in the provided text.",
+        "found": false,
+        "value_text": null,
+        "numeric_value": null,
+        "unit": null,
+        "currency": null,
+        "period": null,
+        "evidence_quote": null,
+        "page": null,
+        "ambiguous": false,
+        "conflicting": false
+      },
+      "classification": {
+        "subcategory": "income_statement",
+        "rationale": "R&D costs are operating expenses typically reported within the income statement to reflect the cost of research and development activities during a specific period."
+      },
+      "normalized_value": null,
+      "normalized_unit": null,
+      "status": "flag",
+      "flag_reasons": [
+        "Not found in the retrieved passages"
+      ],
+      "passages": [
+        {
+          "page": 144,
+          "text": " and indirect costs such as salaries, as well as \ndepreciation of production facilities. Furthermore, provisions \nfor loss-making construction contracts are included in \nproduction costs. \nResearch and development costs \nResearch and development costs primarily comprise \nemployee costs, costs related to innovation and new \ntechnologies, as well as amortisation, depreciation and \nimpairment losses on capitalised development costs. \nDistribution costs \nDistribution costs comprise costs incurred for the sale and \ndistribution of products, etc. sold during the year. This includes \nemployee costs and depreciation related to such activities. \nAdministration costs \nAdministration costs comprise costs incurred during the year \nfor management and administration and includes costs for \nadministrative staff, IT, management, office premises, office \ncosts, and depreciation.\nStaff costs attributable to:\nBoard of Directors\nBoard remuneration\nTotal\nExecutive Management \nteam\nWages and bonus\nShare-based payment\nTotal\n2\n2\n10\n11\n21\n1\n1\n10\n10\n20\nKey management personnel is defined as Executive Manage-\nment Team. For the definition of Executive Manage ment \nTeam and Executive Manage ment, see page 44."
+        },
+        {
+          "page": 179,
+          "text": "Our business\nSustainability statement\nFinancial statements\nAuditor and management statements\nIncome statement \n1 January – 31 December\nmEUR\nRevenue\nProduction costs\nGross profit/(loss)\nAdministration costs \nOther operating income/(loss)\nOperating profit/(loss) (EBIT)\nIncome/(loss) from investments in subsidiaries\nIncome/(loss) from investments in associates\nNet financial items\nProfit/(loss) before tax\nIncome tax\nProfit/(loss) for the year\nProposed distribution of profit:\nReserve for net revaluation under the equity method\nRetained earnings\nProposed dividends\nProfit/(loss) for the year\nNote\n1.1\n1.2\n1.2\n3.4\n3.4\n4.4\n5.1\n2025\n3,109\n(2,157)\n952\n(762)\n-\n190\n703\n4\n(94)\n803\n(91)\n712\n707\n(95)\n100\n712\n2024\n2,436\n(1,931)\n505\n(642)\n(14)\n(151)\n630\n4\n(63)\n420\n(16)\n404\n634\n(305)\n75\n404\n179"
+        },
+        {
+          "page": 134,
+          "text": "1.2  Revenue  ................................................................................................................... 141\n1.3  Government grants  .......................................................................................... 144\n1.4  Costs  .......................................................................................................................... 144\n1.5  Employee costs  .................................................................................................. 144\n1.6  Share based payment  .................................................................................... 145\n1.7  Special items  ........................................................................................................ 146\n1.8  Financial items  .................................................................................................... 146\n2.  Working capital  ................................................................................................... 147\n2.1 \nInventories  ............................................................................................................. 147\n2.2  Change in net working capital ....................."
+        },
+        {
+          "page": 166,
+          "text": "amounted to EUR \n149m (2024: EUR 143m). The effect of fair value measure-\nment in profit or loss is loss of EUR 1m (2024: EUR 4m loss) \nreported in Distribution costs; all of which (2024: EUR 1m) \nrelates to the unrealized gains or losses on the investment. \nDuring 2025, new investment amounted to EUR 7m (2024: \nEUR 125m) with no disposals (2024: EUR 40m). \nFinancial Investments\nFinancial investments in marketable securities are measured \nat fair value based on market prices, and are categorised as \nLevel 1.\nDerivatives\nForeign currency forward contracts, embedded derivatives \nand commodity forward contracts are measured at fair value \nusing generally accepted valuation techniques based on \nobservable market prices and forward market rates, and are \ncategorised as Level 2.\nFinancial instruments \nmeasured at fair value\nmEUR\nValuation technique\n2025\n2024\nCarrying \namount\nTotal \nLevel 1\nLevel 2\nLevel 3\nCarrying \namount\nTotal \nLevel 1\nLevel 2\nLevel 3\nOther investments\nAdjusted Net \nAsset Valuation / \nTransaction Price\n149\n149\nFinancial investments\nMarket prices\n0\n0\nForeign currency \nderivatives\nForward pricing and \nswap models\nCommodity derivatives\nForward pricing\nInterest derivatives\n"
+        },
+        {
+          "page": 168,
+          "text": "Our business\nSustainability statement\nFinancial statements\nAuditor and management statements\n5  Tax\n→ 5.1 Income tax\n→ 5.2 Deferred tax\n5.1 Income tax\nIncome tax for the year\nmEUR\nCurrent tax on profit for the year\nDeferred tax on profit for the year\nTaxes withheld at source\nTax on profit for the year\nChange in income tax rate\nAdjustments relating to previous years (net)\nIncome tax for the year recognised in the income statement, expense/(income)\nDeferred tax on other comprehensive income for the year\nTax recognised in other comprehensive income, expense/(income)\nDeferred tax on equity transactions\nTax recognised in equity\nTotal income taxes for the year, expense/(income)\n2025\n2024\n219\n(66)\n99\n252\n2\n5\n259\n(6)\n(6)\n(12)\n(12)\n241\n39\n106\n48\n193\n-\n18\n211\n27\n27\n9\n9\n247\n  Key accounting estimates \nEstimates of income taxes and uncertain tax position\nThe Group continuously wants to be a compliant corporate tax \ncitizen in collaboration with our operations and stakeholders \nand to support shareholder interest and our reputation.  \nTo ensure compliance, national and international tax laws as \nwell as the OECD Guidelines are acknowledged and followed \nthroughout the world.\nThe Group is subjec"
+        }
+      ],
+      "review": "pending",
+      "corrected_value": null
+    },
+    {
+      "key": "total_assets",
+      "label": "Total assets",
+      "extraction": {
+        "reasoning": "The user wants to extract 'Total assets' with currency, unit, and date. Looking at Page 136, there is a 'Balance sheet' section for '31 December' with columns for '2025' and '2024'. The 'Total assets' row shows 16,836 mEUR for 2025 and 16,089 mEUR for 2024. Following the rule to prefer the latest reporting year, I will extract the 2025 value.",
+        "found": true,
+        "value_text": "16,836 mEUR as at 31 December 2025",
+        "numeric_value": 16836.0,
+        "unit": "mEUR",
+        "currency": "mEUR",
+        "period": "31 December 2025",
+        "evidence_quote": "Total assets\n2025\n16,836",
+        "page": 136,
+        "ambiguous": false,
+        "conflicting": false
+      },
+      "classification": {
+        "subcategory": "balance_sheet",
+        "rationale": "The item 'Total assets' is a fundamental component of the balance sheet, representing the company's resources at a specific point in time."
+      },
+      "normalized_value": 16836000000.0,
+      "normalized_unit": "MEUR",
+      "status": "flag",
+      "flag_reasons": [
+        "Quote not found verbatim in the source (possible hallucination)"
+      ],
+      "passages": [
+        {
+          "page": 165,
+          "text": "Our business\nSustainability statement\nFinancial statements\nAuditor and management statements\n4.3 Financial assets and liabilities\n2025\n2024\nTotal carrying \namount in \nthe balance \nsheet\nCarrying \namount \nnon-financial \ninstruments\nCarrying \namount \nfinancial \ninstruments\nNote\nFinancial \ninstruments,  \nfair value  \nthrough OCI\nFinancial \ninstruments,  \nfair value through \nprofit or loss\nFinancial \ninstruments, \namortised \ncost\nTotal carrying \namount in \nthe balance \nsheet\nCarrying \namount \nnon-financial \ninstruments\nCarrying \namount \nfinancial \ninstruments\nFinancial \ninstruments,  \nfair value  \nthrough OCI\nFinancial \ninstruments,  \nfair value through \nprofit or loss\nFinancial \ninstruments, \namortised \ncost\nmEUR\nFinancial assets, non-current and current\nOther investments\nFinancial investments\nForeign currency derivatives\nCommodity derivatives \nOther receivables\nTrade receivables\nContract assets\nCash and cash equivalents\n4.1\n2.6\n2.6\n2.6\n2.4\n171\n164\n441\n20\n1,484\n1,476\n2,747\n4,384\n-\n-\n-\n-\n1,247\n-\n-\n-\nTotal financial assets, non-current and current\n10,887\n1,247\nFinancial liabilities, non-current and current\nFinancial debts\nForeign currency derivatives\nCommodity derivatives\nOther liabilit"
+        },
+        {
+          "page": 161,
+          "text": "of financial assets \nand liabilities\nmEUR\nCarrying \namount  \nbalance  \nsheet\nNetting agree-\nments not \noffset in the \nbalance sheet\nCarrying \namount  \nbalance sheet\nNetting agree-\nments not \noffset in the \nbalance sheet\nNet amount\nNet amount\nDerivatives\nFinancial assets\nDerivatives\nFinancial liabilities\n461\n461\n415\n415\n(275)\n(275)\n(275)\n(275)\n186\n186\n140\n140\n537\n537\n538\n538\n(342)\n(342)\n(342)\n(342)\n↑\nThe table details financial assets and liabilities which are \nsubject to netting in case of certain credit events.\n195\n195\n196\n196\n161"
+        },
+        {
+          "page": 155,
+          "text": "ets as at 31 \nDecember\nInterest in joint venture and \nassociate (ownership of net \nassets)\nGoodwill and other \nintangible assets, and other \nadjustments\nCarrying value\n(53)\n12\n-\n48\n85\n-\n531\n572\n91\n84\n452\n543\n467\n551\nSummarised balance sheet\nSummarised statement of comprehensive income\n2025\n2024\nmEUR\n2025\n2024\nmEUR\nCurrent\nCash and cash equivalents\nOther current assets \n(excluding cash)\nTotal current assets\n82\n74\n156\n87\n48\n135\nTotal current liabilities\n(73)\n(33)\nNon-current\nTotal non-current assets\n612\n576\nTotal non-current liabilities\n(164)\n(106)\nNet assets\n531\n572\nRevenue\nDepreciation and \namortisation\nInterest income/(cost)\nProfit before tax\nPost-tax profit from \ncontinuing operations\nOther comprehensive \nincome\nTotal comprehensive \nincome\n280\n277\n(12)\n(5)\n12\n11\n-\n11\n(10)\n(1)\n85\n85\n-\n85\n155"
+        },
+        {
+          "page": 136,
+          "text": "Our business\nSustainability statement\nFinancial statements\nAuditor and management statements\nBalance sheet\n31 December\nAssets\nmEUR\nIntangible assets\nProperty, plant and equipment\nInvestments in joint ventures and associates\nOther investments\nTax receivables\nDeferred tax\nOther receivables\nFinancial investments\nTotal non-current assets\nInventories\nTrade receivables\nContract assets\nContract costs\nTax receivables\nOther receivables\nFinancial investments\nCash and cash equivalents\nTotal current assets\nTotal assets\nNote\n3.1\n3.2, 3.3\n3.4\n4.3\n5.1\n5.2\n2.6, 4.3\n4.3\n2.1\n4.1, 4.3\n2.4, 4.1, 4.3\n2.5\n5.1\n2.6, 4.3\n4.3\n4.1, 4.3\n2025\n3,436\n2,792\n568\n171\n648\n883\n398\n0\n8,896\n5,721\n1,476\n2,747\n566\n231\n1,547\n164\n4,384\n16,836\n16,089\n25,732\n24,644\nEquity and liabilities\n2024\nmEUR\n3,385\n2,353\nShare capital\nOther reserves\n577\n161\n832\n722\n422\n103\n8,555\n6,008\n1,719\n2,127\n526\n214\n1,518\n160\n3,817\nRetained earnings\nEquity attributable to Vestas Wind System A/S shareholders\nNon-controlling interests\nTotal equity\nProvisions\nDeferred tax\nFinancial debts\nTax payables\nOther liabilities\nTotal non-current liabilities\nProvisions\nContract liabilities\nFinancial debts\nTrade payables\nTax payables\nOther liabilities\nTotal curre"
+        },
+        {
+          "page": 186,
+          "text": "ss in year\nAdjustment relating to  \nprevious years\nWrite down to assessed value\nDeferred tax as at 31 \nDecember, net assets\n380\n309\n24\n9\n12\n(38)\n(40)\n(51)\n67\n(9)\n20\n-\n5\n(12)\n296\n380\nCredit facilities\nLease liabilities\nTotal\nMaturities:\n< 1 year\n1–5 years\n> 5 years\nTotal\n1,470\n175\n1,645\n537\n584\n524\n1,645\n1,468\n200\n1,668\n37\n619\n1,012\n1,668\n4.4  Financial items\nmEUR\n2025\n2024\nFinancial income \nInterest income\nInterest income from \nsubsidiaries\nForeign exchange income, net\nOther financial income\nTotal\nFinancial costs \nInterest costs\nInterest costs to subsidiaries\nInterest on lease liabilities\nOther financial costs\nTotal\n101\n148\n8\n3\n260\n68\n266\n6\n14\n354\n122\n282\n11\n2\n417\n86\n374\n5\n15\n480\n186"
+        }
+      ],
+      "review": "pending",
+      "corrected_value": null
+    },
+    {
+      "key": "equity",
+      "label": "Equity",
+      "extraction": {
+        "reasoning": "The user wants to extract 'Equity' (Total equity at the balance sheet date). Page 180 contains a 'Total equity' value for 2025 and 2024. The 2025 value is 3,074 mEUR. Page 155 also mentions 'Net assets' which is 531 mEUR for 2025, but Page 180 explicitly labels 'Total equity' with a much larger value (3,074 mEUR) and provides a full balance sheet structure. Since the prompt asks for 'Total equity', I will use the value from Page 180 which is explicitly labeled 'Total equity'.",
+        "found": true,
+        "value_text": null,
+        "numeric_value": 3074.0,
+        "unit": "mEUR",
+        "currency": "EUR",
+        "period": "2025",
+        "evidence_quote": "Total equity\n3,074\n2,948\n2025\n2024",
+        "page": 180,
+        "ambiguous": false,
+        "conflicting": false
+      },
+      "classification": {
+        "subcategory": "balance_sheet",
+        "rationale": "The item 'Equity' (specifically 'Total equity') is a fundamental component of the balance sheet, representing the residual interest in the assets of the entity after deducting all its liabilities."
+      },
+      "normalized_value": 3074000000.0,
+      "normalized_unit": "EUR",
+      "status": "flag",
+      "flag_reasons": [
+        "Quote not found verbatim in the source (possible hallucination)"
+      ],
+      "passages": [
+        {
+          "page": 155,
+          "text": "ets as at 31 \nDecember\nInterest in joint venture and \nassociate (ownership of net \nassets)\nGoodwill and other \nintangible assets, and other \nadjustments\nCarrying value\n(53)\n12\n-\n48\n85\n-\n531\n572\n91\n84\n452\n543\n467\n551\nSummarised balance sheet\nSummarised statement of comprehensive income\n2025\n2024\nmEUR\n2025\n2024\nmEUR\nCurrent\nCash and cash equivalents\nOther current assets \n(excluding cash)\nTotal current assets\n82\n74\n156\n87\n48\n135\nTotal current liabilities\n(73)\n(33)\nNon-current\nTotal non-current assets\n612\n576\nTotal non-current liabilities\n(164)\n(106)\nNet assets\n531\n572\nRevenue\nDepreciation and \namortisation\nInterest income/(cost)\nProfit before tax\nPost-tax profit from \ncontinuing operations\nOther comprehensive \nincome\nTotal comprehensive \nincome\n280\n277\n(12)\n(5)\n12\n11\n-\n11\n(10)\n(1)\n85\n85\n-\n85\n155"
+        },
+        {
+          "page": 180,
+          "text": "otal equity\nProvisions\nTotal non-current provisions\nOther liabilities\nTax payables\nFinancial debts\nTotal non-current debt\nTotal non-current liabilities\nFinancial debts \nProvisions\nTrade payables\nPayables to subsidiaries\nOther liabilities\nJoint tax contribution\nTax payables\n3,074\nTotal current liabilities\n8,634\nTotal liabilities\n17,096\n16,435\nTotal equity and liabilities\nNote\n3.6\n4.3\n4.3\n3.6\n2025\n27\n883\n1,219\n5\n100\n976\n3,210\n1,251\n1,251\n47\n-\n1,108\n1,155\n2,406\n537\n674\n424\n9,406\n409\n4\n26\n2024\n27\n1,322\n1,128\n9\n75\n387\n2,948\n1,215\n1,215\n48\n114\n1,631\n1,793\n3,008\n37\n844\n394\n8,834\n370\n-\n-\n11,480\n10,479\n13,886\n13,487\n17,096\n16,435\n180"
+        },
+        {
+          "page": 175,
+          "text": "tas are \ntranslated into EUR at monthly average rates to the extent \nthat this does not materially distort the presentation of the \nunderlying transaction. Balance sheet items, including equity, \nare translated at the exchange rates on the balance sheet \ndate. Exchange adjustments arising on the translation of \nincome statements and balance sheet items are recognised  \nin other comprehensive income.\nExchange adjustments of balances accounted for as \npart of the total net investment in the entity in question \nare recognised in other comprehensive income in the \nConsolidated financial statements. \nFor investments accounted for using the equity method, and \nwith an other functional currency than EUR, Vestas’ share of \nresults for the year are translated at average exchange rates. \nVestas’ share of equity, including goodwill, are translated \nat the exchange rates at the balance sheet date. Exchange \nadjustments arising on the translation of the share of the \n175\n→ 7.1  Accounting policy information\nConsolidation\n→ 7.2 \n Key accounting estimates and judgements\nThe Consolidated financial statements comprise the financial \nstatements of Vestas Wind Systems A/S (the parent company) \nand su"
+        },
+        {
+          "page": 165,
+          "text": "Our business\nSustainability statement\nFinancial statements\nAuditor and management statements\n4.3 Financial assets and liabilities\n2025\n2024\nTotal carrying \namount in \nthe balance \nsheet\nCarrying \namount \nnon-financial \ninstruments\nCarrying \namount \nfinancial \ninstruments\nNote\nFinancial \ninstruments,  \nfair value  \nthrough OCI\nFinancial \ninstruments,  \nfair value through \nprofit or loss\nFinancial \ninstruments, \namortised \ncost\nTotal carrying \namount in \nthe balance \nsheet\nCarrying \namount \nnon-financial \ninstruments\nCarrying \namount \nfinancial \ninstruments\nFinancial \ninstruments,  \nfair value  \nthrough OCI\nFinancial \ninstruments,  \nfair value through \nprofit or loss\nFinancial \ninstruments, \namortised \ncost\nmEUR\nFinancial assets, non-current and current\nOther investments\nFinancial investments\nForeign currency derivatives\nCommodity derivatives \nOther receivables\nTrade receivables\nContract assets\nCash and cash equivalents\n4.1\n2.6\n2.6\n2.6\n2.4\n171\n164\n441\n20\n1,484\n1,476\n2,747\n4,384\n-\n-\n-\n-\n1,247\n-\n-\n-\nTotal financial assets, non-current and current\n10,887\n1,247\nFinancial liabilities, non-current and current\nFinancial debts\nForeign currency derivatives\nCommodity derivatives\nOther liabilit"
+        },
+        {
+          "page": 161,
+          "text": "of financial assets \nand liabilities\nmEUR\nCarrying \namount  \nbalance  \nsheet\nNetting agree-\nments not \noffset in the \nbalance sheet\nCarrying \namount  \nbalance sheet\nNetting agree-\nments not \noffset in the \nbalance sheet\nNet amount\nNet amount\nDerivatives\nFinancial assets\nDerivatives\nFinancial liabilities\n461\n461\n415\n415\n(275)\n(275)\n(275)\n(275)\n186\n186\n140\n140\n537\n537\n538\n538\n(342)\n(342)\n(342)\n(342)\n↑\nThe table details financial assets and liabilities which are \nsubject to netting in case of certain credit events.\n195\n195\n196\n196\n161"
+        }
+      ],
+      "review": "pending",
+      "corrected_value": null
+    },
+    {
+      "key": "total_liabilities",
+      "label": "Total liabilities",
+      "extraction": {
+        "reasoning": "The user wants to extract 'Total liabilities' with currency, unit, and date. Looking at Page 136, there is a clear table for 2025 and 2024. For the latest year (2025), 'Total liabilities' is explicitly listed as 9,270. The unit 'mEUR' is found on Page 161 and Page 165, which applies to the financial statements in this report. Page 136 provides the value 9,270 for 2025.",
+        "found": true,
+        "value_text": null,
+        "numeric_value": 9270.0,
+        "unit": "mEUR",
+        "currency": "EUR",
+        "period": "2025",
+        "evidence_quote": "Total liabilities\n9,270\n782\n4,766\n115\n1,148\n2025",
+        "page": 136,
+        "ambiguous": false,
+        "conflicting": false
+      },
+      "classification": {
+        "subcategory": "balance_sheet",
+        "rationale": "The item 'Total liabilities' represents the company's financial obligations and is a fundamental component of the balance sheet."
+      },
+      "normalized_value": 9270000000.0,
+      "normalized_unit": "EUR",
+      "status": "flag",
+      "flag_reasons": [
+        "Quote not found verbatim in the source (possible hallucination)"
+      ],
+      "passages": [
+        {
+          "page": 161,
+          "text": "of financial assets \nand liabilities\nmEUR\nCarrying \namount  \nbalance  \nsheet\nNetting agree-\nments not \noffset in the \nbalance sheet\nCarrying \namount  \nbalance sheet\nNetting agree-\nments not \noffset in the \nbalance sheet\nNet amount\nNet amount\nDerivatives\nFinancial assets\nDerivatives\nFinancial liabilities\n461\n461\n415\n415\n(275)\n(275)\n(275)\n(275)\n186\n186\n140\n140\n537\n537\n538\n538\n(342)\n(342)\n(342)\n(342)\n↑\nThe table details financial assets and liabilities which are \nsubject to netting in case of certain credit events.\n195\n195\n196\n196\n161"
+        },
+        {
+          "page": 136,
+          "text": "ions\nDeferred tax\nFinancial debts\nTax payables\nOther liabilities\nTotal non-current liabilities\nProvisions\nContract liabilities\nFinancial debts\nTrade payables\nTax payables\nOther liabilities\nTotal current liabilities\nTotal liabilities\nTotal equity and liabilities\nNote\n4.4\n3.6\n5.2\n4.1, 4.3\n5.1\n2.7, 4.1, 4.3\n3.6\n2.4\n3.3, 4.1, 4.3 \n4.1, 4.3\n5.1\n2.7, 4.1, 4.3\n2025\n27\n(215)\n4,055\n3,867\n14\n3,881\n1,292\n225\n2,592\n699\n196\n5,004\n766\n9,270\n782\n4,766\n115\n1,148\n2024\n27\n(78)\n3,580\n3,529\n13\n3,542\n1,263\n179\n3,071\n830\n279\n5,622\n944\n8,997\n200\n4,129\n141\n1,069\n16,847\n15,480\n21,851\n21,102\n25,732\n24,644\n136"
+        },
+        {
+          "page": 165,
+          "text": "Our business\nSustainability statement\nFinancial statements\nAuditor and management statements\n4.3 Financial assets and liabilities\n2025\n2024\nTotal carrying \namount in \nthe balance \nsheet\nCarrying \namount \nnon-financial \ninstruments\nCarrying \namount \nfinancial \ninstruments\nNote\nFinancial \ninstruments,  \nfair value  \nthrough OCI\nFinancial \ninstruments,  \nfair value through \nprofit or loss\nFinancial \ninstruments, \namortised \ncost\nTotal carrying \namount in \nthe balance \nsheet\nCarrying \namount \nnon-financial \ninstruments\nCarrying \namount \nfinancial \ninstruments\nFinancial \ninstruments,  \nfair value  \nthrough OCI\nFinancial \ninstruments,  \nfair value through \nprofit or loss\nFinancial \ninstruments, \namortised \ncost\nmEUR\nFinancial assets, non-current and current\nOther investments\nFinancial investments\nForeign currency derivatives\nCommodity derivatives \nOther receivables\nTrade receivables\nContract assets\nCash and cash equivalents\n4.1\n2.6\n2.6\n2.6\n2.4\n171\n164\n441\n20\n1,484\n1,476\n2,747\n4,384\n-\n-\n-\n-\n1,247\n-\n-\n-\nTotal financial assets, non-current and current\n10,887\n1,247\nFinancial liabilities, non-current and current\nFinancial debts\nForeign currency derivatives\nCommodity derivatives\nOther liabilit"
+        },
+        {
+          "page": 160,
+          "text": "liabilities\nExchange rate adjustments\nBalances as at 31 December \n254\n696\n950\n377\n5\n71\n453\n4,766\n-\n7\n6,176\nLease \nliabilities\n703\n-\n354\n(216)\n(38)\n-\n-\n(21)\n782\n229\n124\n353\n29\n-\n142\n171\n-\n71\n-\n595\nIssued  \nbonds\n1,983\n-\n-\n-\n-\n-\n5\n(1)\n1,987\nTotal\n9,698\n1,125\n2,828\n3,953\n410\n5\n213\n628\n4,766\n71\n7\n9,425\n642\n2,008\n2,650\n4\n-\n-\n4\n-\n-\n-\n2,654\n2025\n782\n2,526\n3,308\n410\n5\n213\n628\n4,766\n66\n-\n8,768\nTotal\n3,271\n150\n354\n(216)\n(38)\n(122)\n7\n (32)\nCredit  \nfacilities\nContingent \nconsideration\n515\n150\n-\n-\n-\n(116)\n-\n(10)\n539\n70\n-\n-\n-\n-\n(6)\n2\n(0)\n66\nLease \nliabilities\n556\n-\n333\n(177)\n(14)\n-\n-\n5\nIssued  \nbonds\n1,982\n-\n-\n-\n-\n-\n3\n(2)\n2024\nCredit  \nfacilities\nContingent \nconsideration\n531\n84\n-\n-\n-\n(101)\n-\n1\n515\n318\n-\n-\n-\n-\n(244)\n(5)\n1\n70\n3,374\n703\n1,983\n196\n112\n308\n408\n8\n134\n550\n4,129\n9\n4\n181\n637\n818\n97\n-\n141\n238\n-\n74\n-\n685\n2,173\n2,858\n25\n-\n-\n25\n-\n-\n-\n5,000\n1,130\n2,883\nTotal\n8,863\n1,062\n2,922\n3,984\n530\n8\n275\n813\n4,129\n83\n4\n9,013\nCarrying amount \nfinancial \ninstruments\n8,819\n703\n2,498\n3,201\n530\n8\n275\n813\n4,129\n70\n-\n8,213\nTotal\n3,387\n84\n333\n(177)\n(14)\n(345)\n(2)\n5\n3,271\n160"
+        },
+        {
+          "page": 180,
+          "text": "otal equity\nProvisions\nTotal non-current provisions\nOther liabilities\nTax payables\nFinancial debts\nTotal non-current debt\nTotal non-current liabilities\nFinancial debts \nProvisions\nTrade payables\nPayables to subsidiaries\nOther liabilities\nJoint tax contribution\nTax payables\n3,074\nTotal current liabilities\n8,634\nTotal liabilities\n17,096\n16,435\nTotal equity and liabilities\nNote\n3.6\n4.3\n4.3\n3.6\n2025\n27\n883\n1,219\n5\n100\n976\n3,210\n1,251\n1,251\n47\n-\n1,108\n1,155\n2,406\n537\n674\n424\n9,406\n409\n4\n26\n2024\n27\n1,322\n1,128\n9\n75\n387\n2,948\n1,215\n1,215\n48\n114\n1,631\n1,793\n3,008\n37\n844\n394\n8,834\n370\n-\n-\n11,480\n10,479\n13,886\n13,487\n17,096\n16,435\n180"
+        }
+      ],
+      "review": "pending",
+      "corrected_value": null
+    },
+    {
+      "key": "cash",
+      "label": "Cash and cash equivalents",
+      "extraction": {
+        "reasoning": "The item 'Cash and cash equivalents' is explicitly listed in the table on page 165. The values provided for 2025 and 2024 are 171 mEUR and 164 mEUR respectively. The currency is EUR (as stated on page 175) and the unit is mEUR (as stated on page 165). I will use the latest year (2025) as per the instructions.",
+        "found": true,
+        "value_text": "171 mEUR at 2025",
+        "numeric_value": 171.0,
+        "unit": "mEUR",
+        "currency": "EUR",
+        "period": "2025",
+        "evidence_quote": "Cash and cash equivalents\n4.1\n2.6\n2.6\n2.6\n2.4\n171\n164",
+        "page": 165,
+        "ambiguous": false,
+        "conflicting": false
+      },
+      "classification": {
+        "subcategory": "balance_sheet",
+        "rationale": "The item 'Cash and cash equivalents' represents an asset held by the company at a specific point in time, which is a fundamental component of the balance sheet."
+      },
+      "normalized_value": 171000000.0,
+      "normalized_unit": "EUR",
+      "status": "ok",
+      "flag_reasons": [],
+      "passages": [
+        {
+          "page": 175,
+          "text": "stas’ international relations, \nthe Consolidated financial statements are presented in \nEuro (EUR).\nTranslation of transactions and amounts \nForeign currency transactions are translated into the \nfunctional currency at the exchange rates at the dates of \ntransaction. Exchange adjustments arising due to differences \nbetween the transaction date rates and the rates at the dates \nof payment are recognised as financial income or financial \ncosts in the income statement. Receivables, payables and \nother monetary items in foreign currencies not settled at the \nbalance sheet date are translated at the exchange rates at \nthe balance sheet date. Exchange adjustments arising due to \ndifferences between the rates at the balance sheet date and \nthe transaction date rates are recognised as financial income \nor financial costs in the income statement. \nTranslation of Vestas entities \nIncome statements of subsidiaries with a functional currency \nthat is different from the presentation currency of Vestas are \ntranslated into EUR at monthly average rates to the extent \nthat this does not materially distort the presentation of the \nunderlying transaction. Balance sheet items, including equity, \nare "
+        },
+        {
+          "page": 159,
+          "text": "nstitutions and bank overdrafts.\nCash and cash equivalents with disposal restrictions are in- \ncluded in day-to-day cash management and fulfil the criteria \nas cash and cash equivalents. Cash with disposal restrictions \nincludes cash pledged to guarantee providers as security for \nguarantee obligations to obtain lower commission rates.\n2025\n2024\n164\n263\n4,367\n17\n4,384\n1,229\n52\n5,829\n3,785\n32\n3,817\n1,229\n73\n5,382\n159"
+        },
+        {
+          "page": 161,
+          "text": "of financial assets \nand liabilities\nmEUR\nCarrying \namount  \nbalance  \nsheet\nNetting agree-\nments not \noffset in the \nbalance sheet\nCarrying \namount  \nbalance sheet\nNetting agree-\nments not \noffset in the \nbalance sheet\nNet amount\nNet amount\nDerivatives\nFinancial assets\nDerivatives\nFinancial liabilities\n461\n461\n415\n415\n(275)\n(275)\n(275)\n(275)\n186\n186\n140\n140\n537\n537\n538\n538\n(342)\n(342)\n(342)\n(342)\n↑\nThe table details financial assets and liabilities which are \nsubject to netting in case of certain credit events.\n195\n195\n196\n196\n161"
+        },
+        {
+          "page": 175,
+          "text": "tas are \ntranslated into EUR at monthly average rates to the extent \nthat this does not materially distort the presentation of the \nunderlying transaction. Balance sheet items, including equity, \nare translated at the exchange rates on the balance sheet \ndate. Exchange adjustments arising on the translation of \nincome statements and balance sheet items are recognised  \nin other comprehensive income.\nExchange adjustments of balances accounted for as \npart of the total net investment in the entity in question \nare recognised in other comprehensive income in the \nConsolidated financial statements. \nFor investments accounted for using the equity method, and \nwith an other functional currency than EUR, Vestas’ share of \nresults for the year are translated at average exchange rates. \nVestas’ share of equity, including goodwill, are translated \nat the exchange rates at the balance sheet date. Exchange \nadjustments arising on the translation of the share of the \n175\n→ 7.1  Accounting policy information\nConsolidation\n→ 7.2 \n Key accounting estimates and judgements\nThe Consolidated financial statements comprise the financial \nstatements of Vestas Wind Systems A/S (the parent company) \nand su"
+        },
+        {
+          "page": 165,
+          "text": "Our business\nSustainability statement\nFinancial statements\nAuditor and management statements\n4.3 Financial assets and liabilities\n2025\n2024\nTotal carrying \namount in \nthe balance \nsheet\nCarrying \namount \nnon-financial \ninstruments\nCarrying \namount \nfinancial \ninstruments\nNote\nFinancial \ninstruments,  \nfair value  \nthrough OCI\nFinancial \ninstruments,  \nfair value through \nprofit or loss\nFinancial \ninstruments, \namortised \ncost\nTotal carrying \namount in \nthe balance \nsheet\nCarrying \namount \nnon-financial \ninstruments\nCarrying \namount \nfinancial \ninstruments\nFinancial \ninstruments,  \nfair value  \nthrough OCI\nFinancial \ninstruments,  \nfair value through \nprofit or loss\nFinancial \ninstruments, \namortised \ncost\nmEUR\nFinancial assets, non-current and current\nOther investments\nFinancial investments\nForeign currency derivatives\nCommodity derivatives \nOther receivables\nTrade receivables\nContract assets\nCash and cash equivalents\n4.1\n2.6\n2.6\n2.6\n2.4\n171\n164\n441\n20\n1,484\n1,476\n2,747\n4,384\n-\n-\n-\n-\n1,247\n-\n-\n-\nTotal financial assets, non-current and current\n10,887\n1,247\nFinancial liabilities, non-current and current\nFinancial debts\nForeign currency derivatives\nCommodity derivatives\nOther liabilit"
+        }
+      ],
+      "review": "pending",
+      "corrected_value": null
+    },
+    {
+      "key": "inventories",
+      "label": "Inventories",
+      "extraction": {
+        "reasoning": "The user wants to extract the value of Inventories at the balance sheet date. Page 147 contains a table for '2.1 Inventories' with values for 2025 and 2024. The latest year is 2025. The total inventory for 2025 is 5,721 mEUR.",
+        "found": true,
+        "value_text": "5,721 mEUR at 31 December 2025",
+        "numeric_value": 5721.0,
+        "unit": "mEUR",
+        "currency": "EUR",
+        "period": "2025",
+        "evidence_quote": "Total Inventory\n5,721\n903",
+        "page": 147,
+        "ambiguous": false,
+        "conflicting": false
+      },
+      "classification": {
+        "subcategory": "balance_sheet",
+        "rationale": "Inventories represent an asset held by the company, which is a fundamental component of the balance sheet."
+      },
+      "normalized_value": 5721000000.0,
+      "normalized_unit": "EUR",
+      "status": "flag",
+      "flag_reasons": [
+        "Quote not found verbatim in the source (possible hallucination)"
+      ],
+      "passages": [
+        {
+          "page": 175,
+          "text": "stas’ international relations, \nthe Consolidated financial statements are presented in \nEuro (EUR).\nTranslation of transactions and amounts \nForeign currency transactions are translated into the \nfunctional currency at the exchange rates at the dates of \ntransaction. Exchange adjustments arising due to differences \nbetween the transaction date rates and the rates at the dates \nof payment are recognised as financial income or financial \ncosts in the income statement. Receivables, payables and \nother monetary items in foreign currencies not settled at the \nbalance sheet date are translated at the exchange rates at \nthe balance sheet date. Exchange adjustments arising due to \ndifferences between the rates at the balance sheet date and \nthe transaction date rates are recognised as financial income \nor financial costs in the income statement. \nTranslation of Vestas entities \nIncome statements of subsidiaries with a functional currency \nthat is different from the presentation currency of Vestas are \ntranslated into EUR at monthly average rates to the extent \nthat this does not materially distort the presentation of the \nunderlying transaction. Balance sheet items, including equity, \nare "
+        },
+        {
+          "page": 165,
+          "text": "Our business\nSustainability statement\nFinancial statements\nAuditor and management statements\n4.3 Financial assets and liabilities\n2025\n2024\nTotal carrying \namount in \nthe balance \nsheet\nCarrying \namount \nnon-financial \ninstruments\nCarrying \namount \nfinancial \ninstruments\nNote\nFinancial \ninstruments,  \nfair value  \nthrough OCI\nFinancial \ninstruments,  \nfair value through \nprofit or loss\nFinancial \ninstruments, \namortised \ncost\nTotal carrying \namount in \nthe balance \nsheet\nCarrying \namount \nnon-financial \ninstruments\nCarrying \namount \nfinancial \ninstruments\nFinancial \ninstruments,  \nfair value  \nthrough OCI\nFinancial \ninstruments,  \nfair value through \nprofit or loss\nFinancial \ninstruments, \namortised \ncost\nmEUR\nFinancial assets, non-current and current\nOther investments\nFinancial investments\nForeign currency derivatives\nCommodity derivatives \nOther receivables\nTrade receivables\nContract assets\nCash and cash equivalents\n4.1\n2.6\n2.6\n2.6\n2.4\n171\n164\n441\n20\n1,484\n1,476\n2,747\n4,384\n-\n-\n-\n-\n1,247\n-\n-\n-\nTotal financial assets, non-current and current\n10,887\n1,247\nFinancial liabilities, non-current and current\nFinancial debts\nForeign currency derivatives\nCommodity derivatives\nOther liabilit"
+        },
+        {
+          "page": 161,
+          "text": "of financial assets \nand liabilities\nmEUR\nCarrying \namount  \nbalance  \nsheet\nNetting agree-\nments not \noffset in the \nbalance sheet\nCarrying \namount  \nbalance sheet\nNetting agree-\nments not \noffset in the \nbalance sheet\nNet amount\nNet amount\nDerivatives\nFinancial assets\nDerivatives\nFinancial liabilities\n461\n461\n415\n415\n(275)\n(275)\n(275)\n(275)\n186\n186\n140\n140\n537\n537\n538\n538\n(342)\n(342)\n(342)\n(342)\n↑\nThe table details financial assets and liabilities which are \nsubject to netting in case of certain credit events.\n195\n195\n196\n196\n161"
+        },
+        {
+          "page": 147,
+          "text": "Our business\nSustainability statement\nFinancial statements\nAuditor and management statements\n2  Working capital\n2.1 Inventories\n2025\n2024\n  Key accounting estimates\nmEUR\nRaw materials\nWork in progress\nFinished goods\nService stock\nTotal Inventory\n1,017\n609\n2,982\n1,113\n5,721\n903\n529\n3,515\n1,061\n6,008\nInventories consumed during \nyear\n9,273\n8,857\nMovements in inventory \nwrite-downs\n1 January\nWrite-downs \nRealised write-downs\nReversal of write-downs\nExchange rate adjustments\n118\n37\n(1)\n(7)\n(5)\n79\n44\n-\n(5)\n-\n31 December\n142\n118\n→ 2.1  Inventories\n→ 2.2  Change in net working capital\n→ 2.3  Supplier financing\n→ 2.4  Contract balances \n→ 2.5  Contract costs \n→ 2.6  Other receivables \n→ 2.7  Other liabilities\nEstimate of net realisable value\nVestas estimates the net realisable value at the amount \nat which inventories are expected to be sold. Inventories \nare written down to net realisable value when the cost \nof inven tories is estimated to be non-recoverable due to \nobsolescence, damage or declining selling prices. Estimates \nare used when accounting for or measuring inventory pro-\nvisions, and these estimates depend upon subjective and \ncomplex judgements about certain circumstances, ta"
+        },
+        {
+          "page": 134,
+          "text": "Our business\nSustainability statement\nFinancial statements\nAuditor and management statements\nConsolidated financial statements\nConsolidated financial statements\nIncome statement  ........................................................................................................ 135\nStatement of comprehensive income  ............................................................. 135\nBalance sheet  .................................................................................................................  136\nStatement of changes in equity  .......................................................................... 137\nStatement of cash flows  ..........................................................................................  138\nNotes\n1.  Result for the year  ............................................................................................. 139\n1.1  Segment information  ..................................................................................... 139\n1.2  Revenue  ................................................................................................................... 141\n1.3  Government grants  .........................................."
+        }
+      ],
+      "review": "pending",
+      "corrected_value": null
+    },
+    {
+      "key": "cf_operating",
+      "label": "Operating cash flow",
+      "extraction": {
+        "reasoning": "The latest reporting year available in the provided passages is 2025. Page 138 contains the 'Statement of cash flows' which explicitly lists 'Cash flow from operating activities' for the period 1 January – 31 December 2025 as 2,286 mEUR.",
+        "found": true,
+        "value_text": "2,286 mEUR for the period 1 January – 31 December 2025",
+        "numeric_value": 2286.0,
+        "unit": "mEUR",
+        "currency": "EUR",
+        "period": "1 January – 31 December 2025",
+        "evidence_quote": "Cash flow from operating activities\n2,286",
+        "page": 138,
+        "ambiguous": false,
+        "conflicting": false
+      },
+      "classification": {
+        "subcategory": "cash_flow",
+        "rationale": "The item 'Operating cash flow' (identified in the text as 'Cash flow from operating activities') is a fundamental component of the Statement of Cash Flows."
+      },
+      "normalized_value": 2286000000.0,
+      "normalized_unit": "EUR",
+      "status": "flag",
+      "flag_reasons": [
+        "Quote not found verbatim in the source (possible hallucination)"
+      ],
+      "passages": [
+        {
+          "page": 138,
+          "text": "Our business\nSustainability statement\nFinancial statements\nAuditor and management statements\nStatement of cash flows\n1 January – 31 December\nmEUR\nProfit/(loss) for the year\nAdjustments for non-cash transactions\nInterest received\nInterest paid\nIncome tax paid\nCash flow from operating activities before change in net working capital\nChange in net working capital\nCash flow from operating activities\nPurchase of intangible assets\nPurchase of property, plant and equipment\nProceeds from receipt of grants\nProceeds from sale of property, plant and equipment\nDividends from investments in joint ventures and associates\nPurchase of shares in joint ventures and associates\nPurchase of other financial assets\nProceeds from sale of other financial assets\nAcquisition of businesses\nProceeds from sale of investments in joint ventures and associates\nPurchase/disposal of financial investments\nCash flow from investing activities\nNote\n6.3\n5.1\n2.2\n3.1\n3.2\n1.3, 3.2\n3.4\n3.4\n3.4\n2025\n780\n1,153\n165\n(117)\n(275)\n1,706\n580\n2,286\n(457)\n(821)\n25\n2\n19\n(4)\n-\n-\n(19)\n-\n91\n(1,164)\n2024\nmEUR\nNote\n2025\n2024\n4.4\n4.1\n4.1\n4.1\n4.1\n(282)\n(74)\n(216)\n150\n(122)\n(544)\n578\n3,817\n(11)\n4,384\n(40)\n-\n(177)\n84\n(345)\n(478)\n513\n3,318\n(14)\n3"
+        },
+        {
+          "page": 39,
+          "text": "8\n0.4\n3,745\n1.5\nQ4 2024\nQ1 2025\nQ2 2025\nQ3 2025\nQ4 2025\nAdjusted free cash flow\nmEUR\nQ4 2025\nQ4 2024\nCash flow from operating activities\nCash flow from investing activities\nFree cash flow\nNet acquisitions in businesses/\nactivities*\nPayment of lease liabilities\nSpecial items\nInvestments in financial assets\nAdjusted free cash flow\n1,298\n(252)\n1,046\n(1)\n(51)\n7\n(129)\n872\n*\n Includes net investments in joint ventures and associates, \noutside core business.\n2,167\n(421)\n1,746\n-\n(49)\n71\n26\n1,792\n39"
+        },
+        {
+          "page": 134,
+          "text": "Our business\nSustainability statement\nFinancial statements\nAuditor and management statements\nConsolidated financial statements\nConsolidated financial statements\nIncome statement  ........................................................................................................ 135\nStatement of comprehensive income  ............................................................. 135\nBalance sheet  .................................................................................................................  136\nStatement of changes in equity  .......................................................................... 137\nStatement of cash flows  ..........................................................................................  138\nNotes\n1.  Result for the year  ............................................................................................. 139\n1.1  Segment information  ..................................................................................... 139\n1.2  Revenue  ................................................................................................................... 141\n1.3  Government grants  .........................................."
+        },
+        {
+          "page": 179,
+          "text": "Our business\nSustainability statement\nFinancial statements\nAuditor and management statements\nIncome statement \n1 January – 31 December\nmEUR\nRevenue\nProduction costs\nGross profit/(loss)\nAdministration costs \nOther operating income/(loss)\nOperating profit/(loss) (EBIT)\nIncome/(loss) from investments in subsidiaries\nIncome/(loss) from investments in associates\nNet financial items\nProfit/(loss) before tax\nIncome tax\nProfit/(loss) for the year\nProposed distribution of profit:\nReserve for net revaluation under the equity method\nRetained earnings\nProposed dividends\nProfit/(loss) for the year\nNote\n1.1\n1.2\n1.2\n3.4\n3.4\n4.4\n5.1\n2025\n3,109\n(2,157)\n952\n(762)\n-\n190\n703\n4\n(94)\n803\n(91)\n712\n707\n(95)\n100\n712\n2024\n2,436\n(1,931)\n505\n(642)\n(14)\n(151)\n630\n4\n(63)\n420\n(16)\n404\n634\n(305)\n75\n404\n179"
+        },
+        {
+          "page": 8,
+          "text": "Our business\nIn brief\nSustainability statement\nFinancial statements\nAuditor and management statements\nFinancial and operational key figures\nFinancial key figures (mEUR)\n2025\n2024\n2023\n2022\n20211\nFinancial ratios2\n2025\n2024\n2023\n2022\n20211\nIncome statement\nRevenue\nGross profit\nEBITDA before special items\nOperating profit/(loss) (EBIT) before special \nitems\nEBITDA\nOperating profit/(loss) (EBIT)\nNet operating profit after tax (NOPAT)\nNet financial items\nProfit/(loss) before tax \nProfit/(loss) for the year\nBalance sheet\nBalance sheet total\nEquity\nInvestments in property, plant and \nequipment\nNet working capital\nCapital employed\nInterest-bearing position (net)\nInterest-bearing debt\nStatement of cash flows\nCash flow from operating activities\nCash flow from investing activities\nFree cash flow\nAdjusted free cash flow\n18,822\n2,497\n2,105\n1,067\n2,053\n1,015\n763\n17\n1,039\n780\n25,732\n3,881\n821\n(3,127)\n7,255\n1,174\n3,374\n2,286\n(1,164)\n1,122\n830\n17,295\n2,057\n1,605\n741\n1,658\n794\n556\n(86)\n705\n494\n24,644\n3,542\n670\n(2,297)\n6,813\n809\n3,271\n2,332\n(1,341)\n991\n1,095\n15,382\n1,283\n1,028\n231\n1,089\n292\n223\n(164)\n102\n78\n22,514\n3,042\n457\n(1,507)\n6,429\n32 \n3,387\n1,027\n(782)\n245\n(51)\n14,486\n118\n(63)\n(1,152)\n(437)\n("
+        }
+      ],
+      "review": "pending",
+      "corrected_value": null
+    },
+    {
+      "key": "free_cash_flow",
+      "label": "Free cash flow",
+      "extraction": {
+        "reasoning": "The user wants the definition of 'Free cash flow' for the latest reporting year. Looking at Page 39, 'Free cash flow' is listed for Q4 2025 with a value of 1,046 mEUR. However, the provided passages do not contain a specific 'definition' for 'Free cash flow' itself, only for 'Adjusted free cash flow' (Page 55). Since the item requested is 'Free cash flow' and the definition provided in the text is for 'Adjusted free cash flow', I cannot provide a definition for 'Free cash flow' based solely on the provided text without assuming they are the same, which violates the rules. However, looking closely at Page 39, there is a value for Free cash flow for Q4 2025. But the prompt asks for the company's *own definition* for the latest reporting year. The text only defines 'Adjusted free cash flow'. Therefore, the specific item 'Free cash flow' definition is not found.",
+        "found": false,
+        "value_text": null,
+        "numeric_value": null,
+        "unit": null,
+        "currency": null,
+        "period": null,
+        "evidence_quote": null,
+        "page": null,
+        "ambiguous": false,
+        "conflicting": false
+      },
+      "classification": {
+        "subcategory": "cash_flow",
+        "rationale": "The item 'Free cash flow' is a standard metric used to measure the cash generated by a company after accounting for capital expenditures, which is a fundamental component of the cash flow statement."
+      },
+      "normalized_value": null,
+      "normalized_unit": null,
+      "status": "flag",
+      "flag_reasons": [
+        "Not found in the retrieved passages"
+      ],
+      "passages": [
+        {
+          "page": 138,
+          "text": "Our business\nSustainability statement\nFinancial statements\nAuditor and management statements\nStatement of cash flows\n1 January – 31 December\nmEUR\nProfit/(loss) for the year\nAdjustments for non-cash transactions\nInterest received\nInterest paid\nIncome tax paid\nCash flow from operating activities before change in net working capital\nChange in net working capital\nCash flow from operating activities\nPurchase of intangible assets\nPurchase of property, plant and equipment\nProceeds from receipt of grants\nProceeds from sale of property, plant and equipment\nDividends from investments in joint ventures and associates\nPurchase of shares in joint ventures and associates\nPurchase of other financial assets\nProceeds from sale of other financial assets\nAcquisition of businesses\nProceeds from sale of investments in joint ventures and associates\nPurchase/disposal of financial investments\nCash flow from investing activities\nNote\n6.3\n5.1\n2.2\n3.1\n3.2\n1.3, 3.2\n3.4\n3.4\n3.4\n2025\n780\n1,153\n165\n(117)\n(275)\n1,706\n580\n2,286\n(457)\n(821)\n25\n2\n19\n(4)\n-\n-\n(19)\n-\n91\n(1,164)\n2024\nmEUR\nNote\n2025\n2024\n4.4\n4.1\n4.1\n4.1\n4.1\n(282)\n(74)\n(216)\n150\n(122)\n(544)\n578\n3,817\n(11)\n4,384\n(40)\n-\n(177)\n84\n(345)\n(478)\n513\n3,318\n(14)\n3"
+        },
+        {
+          "page": 39,
+          "text": "8\n0.4\n3,745\n1.5\nQ4 2024\nQ1 2025\nQ2 2025\nQ3 2025\nQ4 2025\nAdjusted free cash flow\nmEUR\nQ4 2025\nQ4 2024\nCash flow from operating activities\nCash flow from investing activities\nFree cash flow\nNet acquisitions in businesses/\nactivities*\nPayment of lease liabilities\nSpecial items\nInvestments in financial assets\nAdjusted free cash flow\n1,298\n(252)\n1,046\n(1)\n(51)\n7\n(129)\n872\n*\n Includes net investments in joint ventures and associates, \noutside core business.\n2,167\n(421)\n1,746\n-\n(49)\n71\n26\n1,792\n39"
+        },
+        {
+          "page": 134,
+          "text": "Our business\nSustainability statement\nFinancial statements\nAuditor and management statements\nConsolidated financial statements\nConsolidated financial statements\nIncome statement  ........................................................................................................ 135\nStatement of comprehensive income  ............................................................. 135\nBalance sheet  .................................................................................................................  136\nStatement of changes in equity  .......................................................................... 137\nStatement of cash flows  ..........................................................................................  138\nNotes\n1.  Result for the year  ............................................................................................. 139\n1.1  Segment information  ..................................................................................... 139\n1.2  Revenue  ................................................................................................................... 141\n1.3  Government grants  .........................................."
+        },
+        {
+          "page": 55,
+          "text": "Our business\nAppendix to Our business\nSustainability statement\nFinancial statements\nAuditor and management statements\nDefinition of terms\nAdjusted free cash flow\nFree cash flow adjusted for acquisitions and divestments of \nbusinesses and activities, lease liability repayment, special \nitems, net investments in joint ventures and associates that \nare deemed outside Vestas’ core business activities, net \ninvestments in marketable securities, and other financial \nassets.\nAverage Selling Price (ASP)\nThe value of the order intake (order intake in mEUR) divided  \nby the capacity (order intake in MW).\nCapital Employed\nCapital Employed is the carrying value of the sum of total  \nequity and interest-bearing debt. \nDeliveries \nThe capacity of wind turbines delivered during the reporting \nperiod. The capacity is considered delivered and is deducted \nfrom the wind turbine order backlog when the related revenue \nis recognised. Deliveries on EPC/turnkey and non-standard \nSupply-and-installation projects are included and deducted \nfrom the order backlog over time, based on the percentage  \nof completion. \nDividend per share\nTotal dividend distribution divided by the average number  \nof shares out"
+        },
+        {
+          "page": 179,
+          "text": "Our business\nSustainability statement\nFinancial statements\nAuditor and management statements\nIncome statement \n1 January – 31 December\nmEUR\nRevenue\nProduction costs\nGross profit/(loss)\nAdministration costs \nOther operating income/(loss)\nOperating profit/(loss) (EBIT)\nIncome/(loss) from investments in subsidiaries\nIncome/(loss) from investments in associates\nNet financial items\nProfit/(loss) before tax\nIncome tax\nProfit/(loss) for the year\nProposed distribution of profit:\nReserve for net revaluation under the equity method\nRetained earnings\nProposed dividends\nProfit/(loss) for the year\nNote\n1.1\n1.2\n1.2\n3.4\n3.4\n4.4\n5.1\n2025\n3,109\n(2,157)\n952\n(762)\n-\n190\n703\n4\n(94)\n803\n(91)\n712\n707\n(95)\n100\n712\n2024\n2,436\n(1,931)\n505\n(642)\n(14)\n(151)\n630\n4\n(63)\n420\n(16)\n404\n634\n(305)\n75\n404\n179"
+        }
+      ],
+      "review": "pending",
+      "corrected_value": null
+    },
+    {
+      "key": "ebit_margin",
+      "label": "EBIT margin",
+      "extraction": {
+        "reasoning": "The latest reporting year available in the income statement is 2025. From page 179, the Revenue for 2025 is 3,109 mEUR and the Operating profit (EBIT) for 2025 is 190 mEUR. Calculating the EBIT margin: (190 / 3109) * 100 = 6.11129%.",
+        "found": true,
+        "value_text": "6.11%",
+        "numeric_value": 6.11,
+        "unit": "%",
+        "currency": "mEUR",
+        "period": "2025",
+        "evidence_quote": "Revenue\nProduction costs\nGross profit/(loss)\nAdministration costs \nOther operating income/(loss)\nOperating profit/(loss) (EBIT)\n\n2025\n3,109\n(2,157)\n952\n(762)\n-\n190",
+        "page": 179,
+        "ambiguous": false,
+        "conflicting": false
+      },
+      "classification": {
+        "subcategory": "ratio",
+        "rationale": "The item 'EBIT margin' is a profitability metric calculated by dividing operating profit by revenue, which falls under the category of margins."
+      },
+      "normalized_value": 6.11,
+      "normalized_unit": "MEUR",
+      "status": "flag",
+      "flag_reasons": [
+        "Quote not found verbatim in the source (possible hallucination)"
+      ],
+      "passages": [
+        {
+          "page": 179,
+          "text": "Our business\nSustainability statement\nFinancial statements\nAuditor and management statements\nIncome statement \n1 January – 31 December\nmEUR\nRevenue\nProduction costs\nGross profit/(loss)\nAdministration costs \nOther operating income/(loss)\nOperating profit/(loss) (EBIT)\nIncome/(loss) from investments in subsidiaries\nIncome/(loss) from investments in associates\nNet financial items\nProfit/(loss) before tax\nIncome tax\nProfit/(loss) for the year\nProposed distribution of profit:\nReserve for net revaluation under the equity method\nRetained earnings\nProposed dividends\nProfit/(loss) for the year\nNote\n1.1\n1.2\n1.2\n3.4\n3.4\n4.4\n5.1\n2025\n3,109\n(2,157)\n952\n(762)\n-\n190\n703\n4\n(94)\n803\n(91)\n712\n707\n(95)\n100\n712\n2024\n2,436\n(1,931)\n505\n(642)\n(14)\n(151)\n630\n4\n(63)\n420\n(16)\n404\n634\n(305)\n75\n404\n179"
+        },
+        {
+          "page": 55,
+          "text": "investing activities.\nGross margin\nGross profit as a percentage of revenue. \nIAS\nInternational Accounting Standards. \nIASB\nInternational Accounting Standards Board.\nEBIT margin\nOperating profit/(loss) as a percentage of revenue.\nIFRS\nInternational Financial Reporting Standards. \nEBIT margin before special items\nOperating profit/(loss) before special items as a percentage  \nof revenue. \nEBITDA margin\nOperating profit/(loss) before amortisation, depreciation and \nimpairment as a percentage of revenue. \niXBRL\niXBRL tags (or inline XBRL tags) are hidden meta-information \nembedded in the source code of an XHTML document in \naccor dance with the inline XBRL 1.1 specification, which \nenables the conversion of XHTML-formatted information into a \nmachine-readable XBRL data record by appropriate software.\nManagement commentary\nIn this report, management commentary comprises:\nOur business\nSustainability statement\nNet interest-bearing debt (NIBD)\nNet interest-bearing debt is the sum of cash and cash \nequivalents and financial investments less financial debts.\nPay-out ratio\nTotal dividend distribution divided by profit/(loss) for the year. \nReporting segments \nIn a reporting context, we disting"
+        },
+        {
+          "page": 134,
+          "text": "Our business\nSustainability statement\nFinancial statements\nAuditor and management statements\nConsolidated financial statements\nConsolidated financial statements\nIncome statement  ........................................................................................................ 135\nStatement of comprehensive income  ............................................................. 135\nBalance sheet  .................................................................................................................  136\nStatement of changes in equity  .......................................................................... 137\nStatement of cash flows  ..........................................................................................  138\nNotes\n1.  Result for the year  ............................................................................................. 139\n1.1  Segment information  ..................................................................................... 139\n1.2  Revenue  ................................................................................................................... 141\n1.3  Government grants  .........................................."
+        },
+        {
+          "page": 40,
+          "text": "enue    EBIT margin before special items\n1,197\n18.0\n920\n18.0\n948\n17.2\n900\n17.0\n1,002\n14.4\nQ4 2024\nQ1 2025\nQ2 2025\nQ3 2025\nQ4 2025\n40"
+        },
+        {
+          "page": 8,
+          "text": "Our business\nIn brief\nSustainability statement\nFinancial statements\nAuditor and management statements\nFinancial and operational key figures\nFinancial key figures (mEUR)\n2025\n2024\n2023\n2022\n20211\nFinancial ratios2\n2025\n2024\n2023\n2022\n20211\nIncome statement\nRevenue\nGross profit\nEBITDA before special items\nOperating profit/(loss) (EBIT) before special \nitems\nEBITDA\nOperating profit/(loss) (EBIT)\nNet operating profit after tax (NOPAT)\nNet financial items\nProfit/(loss) before tax \nProfit/(loss) for the year\nBalance sheet\nBalance sheet total\nEquity\nInvestments in property, plant and \nequipment\nNet working capital\nCapital employed\nInterest-bearing position (net)\nInterest-bearing debt\nStatement of cash flows\nCash flow from operating activities\nCash flow from investing activities\nFree cash flow\nAdjusted free cash flow\n18,822\n2,497\n2,105\n1,067\n2,053\n1,015\n763\n17\n1,039\n780\n25,732\n3,881\n821\n(3,127)\n7,255\n1,174\n3,374\n2,286\n(1,164)\n1,122\n830\n17,295\n2,057\n1,605\n741\n1,658\n794\n556\n(86)\n705\n494\n24,644\n3,542\n670\n(2,297)\n6,813\n809\n3,271\n2,332\n(1,341)\n991\n1,095\n15,382\n1,283\n1,028\n231\n1,089\n292\n223\n(164)\n102\n78\n22,514\n3,042\n457\n(1,507)\n6,429\n32 \n3,387\n1,027\n(782)\n245\n(51)\n14,486\n118\n(63)\n(1,152)\n(437)\n("
+        }
+      ],
+      "review": "pending",
+      "corrected_value": null
+    },
+    {
+      "key": "roe",
+      "label": "Return on equity (ROE)",
+      "extraction": {
+        "reasoning": "The user wants the Return on Equity (ROE) for the latest reporting year (2025). I have the 'Profit for the year' (712 mEUR) and 'Total equity' (3,210 mEUR) from the Statement of changes in equity on page 181. However, the provided passages do not explicitly state the 'Return on equity' as a percentage. I checked page 8 for operational key figures, but only ROCE and other ratios are listed, not ROE. Therefore, I cannot extract the value directly as it is not stated.",
+        "found": false,
+        "value_text": null,
+        "numeric_value": null,
+        "unit": null,
+        "currency": null,
+        "period": null,
+        "evidence_quote": null,
+        "page": null,
+        "ambiguous": false,
+        "conflicting": false
+      },
+      "classification": {
+        "subcategory": "ratio",
+        "rationale": "The item 'Return on equity (ROE)' is a financial metric used to measure profitability relative to shareholders' equity, which falls under the category of financial ratios."
+      },
+      "normalized_value": null,
+      "normalized_unit": null,
+      "status": "flag",
+      "flag_reasons": [
+        "Not found in the retrieved passages"
+      ],
+      "passages": [
+        {
+          "page": 181,
+          "text": "Our business\nSustainability statement\nFinancial statements\nAuditor and management statements\nStatement of changes in equity\n1 January – 31 December 2025\nmEUR\nEquity as at 1 January\nExchange rate adjustments\nExchange rate adjustments relating to foreign entities\nFair value adjustments of derivative financial instruments\nTax on fair value adjustments of derivative financial instruments\nCapitalised development costs\nTax on capitalised development costs\nDividends received from subsidiaries\nDividends distributed\nDividends distributed related to treasury shares\nShare-based payments\nTax on share-based payments\nAcquisition of treasury shares\nProfit for the year\nEquity as at 31 December\nReserve under \nthe equity \nmethod\nShare capital\nReserves\nReserve for \ncapitalised \ndevelopment \ncosts\n27\n1,322\n1,128\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n27\n-\n(201)\n57\n2\n-\n-\n(1,004)\n-\n-\n-\n-\n-\n707\n883\n-\n-\n-\n-\n116\n(25)\n-\n-\n-\n-\n-\n-\n-\n1,219\nTranslation \nreserve\nDividends\nRetained \nearnings\nTotal\n9\n(4)\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n5\n75\n387\n2,948\n-\n-\n-\n-\n-\n-\n-\n(74)\n(1)\n-\n-\n-\n100\n100\n-\n-\n-\n-\n(116)\n25\n1,004\n-\n1\n43\n9\n(282)\n(95)\n976\n(4)\n(201)\n57\n2\n-\n-\n-\n(74)\n-\n43\n9\n(282)\n712\n3,210\n181"
+        },
+        {
+          "page": 137,
+          "text": "Our business\nSustainability statement\nFinancial statements\nAuditor and management statements\nStatement of changes in equity\n1 January – 31 December\n2025\nReserves\n2024\nReserves\nmEUR\nEquity as at 1 January\nProfit/(loss) for the year\nOther comprehensive income for the year\nTotal comprehensive income for the year\nTransfer of cash flow hedge reserve to the \ninitial carrying amount of hedged items, net\nTransactions with owners:\nDividends distributed\nDividends distributed related to treasury \nshares\nAcquisition of treasury shares\nShare-based payment\nTax on equity transactions\nTotal transactions with owners\nShare  \ncapital\nTranslation \nreserve\nCash flow  \nhedging  \nreserve\nOther\nreserves\nTotal\nreserves\nRetained  \nearnings \nNon- \ncontrolling \ninterest\n27\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n(48)\n-\n(200)\n(200)\n-\n-\n-\n-\n-\n-\n-\n(31)\n-\n27\n27\n35\n-\n-\n-\n-\n-\n-\n1\n-\n1\n1\n-\n-\n-\n-\n-\n-\n-\n(78)\n-\n(172)\n(172)\n3,580\n778\n-\n778\n35\n-\n-\n-\n-\n-\n-\n-\n(75)\n1\n(282)\n41\n12\n(303)\n13\n2\n(1)\n1\n-\n-\n-\n-\n-\n-\n-\nShare  \ncapital\nTranslation \nreserve\nCash flow  \nhedging  \nreserve\nOther\nreserves\nTotal\nreserves\nRetained  \nearnings \nNon- \ncontrolling \ninterest\n27\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n(80)\n-\n32\n32\n-\n-\n-\n-\n-\n-\n-\n(24)\n-\n10\n10\n(17)\n-\n-\n-\n-\n-\n-\n2\n-\n(1)\n(1)\n-"
+        },
+        {
+          "page": 8,
+          "text": "nd pay-out ratio (%)\nShare price, end of period (DKK)\nNumber of shares, end of period\n13.3\n11.2\n5.7\n10.9\n5.4\n11.8\n(0.6)\n15.1\n22.5\n0.78 \n0.77\n29.8\n0.13\n12.93\n173.4\n11.9\n9.3\n4.3\n9.6\n4.6\n8.0\n(0.5)\n14.4\n16.2\n0.50\n0.49\n26.6\n0.07\n15.0\n98.1\n8.3\n6.7\n1.5\n7.1\n1.9\n2.9\n0.0\n13.5\n2.6\n0.08\n0.08\n356.6\n-\n-\n0.8\n(0.4)\n(8.0)\n(1.2)\n(11.0)\n(18.5)\nNA\n15.2\n(43.9)\n(1.56)\n( 1.56)\n(17.4)\n-\n-\n214.3\n202.1\n10.0\n8.6\n2.8\n8.0\n1.9\n4.5\n(0.9)\n23.9\n3.6\n0.13\n0.13\n200.2\n0.05\n36.0\n200.0\n1,009,867,260 1,009,867,260 1,009,867,260 1,009,867,260 1,009,867,260\nNumber of shares, outstand. end of period\n990,417,317 1,005,762,617 1,006,473,655 1,006,177,558 1,005,144,100\nOperational key figures\nOrder intake (bnEUR) \nOrder intake (MW) \nOrder backlog – wind turbines (bnEUR) \nOrder backlog – wind turbines (MW) \nOrder backlog – service (bnEUR) \nProduced and shipped wind turbines (MW) \nProduced and shipped wind turbines \n(number) \nDeliveries (MW) \n17.4\n16,292\n33.2\n31,026\n38.7\n13,374\n2,737\n14,537\n19.2\n16,844\n31.6\n29,241\n36.8\n13,198\n2,837\n12,900\n18.5\n18,386\n26.0\n25,315\n34.1\n11,666\n2,554\n12,685\n11.9\n11,189\n19.1\n19,623\n30.4\n13,106\n3,126\n13,328\n2 \n The ratios have been calculated in accordance with the guidelines from “Finansforeningen” ("
+        },
+        {
+          "page": 21,
+          "text": "nd \nshare buybacks.\nEarnings per share, diluted (EPS)  \nEUR\n0.88 0.84\n0.68 0.71\n0.78\n0.61\n0.77\n0.49\n0.13\n0.08\n2015 2016 2017 2018 2019 2020 2021 2022 2023 2024 2025\n(1.56)\nReturn on Capital Employed (ROCE) \nPercent\n30.8\n25.1\n20.3\n20.4\n19.7\n13.5\n11.8\n8.0\n4.5\n2.9\n2015 2016 2017 2018 2019 2020 2021 2022 2023 2024 2025\n(18.5)\nHistorical performance results  \nTarget performance = index 100\n LTI performance index\n STI performance index\n Target\n140\n134\n135\n98\n88\n58\nRead more about Vestas’ Capital structure strategy on page 22.\n10\n0\n0\n0\n2021\n2022\n2023\n2024\n2025\n21"
+        },
+        {
+          "page": 179,
+          "text": "Our business\nSustainability statement\nFinancial statements\nAuditor and management statements\nIncome statement \n1 January – 31 December\nmEUR\nRevenue\nProduction costs\nGross profit/(loss)\nAdministration costs \nOther operating income/(loss)\nOperating profit/(loss) (EBIT)\nIncome/(loss) from investments in subsidiaries\nIncome/(loss) from investments in associates\nNet financial items\nProfit/(loss) before tax\nIncome tax\nProfit/(loss) for the year\nProposed distribution of profit:\nReserve for net revaluation under the equity method\nRetained earnings\nProposed dividends\nProfit/(loss) for the year\nNote\n1.1\n1.2\n1.2\n3.4\n3.4\n4.4\n5.1\n2025\n3,109\n(2,157)\n952\n(762)\n-\n190\n703\n4\n(94)\n803\n(91)\n712\n707\n(95)\n100\n712\n2024\n2,436\n(1,931)\n505\n(642)\n(14)\n(151)\n630\n4\n(63)\n420\n(16)\n404\n634\n(305)\n75\n404\n179"
+        }
+      ],
+      "review": "pending",
+      "corrected_value": null
+    },
+    {
+      "key": "equity_ratio",
+      "label": "Equity ratio",
+      "extraction": {
+        "reasoning": "The user wants to extract the 'Equity ratio' (also referred to as 'solvency ratio' in the text) as a percentage at the balance sheet date. Page 26 explicitly states: 'As at 31 December 2025... the solvency ratio increased 0.7 percentage points to 15.1 percent.' This matches the definition provided.",
+        "found": true,
+        "value_text": null,
+        "numeric_value": 15.1,
+        "unit": "percent",
+        "currency": "percent",
+        "period": "31 December 2025",
+        "evidence_quote": "As at 31 December 2025, our total equity amounted to EUR 3,881m (31 December 2024: EUR 3,542m) and the solvency ratio increased 0.7 percentage points to 15.1 percent.",
+        "page": 26,
+        "ambiguous": false,
+        "conflicting": false
+      },
+      "classification": {
+        "subcategory": "ratio",
+        "rationale": "The item 'Equity ratio' (identified in the text as 'solvency ratio') is a financial metric used to assess a company's solvency and capital structure, which falls under the 'ratio' category."
+      },
+      "normalized_value": 15.1,
+      "normalized_unit": "PERCENT",
+      "status": "ok",
+      "flag_reasons": [],
+      "passages": [
+        {
+          "page": 26,
+          "text": "f 1,251 in 2025 \n(2024: EUR 1,142m). The investment level increased due to ramp up \nactivity related to the V236 -15.0 MW™ platform, including production \nequipment, tools and transport equipment.\nCapital structure and financing items\nEquity and solvency ratio\nAs at 31 December 2025, our total equity amounted to EUR 3,881m \n(31 December 2024: EUR 3,542m) and the solvency ratio increased \n0.7 percentage points to 15.1 percent. The improved solvency was \nprimarily attributable to higher earnings, partially offset by reduced \nequity from development in foreign exchange rates, share buybacks, \nand dividend paid out in the first half of 2025.\nNet interest-bearing position \nThe ratio of net interest-bearing debt/EBITDA was negative 0.6  \nas at December 2025 compared to negative 0.5 at the end of 2024. \nThe development was driven by both improved operating profit  \nand positive cash flow.\nThis ratio reflects EBITDA before special items of EUR 2,105m (2024: \nEUR 1,605m) and a net interest-bearing position of EUR 1,174m as at \n31 December 2025, compared to EUR 809m as at 31 December 2024. \nDistribution to shareholders \nThe results achieved in 2025 has led the Board to recommend a total \npay"
+        },
+        {
+          "page": 180,
+          "text": "otal equity\nProvisions\nTotal non-current provisions\nOther liabilities\nTax payables\nFinancial debts\nTotal non-current debt\nTotal non-current liabilities\nFinancial debts \nProvisions\nTrade payables\nPayables to subsidiaries\nOther liabilities\nJoint tax contribution\nTax payables\n3,074\nTotal current liabilities\n8,634\nTotal liabilities\n17,096\n16,435\nTotal equity and liabilities\nNote\n3.6\n4.3\n4.3\n3.6\n2025\n27\n883\n1,219\n5\n100\n976\n3,210\n1,251\n1,251\n47\n-\n1,108\n1,155\n2,406\n537\n674\n424\n9,406\n409\n4\n26\n2024\n27\n1,322\n1,128\n9\n75\n387\n2,948\n1,215\n1,215\n48\n114\n1,631\n1,793\n3,008\n37\n844\n394\n8,834\n370\n-\n-\n11,480\n10,479\n13,886\n13,487\n17,096\n16,435\n180"
+        },
+        {
+          "page": 54,
+          "text": ")\n(997)\n831\n(332)\n499\n524\n89\n(373)\n(284)\n(224)\n2,167\n(421)\n1,746\n1,792\nGross margin (%)\nEBITDA margin (%) before special items\nEBIT margin (%) before special items\nEBIT margin (%)\nNet interest-bearing debt / EBITDA before special items\nOperational key figures\nOrder intake (bnEUR) \nOrder intake (MW)\n– of which onshore\n– of which offshore\nOrder backlog – wind turbines (bnEUR)\n– of which onshore\n– of which offshore\nOrder backlog – service (bnEUR)\n– of which onshore\n– of which offshore\nProduced and shipped wind turbines (MW)\nDeliveries (MW)\n– of which onshore\n– of which offshore\n1 \n The ratios have been calculated in accordance with the \nguidelines from “Finansforeningen” (The Danish Finance Society) \n(Recommendations and Financial ratios).\n9.1\n4.9\n(2.5)\n(2.5)\n1.1\n2.2\n2,300\n2,300\n-\n26.6\n21.4\n5.2\n34.4\n29.7\n4.7\n2,645\n1,720\n1,639\n81\n4.7\n1.2\n(5.6)\n(5.6)\n0.7\n4.4\n3,596\n2,936\n660\n28.1\n22.6\n5.5\n34.9\n30.1\n4.8\n3,979\n2,417\n2,023\n394\n10.5\n8.6\n4.5\n4.5\n0.9\n4.9\n4,432\n2,827\n1,605\n28.3\n21.3\n7.0\n35.1\n29.9\n5.2\n3,653\n4,162\n3,784\n378\n18.1\n16.1\n12.4\n13.3\n(0.5)\n7.7\n6,516\n4,191\n2,325\n31.6\n22.3\n9.3\n36.8\n31.1\n5.7\n2.921\n4,601\n4,102\n499\n54"
+        },
+        {
+          "page": 160,
+          "text": "liabilities\nExchange rate adjustments\nBalances as at 31 December \n254\n696\n950\n377\n5\n71\n453\n4,766\n-\n7\n6,176\nLease \nliabilities\n703\n-\n354\n(216)\n(38)\n-\n-\n(21)\n782\n229\n124\n353\n29\n-\n142\n171\n-\n71\n-\n595\nIssued  \nbonds\n1,983\n-\n-\n-\n-\n-\n5\n(1)\n1,987\nTotal\n9,698\n1,125\n2,828\n3,953\n410\n5\n213\n628\n4,766\n71\n7\n9,425\n642\n2,008\n2,650\n4\n-\n-\n4\n-\n-\n-\n2,654\n2025\n782\n2,526\n3,308\n410\n5\n213\n628\n4,766\n66\n-\n8,768\nTotal\n3,271\n150\n354\n(216)\n(38)\n(122)\n7\n (32)\nCredit  \nfacilities\nContingent \nconsideration\n515\n150\n-\n-\n-\n(116)\n-\n(10)\n539\n70\n-\n-\n-\n-\n(6)\n2\n(0)\n66\nLease \nliabilities\n556\n-\n333\n(177)\n(14)\n-\n-\n5\nIssued  \nbonds\n1,982\n-\n-\n-\n-\n-\n3\n(2)\n2024\nCredit  \nfacilities\nContingent \nconsideration\n531\n84\n-\n-\n-\n(101)\n-\n1\n515\n318\n-\n-\n-\n-\n(244)\n(5)\n1\n70\n3,374\n703\n1,983\n196\n112\n308\n408\n8\n134\n550\n4,129\n9\n4\n181\n637\n818\n97\n-\n141\n238\n-\n74\n-\n685\n2,173\n2,858\n25\n-\n-\n25\n-\n-\n-\n5,000\n1,130\n2,883\nTotal\n8,863\n1,062\n2,922\n3,984\n530\n8\n275\n813\n4,129\n83\n4\n9,013\nCarrying amount \nfinancial \ninstruments\n8,819\n703\n2,498\n3,201\n530\n8\n275\n813\n4,129\n70\n-\n8,213\nTotal\n3,387\n84\n333\n(177)\n(14)\n(345)\n(2)\n5\n3,271\n160"
+        },
+        {
+          "page": 8,
+          "text": "nd pay-out ratio (%)\nShare price, end of period (DKK)\nNumber of shares, end of period\n13.3\n11.2\n5.7\n10.9\n5.4\n11.8\n(0.6)\n15.1\n22.5\n0.78 \n0.77\n29.8\n0.13\n12.93\n173.4\n11.9\n9.3\n4.3\n9.6\n4.6\n8.0\n(0.5)\n14.4\n16.2\n0.50\n0.49\n26.6\n0.07\n15.0\n98.1\n8.3\n6.7\n1.5\n7.1\n1.9\n2.9\n0.0\n13.5\n2.6\n0.08\n0.08\n356.6\n-\n-\n0.8\n(0.4)\n(8.0)\n(1.2)\n(11.0)\n(18.5)\nNA\n15.2\n(43.9)\n(1.56)\n( 1.56)\n(17.4)\n-\n-\n214.3\n202.1\n10.0\n8.6\n2.8\n8.0\n1.9\n4.5\n(0.9)\n23.9\n3.6\n0.13\n0.13\n200.2\n0.05\n36.0\n200.0\n1,009,867,260 1,009,867,260 1,009,867,260 1,009,867,260 1,009,867,260\nNumber of shares, outstand. end of period\n990,417,317 1,005,762,617 1,006,473,655 1,006,177,558 1,005,144,100\nOperational key figures\nOrder intake (bnEUR) \nOrder intake (MW) \nOrder backlog – wind turbines (bnEUR) \nOrder backlog – wind turbines (MW) \nOrder backlog – service (bnEUR) \nProduced and shipped wind turbines (MW) \nProduced and shipped wind turbines \n(number) \nDeliveries (MW) \n17.4\n16,292\n33.2\n31,026\n38.7\n13,374\n2,737\n14,537\n19.2\n16,844\n31.6\n29,241\n36.8\n13,198\n2,837\n12,900\n18.5\n18,386\n26.0\n25,315\n34.1\n11,666\n2,554\n12,685\n11.9\n11,189\n19.1\n19,623\n30.4\n13,106\n3,126\n13,328\n2 \n The ratios have been calculated in accordance with the guidelines from “Finansforeningen” ("
+        }
+      ],
+      "review": "pending",
+      "corrected_value": null
+    },
+    {
+      "key": "eps",
+      "label": "Earnings per share (EPS)",
+      "extraction": {
+        "reasoning": "The user wants to extract Earnings per share (EPS) with currency and fiscal period. Page 135 contains the Income Statement for the period 1 January – 31 December for 2025 and 2024. It explicitly lists 'Earnings per share (EPS)' with 'Earnings per share (EUR), basic' and 'Earnings per share (EUR), diluted' for both years. For the latest year (2025), the basic EPS is 0.78 EUR and diluted is 0.77 EUR.",
+        "found": true,
+        "value_text": "2025: 0.78 EUR (basic); 0.77 EUR (diluted); 2024: 0.77 EUR (basic); 0.78 EUR (diluted)",
+        "numeric_value": null,
+        "unit": "EUR",
+        "currency": "EUR",
+        "period": "1 January – 31 December 2025",
+        "evidence_quote": "Earnings per share (EPS)\nEarnings per share (EUR), basic\nEarnings per share (EUR), diluted\n1.7\n3.4\n1.8\n5.1\n4.5\n0.78\n0.77",
+        "page": 135,
+        "ambiguous": false,
+        "conflicting": false
+      },
+      "classification": {
+        "subcategory": "shareholder_return",
+        "rationale": "Earnings per share (EPS) is a metric used to represent the portion of a company's profit allocated to each outstanding share of common stock, which is a key component of shareholder return."
+      },
+      "normalized_value": null,
+      "normalized_unit": null,
+      "status": "flag",
+      "flag_reasons": [
+        "Quote not found verbatim in the source (possible hallucination)",
+        "Missing numeric value"
+      ],
+      "passages": [
+        {
+          "page": 179,
+          "text": "Our business\nSustainability statement\nFinancial statements\nAuditor and management statements\nIncome statement \n1 January – 31 December\nmEUR\nRevenue\nProduction costs\nGross profit/(loss)\nAdministration costs \nOther operating income/(loss)\nOperating profit/(loss) (EBIT)\nIncome/(loss) from investments in subsidiaries\nIncome/(loss) from investments in associates\nNet financial items\nProfit/(loss) before tax\nIncome tax\nProfit/(loss) for the year\nProposed distribution of profit:\nReserve for net revaluation under the equity method\nRetained earnings\nProposed dividends\nProfit/(loss) for the year\nNote\n1.1\n1.2\n1.2\n3.4\n3.4\n4.4\n5.1\n2025\n3,109\n(2,157)\n952\n(762)\n-\n190\n703\n4\n(94)\n803\n(91)\n712\n707\n(95)\n100\n712\n2024\n2,436\n(1,931)\n505\n(642)\n(14)\n(151)\n630\n4\n(63)\n420\n(16)\n404\n634\n(305)\n75\n404\n179"
+        },
+        {
+          "page": 134,
+          "text": "nancial assets and liabilities  .................................................................. 165\n4.4  Share capital  ......................................................................................................... 167\n4.5  Earnings per share  ............................................................................................ 167\nTax  ............................................................................................................................... 168\n5. \n5.1 \nIncome tax  .............................................................................................................. 168\n5.2  Deferred tax  .......................................................................................................... 170\n6.  Other disclosures  .............................................................................................. 171\n6.1  Related parties .....................................................................................................171\n6.2  Audit fees  ............................................................................................................... 172\n6.3  Non-cash transactions .................................."
+        },
+        {
+          "page": 137,
+          "text": "Our business\nSustainability statement\nFinancial statements\nAuditor and management statements\nStatement of changes in equity\n1 January – 31 December\n2025\nReserves\n2024\nReserves\nmEUR\nEquity as at 1 January\nProfit/(loss) for the year\nOther comprehensive income for the year\nTotal comprehensive income for the year\nTransfer of cash flow hedge reserve to the \ninitial carrying amount of hedged items, net\nTransactions with owners:\nDividends distributed\nDividends distributed related to treasury \nshares\nAcquisition of treasury shares\nShare-based payment\nTax on equity transactions\nTotal transactions with owners\nShare  \ncapital\nTranslation \nreserve\nCash flow  \nhedging  \nreserve\nOther\nreserves\nTotal\nreserves\nRetained  \nearnings \nNon- \ncontrolling \ninterest\n27\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n(48)\n-\n(200)\n(200)\n-\n-\n-\n-\n-\n-\n-\n(31)\n-\n27\n27\n35\n-\n-\n-\n-\n-\n-\n1\n-\n1\n1\n-\n-\n-\n-\n-\n-\n-\n(78)\n-\n(172)\n(172)\n3,580\n778\n-\n778\n35\n-\n-\n-\n-\n-\n-\n-\n(75)\n1\n(282)\n41\n12\n(303)\n13\n2\n(1)\n1\n-\n-\n-\n-\n-\n-\n-\nShare  \ncapital\nTranslation \nreserve\nCash flow  \nhedging  \nreserve\nOther\nreserves\nTotal\nreserves\nRetained  \nearnings \nNon- \ncontrolling \ninterest\n27\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n(80)\n-\n32\n32\n-\n-\n-\n-\n-\n-\n-\n(24)\n-\n10\n10\n(17)\n-\n-\n-\n-\n-\n-\n2\n-\n(1)\n(1)\n-"
+        },
+        {
+          "page": 55,
+          "text": "ects are included and deducted \nfrom the order backlog over time, based on the percentage  \nof completion. \nDividend per share\nTotal dividend distribution divided by the average number  \nof shares outstanding in the year. \nEBITDA margin before special items\nOperating profit/(loss) before special items, amortisation, \ndepreciation and impairment as a percentage of revenue. \nEarnings per share (EPS)\nProfit/loss for the year divided by the weighted average \nnumber of shares outstanding. \nEngineering, Procurement and Construction (EPC) projects\nWithin Power Solutions, Vestas differentiates between three \nmain types of projects: Supply-only, Supply-and-installation, \nand Engineering, Procurement and Construction (EPC). EPC,  \nor turnkey, projects, are projects where Vestas supplies the wind \nturbines, takes care of the installation, civil and electical works \n(Balance of Plant), and finally also handles commissioning. \nFree cash flow\nCash flow from operating activities less cash flow from \ninvesting activities.\nGross margin\nGross profit as a percentage of revenue. \nIAS\nInternational Accounting Standards. \nIASB\nInternational Accounting Standards Board.\nEBIT margin\nOperating profit/(loss)"
+        },
+        {
+          "page": 135,
+          "text": "Our business\nSustainability statement\nFinancial statements\nAuditor and management statements\nIncome statement \n1 January – 31 December\n Statement of comprehensive income \n1 January – 31 December\nmEUR\nRevenue\nProduction costs\nGross profit\nNote\n2025\n2024\nmEUR\n1.1, 1.2\n1.3, 1.4, 1.5, 2.1\n18,822\n(16,325)\n2,497\n17,295\n(15,238)\nProfit/(loss) for the year\nOther comprehensive income\n2,057\nItems that may be subsequently reclassified to the income statement:\nResearch and development costs\nDistribution costs\nAdministration costs\nIncome/(loss) from investments in joint ventures and associates\nOperating profit/(loss) (EBIT) before special items\n1.3, 1.4, 1.5\n1.3, 1.4, 1.5\n1.4, 1.5\n3.4\nSpecial items\nOperating profit/(loss) (EBIT)\nIncome/(loss) from investments in joint ventures and associates\nNet financial items\nProfit/(loss) before tax\nIncome tax\nProfit/(loss) for the year\nProfit/(loss) is attributable to:\nShareholders of Vestas Wind Systems A/S\nNon-controlling interests\nEarnings per share (EPS)\nEarnings per share (EUR), basic\nEarnings per share (EUR), diluted\n1.7\n3.4\n1.8\n5.1\n4.5\n(424)\n(545)\n(461)\n0\n1,067\n(52)\n1,015\n7\n17\n1,039\n(259)\n780\n778\n2\n0.78\n0.77\n(380)\n(535)\n(403)\n2\n741\n53\n794\n(3)\n(86)\n70"
+        }
+      ],
+      "review": "pending",
+      "corrected_value": null
+    },
+    {
+      "key": "dividend",
+      "label": "Dividend",
+      "extraction": {
+        "reasoning": "The passages provide specific information regarding the proposed dividend for the 2025 financial year. Page 22 and Page 26 both state that for the financial year 2025, a dividend of EUR 100m, equivalent to EUR 0.10 (DKK 0.74) per share, is proposed. Page 179 also lists 'Proposed dividends' for 2025 as 100 mEUR.",
+        "found": true,
+        "value_text": "EUR 100m (EUR 0.10 per share; DKK 0.74 per share) for fiscal year 2025",
+        "numeric_value": null,
+        "unit": "mEUR",
+        "currency": "EUR",
+        "period": "2025",
+        "evidence_quote": "For the financial year 2025, the Board recommends a total payout of EUR 400m, equivalent to 51 percent of the annual net result after tax (2024: 35 percent). Of this, EUR 100m is proposed as a dividend, equivalent to EUR 0.10 (DKK 0.74) per share, to be paid in April 2026",
+        "page": 22,
+        "ambiguous": false,
+        "conflicting": false
+      },
+      "classification": {
+        "subcategory": "shareholder_return",
+        "rationale": "The item 'Dividend' and the extracted data specifically refer to a payout to shareholders (EUR 100m), which falls under the shareholder_return category."
+      },
+      "normalized_value": null,
+      "normalized_unit": null,
+      "status": "flag",
+      "flag_reasons": [
+        "Missing numeric value"
+      ],
+      "passages": [
+        {
+          "page": 179,
+          "text": "Our business\nSustainability statement\nFinancial statements\nAuditor and management statements\nIncome statement \n1 January – 31 December\nmEUR\nRevenue\nProduction costs\nGross profit/(loss)\nAdministration costs \nOther operating income/(loss)\nOperating profit/(loss) (EBIT)\nIncome/(loss) from investments in subsidiaries\nIncome/(loss) from investments in associates\nNet financial items\nProfit/(loss) before tax\nIncome tax\nProfit/(loss) for the year\nProposed distribution of profit:\nReserve for net revaluation under the equity method\nRetained earnings\nProposed dividends\nProfit/(loss) for the year\nNote\n1.1\n1.2\n1.2\n3.4\n3.4\n4.4\n5.1\n2025\n3,109\n(2,157)\n952\n(762)\n-\n190\n703\n4\n(94)\n803\n(91)\n712\n707\n(95)\n100\n712\n2024\n2,436\n(1,931)\n505\n(642)\n(14)\n(151)\n630\n4\n(63)\n420\n(16)\n404\n634\n(305)\n75\n404\n179"
+        },
+        {
+          "page": 137,
+          "text": "Our business\nSustainability statement\nFinancial statements\nAuditor and management statements\nStatement of changes in equity\n1 January – 31 December\n2025\nReserves\n2024\nReserves\nmEUR\nEquity as at 1 January\nProfit/(loss) for the year\nOther comprehensive income for the year\nTotal comprehensive income for the year\nTransfer of cash flow hedge reserve to the \ninitial carrying amount of hedged items, net\nTransactions with owners:\nDividends distributed\nDividends distributed related to treasury \nshares\nAcquisition of treasury shares\nShare-based payment\nTax on equity transactions\nTotal transactions with owners\nShare  \ncapital\nTranslation \nreserve\nCash flow  \nhedging  \nreserve\nOther\nreserves\nTotal\nreserves\nRetained  \nearnings \nNon- \ncontrolling \ninterest\n27\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n(48)\n-\n(200)\n(200)\n-\n-\n-\n-\n-\n-\n-\n(31)\n-\n27\n27\n35\n-\n-\n-\n-\n-\n-\n1\n-\n1\n1\n-\n-\n-\n-\n-\n-\n-\n(78)\n-\n(172)\n(172)\n3,580\n778\n-\n778\n35\n-\n-\n-\n-\n-\n-\n-\n(75)\n1\n(282)\n41\n12\n(303)\n13\n2\n(1)\n1\n-\n-\n-\n-\n-\n-\n-\nShare  \ncapital\nTranslation \nreserve\nCash flow  \nhedging  \nreserve\nOther\nreserves\nTotal\nreserves\nRetained  \nearnings \nNon- \ncontrolling \ninterest\n27\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n(80)\n-\n32\n32\n-\n-\n-\n-\n-\n-\n-\n(24)\n-\n10\n10\n(17)\n-\n-\n-\n-\n-\n-\n2\n-\n(1)\n(1)\n-"
+        },
+        {
+          "page": 22,
+          "text": "ack to cover issues \nof shares under Vestas’ incentive programmes. An overview of \ntreasury shares can be found in the Financial Statements, page 167.\nIn 2025, the company’s share capital remained unchanged. The \ncapital and share structure serve the interests of our shareholders \nand provide the strategic flexibility to pursue our business strategy.\nTotal payout for 2025 and proposed dividend\nThe revised intension of the Board is to return at least 40 percent of \nthe company’s annual net result after tax to shareholders through a \ncombination of dividend and share buybacks.\nFor the financial year 2025, the Board recommends a total payout of \nEUR 400m, equivalent to 51 percent of the annual net result after \ntax (2024: 35 percent). Of this, EUR 100m is proposed as a dividend, \nequivalent to EUR 0.10 (DKK 0.74) per share, to be paid in April \n2026, and a new EUR 150m share buyback to begin February 6, \n2026 and be completed no later than May 5, 2026, in addition to \nthe share buyback of EUR 150m already conducted in the fourth \nquarter of 2025.\nDebt maturity profile \nmEUR\n Sustainability-linked bonds\n EIB green loan\n Carve-out from RCF for bonding lines\n Undrawn RCF\n2,076\n1,229\n557\n"
+        },
+        {
+          "page": 181,
+          "text": "Our business\nSustainability statement\nFinancial statements\nAuditor and management statements\nStatement of changes in equity\n1 January – 31 December 2025\nmEUR\nEquity as at 1 January\nExchange rate adjustments\nExchange rate adjustments relating to foreign entities\nFair value adjustments of derivative financial instruments\nTax on fair value adjustments of derivative financial instruments\nCapitalised development costs\nTax on capitalised development costs\nDividends received from subsidiaries\nDividends distributed\nDividends distributed related to treasury shares\nShare-based payments\nTax on share-based payments\nAcquisition of treasury shares\nProfit for the year\nEquity as at 31 December\nReserve under \nthe equity \nmethod\nShare capital\nReserves\nReserve for \ncapitalised \ndevelopment \ncosts\n27\n1,322\n1,128\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n27\n-\n(201)\n57\n2\n-\n-\n(1,004)\n-\n-\n-\n-\n-\n707\n883\n-\n-\n-\n-\n116\n(25)\n-\n-\n-\n-\n-\n-\n-\n1,219\nTranslation \nreserve\nDividends\nRetained \nearnings\nTotal\n9\n(4)\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n5\n75\n387\n2,948\n-\n-\n-\n-\n-\n-\n-\n(74)\n(1)\n-\n-\n-\n100\n100\n-\n-\n-\n-\n(116)\n25\n1,004\n-\n1\n43\n9\n(282)\n(95)\n976\n(4)\n(201)\n57\n2\n-\n-\n-\n(74)\n-\n43\n9\n(282)\n712\n3,210\n181"
+        },
+        {
+          "page": 26,
+          "text": "ing position of EUR 1,174m as at \n31 December 2025, compared to EUR 809m as at 31 December 2024. \nDistribution to shareholders \nThe results achieved in 2025 has led the Board to recommend a total \npayout of EUR 400m, equivalent to 51 percent of the annual net result \nafter tax. Of this, EUR 100m is proposed as a dividend, equivalent to \nEUR 0.10 (DKK 0.74) per share, to be paid in April 2026, a new EUR \n150m share buyback to begin February 6, 2026 and be completed no \nlater than May 5, 2026 in addition to the share buyback of EUR 150m \nalready conducted in the fourth quarter of 2025.\n155\n(51)\n(1,134)\n2021\n2022\n2023\n2024\n2025\nAdjusted free cash flow\nmEUR\nCash flow from operating activities\nCash flow from investing activities\nFree cash flow\nNet acquisitions in businesses/activities*\nPayment of lease liabilities\nSpecial items\nNet investments in financial assets\n2025\n2024\n2,286\n2,332\n(1,164)\n(1,341)\n1,122\n991\n4\n(218)\n13\n(91)\n(2)\n(177)\n73\n210\nAdjusted free cash flow\n830\n1,095\n* \n Includes net investments in joint ventures and associates, outside core \nbusiness.\n1 \n Net investments in intangible assets and property, plant and equipment less government grant \n26"
+        }
+      ],
+      "review": "pending",
+      "corrected_value": null
+    },
+    {
+      "key": "employees",
+      "label": "Number of employees",
+      "extraction": {
+        "reasoning": "The user wants the number of employees (average or year-end). The passages provide several values for 'Total number of employees (headcount)' and 'Number of employees as at 31 December' for different years. Page 107 provides 'Total number of employees (headcount)' for 2025 (37,089) and 2024 (35,206). Page 144 provides 'Number of employees as at 36,435' (for 2025) and '32,729' (for 2024). However, the most recent year available in the data is 2025. The 'Total number of employees (headcount)' for 2025 is explicitly listed as 37,089 on page 107. The definition of 'Headcounts' on page 107 refers to the number of employees at the end of the period.",
+        "found": true,
+        "value_text": "37,089 (headcount, end of year)",
+        "numeric_value": 37089.0,
+        "unit": "headcount",
+        "currency": null,
+        "period": "2025",
+        "evidence_quote": "Total number of employees (headcount) 22,726 7,698 6,665 37,089",
+        "page": 107,
+        "ambiguous": false,
+        "conflicting": false
+      },
+      "classification": {
+        "subcategory": "other",
+        "rationale": "The item 'Number of employees' is a non-financial metric (operational metric) that does not belong to the income statement, balance sheet, cash flow, ratios, growth, shareholder return, outlook, or risk categories."
+      },
+      "normalized_value": 37089.0,
+      "normalized_unit": "headcount",
+      "status": "ok",
+      "flag_reasons": [],
+      "passages": [
+        {
+          "page": 107,
+          "text": "ed as twelve-month \naverage at the end of the reporting period.\n‘Employee turnover (Headcount)’ \nThe percentage of employee turnover is calculated as the \nnumber of employees who have left Vestas (due to voluntary \nleaving, dismissal, retirement, or death) during the reporting \nperiod, divided by the average number of employees with a \nstandard contract for the reporting period. \n‘Employee country representation (Headcount)’\nIn line with the ESRS requirement for country-level breakdown, \nVestas has chosen to report on its top three jurisdictions.\nContract type and gender\nNumber (FTEs)\nStandard employees\nTemporary employees\nNon-guaranteed employees\nEmployees from acquisition1\nTotal \nFull-time employees\nPart-time employees\nEmployees from acquisition1\nTotal \nContract type and regions\nNumber (FTEs)\nStandard employees \nTemporary employees\nNon-guaranteed employees\nEmployees from acquisition1\nTotal \nFull-time employees\nPart-time employees\nEmployees from acquisition1\nTotal \nAcquisition\nFemale\nMale\nTotal\nFemale\nMale\nTotal\n5,995\n29,358\n309\n0\n747\n0\n35,353\n1,056\n0\n564\n5,860\n295\n0\nNA\n28,313\n34,173\n632\n0\nNA\n927\n0\nNA\n6,304\n30,105\n36,973\n6,155\n28,945\n35,100\n6,246\n58\n30,054\n36,300\n6,087\n28,879\n34,9"
+        },
+        {
+          "page": 107,
+          "text": "Male\nTotal\nFemale\nMale\nTotal\n5,995\n29,358\n309\n0\n747\n0\n35,353\n1,056\n0\n564\n5,860\n295\n0\nNA\n28,313\n34,173\n632\n0\nNA\n927\n0\nNA\n6,304\n30,105\n36,973\n6,155\n28,945\n35,100\n6,246\n58\n30,054\n36,300\n6,087\n28,879\n34,966\n51\n109\n564\n68\nNA\n66\nNA\n134\nNA\n6,304\n30,105\n36,973\n6,155\n28,945\n35,100\n564\n564\n564\n564\nEMEA\nAmericas\nAsia Pacific\nTotal\nEMEA\nAmericas\nAsia Pacific\nTotal\n21,215\n7,617\n846\n0\n564\n78\n0\n0\n6,521\n132\n0\n0\n35,353\n1,056\n0\n564\n20,028\n7,587\n661\n0\nNA\n59\n0\nNA\n6,558\n207\n0\nNA\n34,173\n927\n0\nNA\n22,625\n7,695\n6,653\n36,973\n20,689\n7,646\n6,765\n35,100\n21,960\n7,695\n6,645\n36,300\n20,565\n7,646\n6,755\n34,966\n101\n564\n0\n0\n8\n0\n109\n564\n124\nNA\n0\nNA\n10\nNA\n134\nNA\n22,625\n7,695\n6,653\n36,973\n20,689\n7,646\n6,765\n35,100\nTotal number of employees (headcount) \n22,726\n7,698\n6,665\n37,089\n20,791\n7,647\n6,768\n35,206\nTurnover2\nHeadcount\nFemale\nMale\nTotal \nEmployee country representation\nTop three countries (headcount)\nDenmark\nUSA\nIndia\nTotal \nNumber of leavers\n976\n4,420\n5,396\nMale\n5,978\n4,391\n2,500\nFemale\n1,506\n725\n507\n%\n16.0\n15.1\n15.2\nTotal\n7,484\n5,116\n3,007\nNumber of leavers\n756\n3,434\n 4,190 \nMale\n5,193\n3,748\n2,522\nFemale\n1,384\n603\n474\n%\n13.9\n12.9\n 13.1 \nTotal\n6,577\n4,351\n2,996\n2,738\n12,869\n15,607\n2,461\n11,463\n13,924\n1  The employee"
+        },
+        {
+          "page": 104,
+          "text": "pends on factors such as \nhealth insurance costs, employee benefits, the nature of work, \nand regional differences. As a global company, these variables \nvary significantly across countries, influencing the final value.\n‘Annual total remuneration ratio’\nThe annual total remuneration ratio of the highest paid \nindividual to the median annual total remuneration for  \nall employees, excluding the highest paid individual. \nPay data is collected quarterly from local payrolls in Vestas \nand compiled into one validated report. The pay data includes \nbase salary, cash allowances (variable payments), pension, \nbenefits, and other fixed recurring payments.\nS1-9\nDiversity, end of year\nHeadcount\nGender distribution\nWomen in leadership positions1\nWomen in Top Management1\nWomen in Graduate Programme2, 4\nAge group diversity, all employees\n< 30 years \n30-50 years\n> 50 years\nEmployees from acquisition3\nTotal\n2025\n2024\nNumber\nPercent\nNumber\nPercent\n1,572\n20\n29\n8,113\n22,911\n5,501\n564\n37,089\n25\n31\n55\n21.9\n61.8\n14.8\n1.5\n100\n 1,558 \n 15 \n NA4\n7,985\n22,088\n5,133\nNA\n35,206\n 25 \n 26\n56 \n22.7\n62.7\n14.6\nNA\n100\n1 \n The employees, of LM Wind Power Blades (Poland) Sp.z.o.o. acquired on 1 September 2025, are not"
+        },
+        {
+          "page": 107,
+          "text": "Our business\nSustainability statement\nFinancial statements\nAuditor and management statements\nS1 Own workforce – Secure employment\nSBM-1, S1-6 \nCharacteristics of employees, end of year\n2025\n2024\nS1-6 \nCharacteristics of employees \n‘Own workforce’ \nOwn workforce is defined as employees with a standard or \ntemporary employment contract directly with Vestas, \nincluding employees working part time, full time, and with non-\nguaranteed working hours. Classifications follow the legal \ndefinitions applicable in each country of operation, and \ncountry-level data are aggregated to form global totals.\n‘Headcounts’ \nHeadcounts are defined as number of employees complying \nwith the above characteristics. For the most representative \nnumber in financial statements see page 144. \n‘Full-Time Equivalents (FTEs)’ \nFull-time equivalents are defined as employees at the end the \nperiod calculated based on a total hour equivalent. \n‘Average number of employees (FTEs)’\nAverage number of employees is calculated as twelve-month \naverage at the end of the reporting period.\n‘Employee turnover (Headcount)’ \nThe percentage of employee turnover is calculated as the \nnumber of employees who have left Vestas (due"
+        },
+        {
+          "page": 144,
+          "text": "cified  \nas follows:\n(428)\nWages and salaries, etc.\n2,331\n2,056\nShare-based payment, \nrefer to note 1.6\nPension schemes, defined \ncontribution schemes\nOther social security costs\nTotal\nAverage number of \nemployees\nNumber of employees as  \nat 31 December\n41\n28\n159\n304\n2,835\n133\n253\n2,470\n36,435\n32,729\n36,973\n35,100\nStaff costs are recognised in the production, research and \ndevelopment, distribution, administration costs in the income \nstatement.\nWages, salaries, social security contributions, annual leave and \nsick leave, bonuses and non-monetary benefits are recognised \nin the year in which the associated services are rendered by \nVestas’ employees.\nR&D costs\nCapitalised development \nprojects\nAmortisation and \ndepreciation\nTotal\n Accounting policies\n483\n(384)\n325\n424\n277\n380\nProduction costs \nProduction costs, including warranty costs, comprise the costs  \nincurred to achieve revenue for the year. Costs consist of raw \nmaterials, consumables, direct labour costs, transportation \ncosts and indirect costs such as salaries, as well as \ndepreciation of production facilities. Furthermore, provisions \nfor loss-making construction contracts are included in \nproduction costs. \nResearch an"
+        }
+      ],
+      "review": "pending",
+      "corrected_value": null
+    },
+    {
+      "key": "capex",
+      "label": "CAPEX",
+      "extraction": {
+        "reasoning": "The user wants to extract CAPEX (Capital expenditure/investments in property, plant and equipment) for the latest reporting year. The latest year in the provided passages is 2025. Looking at the Statement of Cash Flows [Page 138], 'Purchase of property, plant and equipment' for 2025 is (821) mEUR. Looking at the Property, plant and equipment note [Page 183] and [Page 153], 'Additions' for 2025 is 255 mEUR. In financial reporting, 'Purchase of property, plant and equipment' in the cash flow statement is the standard definition for CAPEX. However, there is a discrepancy between the cash flow statement value (-821 mEUR) and the additions value (255 mEUR) in the PPE note. I will provide the value from the Statement of Cash Flows as it is the primary source for cash outflows for investments, but I must note the ambiguity.",
+        "found": true,
+        "value_text": null,
+        "numeric_value": null,
+        "unit": "mEUR",
+        "currency": "EUR",
+        "period": "2025",
+        "evidence_quote": "Purchase of property, plant and equipment\n... 2025\n(821)",
+        "page": 138,
+        "ambiguous": true,
+        "conflicting": false
+      },
+      "classification": {
+        "subcategory": "cash_flow",
+        "rationale": "The item CAPEX (Capital Expenditure) refers to the cash outflow used for the acquisition of long-term assets, which is a standard component of the cash flow statement."
+      },
+      "normalized_value": null,
+      "normalized_unit": null,
+      "status": "flag",
+      "flag_reasons": [
+        "Ambiguous: several possible interpretations",
+        "Quote not found verbatim in the source (possible hallucination)",
+        "Missing numeric value"
+      ],
+      "passages": [
+        {
+          "page": 138,
+          "text": "Our business\nSustainability statement\nFinancial statements\nAuditor and management statements\nStatement of cash flows\n1 January – 31 December\nmEUR\nProfit/(loss) for the year\nAdjustments for non-cash transactions\nInterest received\nInterest paid\nIncome tax paid\nCash flow from operating activities before change in net working capital\nChange in net working capital\nCash flow from operating activities\nPurchase of intangible assets\nPurchase of property, plant and equipment\nProceeds from receipt of grants\nProceeds from sale of property, plant and equipment\nDividends from investments in joint ventures and associates\nPurchase of shares in joint ventures and associates\nPurchase of other financial assets\nProceeds from sale of other financial assets\nAcquisition of businesses\nProceeds from sale of investments in joint ventures and associates\nPurchase/disposal of financial investments\nCash flow from investing activities\nNote\n6.3\n5.1\n2.2\n3.1\n3.2\n1.3, 3.2\n3.4\n3.4\n3.4\n2025\n780\n1,153\n165\n(117)\n(275)\n1,706\n580\n2,286\n(457)\n(821)\n25\n2\n19\n(4)\n-\n-\n(19)\n-\n91\n(1,164)\n2024\nmEUR\nNote\n2025\n2024\n4.4\n4.1\n4.1\n4.1\n4.1\n(282)\n(74)\n(216)\n150\n(122)\n(544)\n578\n3,817\n(11)\n4,384\n(40)\n-\n(177)\n84\n(345)\n(478)\n513\n3,318\n(14)\n3"
+        },
+        {
+          "page": 183,
+          "text": "Our business\nSustainability statement\nFinancial statements\nAuditor and management statements\n3  Other operating assets and liabilities – continued\n3.2  Property, plant and equipment\nmEUR\nCost as at 1 January\nExchange rate adjustments\nAdditions\nDisposals\nTransfers\nCost as at 31 December\nDepreciation as at 1 January\nExchange rate adjustments\nDepreciation \nReversal of depreciation of disposals \nImpairment losses\nDepreciation as at 31 December\nCarrying amount as at 31 December\nLand and  \nbuildings\nPlant and  \nmachinery\n209\n162\n-\n1\n-\n-\n210\n174\n-\n6\n-\n-\n180\n30\n-\n2\n-\n-\n164\n114\n-\n12\n-\n-\n126\n38\nOther fixtures  \nand fittings, \ntools, and \nequipment\nProperty, \nplant and \nequipment \nin progress\nRight-of-use \nassets\n421\n(1)\n230\n(21)\n20\n649\n291\n(1)\n72\n(21)\n-\n341\n308\n354\n(1)\n17\n(9)\n-\n361\n163\n(1)\n38\n(7)\n21\n214\n147\n-\n-\n5\n-\n(1)\n4\n-\n-\n-\n-\n-\n-\n4\nDepreciation period\n10-40 years\n3-10 years\n3-5 years\n2-20 years\nTotal\n1,146\n(2)\n255\n(30)\n19\n1,388\n742\n(2)\n128\n(28)\n21\n861\n527\nRight-of-use assets\nmEUR\nCarrying amount as at 1 \nJanuary\nExchange rate adjustments\nDepreciation \nAddition of right-of-use assets\nDisposal of right-of-use assets \nImpairment\nCarrying amount as at 31 \nDecember\n2025\n2024\nProperty\nVehicles\n"
+        },
+        {
+          "page": 178,
+          "text": "............. 182\n2.  Working capital  .................................................................................................. 182\nInventories  ............................................................................................................. 182\n2.1 \n3.  Other operating assets and liabilities  ............................................... 182\n3.1 \nIntangible assets  ............................................................................................... 182\n3.2  Property, plant and equipment  ................................................................ 183\n3.3  Leases  ....................................................................................................................... 183\n3.4 \n Investments in subsidiaries and associates  ..................................  184\n3.5  Prepayments  ........................................................................................................ 185\n3.6  Provisions  ............................................................................................................... 185\n3.7  Contingent assets, liabilities, and contractual obligations .... 185\nCapital structure and financing items  ."
+        },
+        {
+          "page": 153,
+          "text": "Our business\nSustainability statement\nFinancial statements\nAuditor and management statements\n3.2 Property, plant and equipment\n2025\n2024\nmEUR\nCost as at 1 January\nExchange rate adjustments\nAdditions\nAdditions from acquisition of business\nAdjustment for government grant received\nDisposals\nTransfers\nCost as at 31 December\nDepreciation and impairment losses as at 1 January\nExchange rate adjustments\nDepreciation\nImpairment losses\nReversal of impairment\nDisposals\nDepreciation and impairment losses as at 31 December\nCarrying amount as at 31 December\nLand and  \nbuildings\nPlant and  \nmachinery\nOther fixtures \nand fittings, \ntools and \nequipment\nProperty,  \nplant and \nequipment in \nprogress\nRight-of-use \nassets\nLand and  \nbuildings\nPlant and  \nmachinery\nOther fixtures \nand fittings, \ntools and \nequipment\nProperty,  \nplant and \nequipment in \nprogress\nRight-of-use \nassets\n1,033\n(30)\n6\n8\n(25)\n(105)\n73\n960\n798\n(25)\n59\n-\n-\n(101)\n731\n2,362\n(94)\n399\n-\n-\n(125)\n393\n2,935\n1,767\n(76)\n319\n-\n-\n(122)\n1,888\n445\n1\n418\n-\n-\n(2)\n(539)\n323\n-\n-\n-\n-\n-\n-\n-\n1,342\n(39)\n354\n-\n-\n(182)\n-\n1,475\n682\n(21)\n235\n21\n-\n(146)\n771\n1,094\n(67)\n3\n35\n-\n(3)\n92\n1,154\n676\n(39)\n34\n1\n(6)\n(1)\n665\n489\nTotal\n6,276\n(229)\n1,180\n43\n(25)\n(417)"
+        },
+        {
+          "page": 153,
+          "text": "quipment in-\nprogress includes borrowing costs that meet certain criteria. \nThe amount of borrowing costs capitalised in 2025 was EUR \n10m (2024: EUR 8m). The rate used to determine the amount \nof borrowing costs eligible for capitalisation was 2.9 percent, \nwhich is the average interest rate of certain financial debt.\nCost comprises the cost of acquisition and costs directly \nrelated to the acquisition up until the time when the asset is \nready for use. In the case of construction of own assets, cost \ncomprises direct and indirect costs for materials, components, \nsub-suppliers, and labour. Estimated costs for dismantling and \ndisposing of the asset and for re-establishment are added to \ncost to the extent that they are recognised as a provision. \nInstallations capitalised as land and buildings which are \nrelated to leased assets are depreciated over the term of  \nthe related lease contract. Such lease contracts range with  \na lease term from 10 to 20 years.\nDepreciation is calculated on a straight-line basis over the \nexpected useful lives of the assets. Land is not depreciated.\n Accounting policies\nLand and buildings, plant and machinery as well as other \nfixtures and fittings, "
+        }
+      ],
+      "review": "pending",
+      "corrected_value": null
+    }
+  ],
+  "summary": "As of 2025, the company held cash and cash equivalents of 171 mEUR (p. 165). The headcount at the end of the year for 2025 was 37,089 employees (p. 107)."
+}
