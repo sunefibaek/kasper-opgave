@@ -1,11 +1,9 @@
 """generate.py - synthetic report pages with known answers."""
 import json, random
 from pathlib import Path
-from dotenv import load_dotenv
 from openai import OpenAI
-
-load_dotenv("/work/GenAI/.env")
-client = OpenAI()
+import core_functionality as core
+client = OpenAI(base_url=core.OLLAMA_URL, api_key="ollama", timeout=600)
 random.seed(42)
 OUT = Path(__file__).parent / "generated-data.jsonl"
 
@@ -35,7 +33,8 @@ with OUT.open("w", encoding="utf-8") as f:
             }[case]
             prompt = (f"Write one page (150-250 words) from the 2025 annual report of a fictional company, "
                       f"in English, as {random.choice(STYLES)}. Include a few other unrelated figures. {rule}")
-            text = client.responses.create(model="gpt-6-luna", input=prompt).output_text
+            text = client.chat.completions.create(
+                model=core.MODEL, messages=[{"role": "user", "content": prompt}]).choices[0].message.content
             if case != "absent" and f"{value:,}" not in text:
                 print("skipped (value missing):", key, case)
                 continue

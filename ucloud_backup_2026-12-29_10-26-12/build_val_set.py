@@ -38,7 +38,7 @@ def main() -> None:
         "\n".join(json.dumps(r, ensure_ascii=False) for r in rows) + ("\n" if rows else ""),
         encoding="utf-8",
     )
-    print(f"Skrev {len(rows)} rækker til {OUT_FILE}")
+    print(f"Wrote {len(rows)} rows to {OUT_FILE}")
 
 
 if __name__ == "__main__":

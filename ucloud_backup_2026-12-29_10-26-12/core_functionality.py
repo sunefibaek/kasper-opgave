@@ -1,24 +1,22 @@
 import asyncio
 import hashlib
 import json
+import os
 import re
 from pathlib import Path
 from typing import Literal
 
 import numpy as np
-from dotenv import load_dotenv
 from openai import AsyncOpenAI
 from pdfminer.high_level import extract_pages
 from pdfminer.layout import LTTextContainer
 from pydantic import BaseModel
 
 
-for _env in ("/work/GenAI/.env", "GenAI/.env"):
-    load_dotenv(_env)
-
-MODEL = "gpt-6-luna"
-EMBEDDING_MODEL = "text-embedding-3-small"
-REASONING = {"effort": "low"}
+# Local Ollama via its OpenAI-compatible API. Override with environment variables.
+OLLAMA_URL = os.getenv("OLLAMA_URL", "http://localhost:11434/v1")
+MODEL = os.getenv("OLLAMA_MODEL", "gemma4:31b")
+EMBEDDING_MODEL = os.getenv("OLLAMA_EMBEDDING_MODEL", "bge-m3")
 
 BASE_DIR = Path(__file__).parent
 UPLOAD_DIR = BASE_DIR / "uploads"
@@ -30,15 +28,30 @@ for _d in (UPLOAD_DIR, CACHE_DIR, RESULTS_DIR):
 CHUNK_SIZE = 1200
 CHUNK_OVERLAP = 200
 TOP_K = 5
-MAX_PARALLEL = 4
+MAX_PARALLEL = 2  # ponytail: local GPU, raise if Ollama has spare capacity
 
 _client: AsyncOpenAI | None = None
+
+
+async def _parse(instructions: str, user_input: str, schema):
+    """One structured-output call; Ollama enforces the pydantic JSON schema."""
+    resp = await get_client().chat.completions.parse(
+        model=MODEL,
+        temperature=0,
+        reasoning_effort="none",  # Gemma 4 "thinks" by default and can burn the whole token budget; the schema has its own reasoning field
+        messages=[{"role": "system", "content": instructions}, {"role": "user", "content": user_input}],
+        response_format=schema,
+    )
+    parsed = resp.choices[0].message.parsed
+    if parsed is None:
+        raise ValueError(f"Model returned no valid {schema.__name__}: {resp.choices[0].message.content!r}")
+    return parsed
 
 
 def get_client() -> AsyncOpenAI:
     global _client
     if _client is None:
-        _client = AsyncOpenAI()
+        _client = AsyncOpenAI(base_url=OLLAMA_URL, api_key="ollama", timeout=600)
     return _client
 
 
@@ -222,7 +235,7 @@ async def _embed(texts: list[str]) -> np.ndarray:
 
 async def prepare_report(pdf_path: Path, on_progress=None) -> tuple[list[dict], np.ndarray, int]:
     digest = hashlib.md5(pdf_path.read_bytes()).hexdigest()
-    cache_file = CACHE_DIR / f"{digest}.json"
+    cache_file = CACHE_DIR / f"{digest}-{EMBEDDING_MODEL.replace(':', '_')}.json"
     if cache_file.exists():
         cached = json.loads(cache_file.read_text(encoding="utf-8"))
         vectors = np.array(cached["vectors"], dtype=np.float32)
@@ -270,14 +283,11 @@ Rules:
 
 async def _extract(label: str, description: str, passages: list[dict]) -> Extraction:
     context = "\n\n".join(f"[Page {p['page']}]\n{p['text']}" for p in passages)
-    resp = await get_client().responses.parse(
-        model=MODEL,
-        reasoning=REASONING,
-        instructions=EXTRACTION_INSTRUCTIONS,
-        input=f"Item to extract: {label}\nDefinition: {description}\n\nPassages:\n{context}",
-        text_format=Extraction,
+    return await _parse(
+        EXTRACTION_INSTRUCTIONS,
+        f"Item to extract: {label}\nDefinition: {description}\n\nPassages:\n{context}",
+        Extraction,
     )
-    return resp.output_parsed
 
 
 
@@ -290,14 +300,11 @@ Base the decision on the item name and the extracted data only."""
 
 
 async def _classify(label: str, extraction: Extraction) -> Classification:
-    resp = await get_client().responses.parse(
-        model=MODEL,
-        reasoning=REASONING,
-        instructions=CLASSIFICATION_INSTRUCTIONS,
-        input=f"Item: {label}\nExtracted data: {extraction.model_dump_json()}",
-        text_format=Classification,
+    return await _parse(
+        CLASSIFICATION_INSTRUCTIONS,
+        f"Item: {label}\nExtracted data: {extraction.model_dump_json()}",
+        Classification,
     )
-    return resp.output_parsed
 
 
 
@@ -310,13 +317,17 @@ _MULTIPLIERS = [
 ]
 
 
+_BARE = {1e9: "b", 1e6: "m", 1e3: "k"}  # single-letter units such as "mDKK" or "m"
+
+
 def normalize(extraction: Extraction) -> tuple[float | None, str | None]:
     if extraction.numeric_value is None:
         return None, None
     unit = (extraction.unit or "").lower()
     value = extraction.numeric_value
+    bare = re.sub(r"dkk|eur|usd|kr|[\s.]", "", unit)  # "mDKK" -> "m", "bn EUR" -> "bn"
     for keys, mult in _MULTIPLIERS:
-        if any(k in unit for k in keys):
+        if any(k in unit for k in keys) or bare == _BARE[mult]:
             value *= mult
             break
     if extraction.currency:
@@ -384,14 +395,7 @@ async def _summarize(findings: list[Finding]) -> str:
     ]
     if not supported:
         return "No finding could be documented unambiguously - see the flagged findings."
-    resp = await get_client().responses.parse(
-        model=MODEL,
-        reasoning=REASONING,
-        instructions=SUMMARY_INSTRUCTIONS,
-        input=json.dumps(supported, ensure_ascii=False),
-        text_format=Summary,
-    )
-    return resp.output_parsed.summary
+    return (await _parse(SUMMARY_INSTRUCTIONS, json.dumps(supported, ensure_ascii=False), Summary)).summary
 
 
 

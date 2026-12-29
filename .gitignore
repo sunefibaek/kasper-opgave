@@ -1,0 +1,8 @@
+.DS_Store
+.idea/
+__pycache__/
+cache/
+uploads/
+results/
+validation_real_results.csv
+annual-reports/*.pdf

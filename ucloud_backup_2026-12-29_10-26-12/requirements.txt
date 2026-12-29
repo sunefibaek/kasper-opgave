@@ -1,0 +1,7 @@
+openai
+pdfminer.six
+numpy
+pydantic
+nicegui
+scikit-learn
+matplotlib

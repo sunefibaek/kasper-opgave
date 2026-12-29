@@ -42,7 +42,7 @@ async def main():
     scores = {}
     scores["Extraction"] = prf(tp, wrong + invented, missed + wrong)
     acc_ex = (tp + tn) / (len(present) + len(absent))
-    flag_true = [r["case"] != "present" for r in rows]
+    flag_true = [r["case"] != "present" or not r["correct"] for r in rows]  # wrong values must also be flagged
     flag_pred = [r["flagged"] for r in rows]
     scores["Review flag"] = precision_recall_fscore_support(flag_true, flag_pred, average="binary", zero_division=0)[:3]
     known = [r for r in present if r["found"]]

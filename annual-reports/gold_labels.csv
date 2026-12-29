@@ -1,0 +1,92 @@
+﻿report;split;key;true_value;unit;pdf_page;case;note
+lego;dev;revenue;83530;mDKK;6;present;Highlights table; p5 shows 83.5 bDKK (unit normalisation)
+lego;dev;gross_profit;56609;mDKK;44;present;Only in P&L, not highlights
+lego;dev;operating_profit;22034;mDKK;6;present;
+lego;dev;profit_before_tax;21687;mDKK;44;present;
+lego;dev;net_profit;16710;mDKK;44;present;
+lego;dev;total_assets;79360;mDKK;45;present;
+lego;dev;equity;49335;mDKK;45;present;Labelled "Total equity"
+lego;dev;total_liabilities;30025;mDKK;45;present;
+lego;dev;cash;1049;mDKK;45;present;Labelled "Cash" (synonym)
+lego;dev;inventories;6349;mDKK;45;present;2025 not 2024 (6,052)
+lego;dev;cf_operating;19931;mDKK;6;present;
+lego;dev;free_cash_flow;10783;mDKK;6;present;Trap: "adjusted" 9,649 on next line
+lego;dev;capex;-9190;mDKK;6;present;Printed "(9,190)": sign handling
+lego;dev;revenue_growth;12;%;6;present;Trap: constant currency 14
+lego;dev;gross_margin;67.8;%;6;present;PDF text has "67<bad char>8"
+lego;dev;ebit_margin;26.4;%;6;present;Labelled "Operating margin"
+lego;dev;roe;36.7;%;6;present;
+lego;dev;equity_ratio;62.2;%;6;present;
+lego;dev;employees;33801;count;6;present;Trap: average FTE 29,112
+lego;dev;dividend;8000;mDKK;73;ambiguous;Paid 9,000 (p47) vs proposed 8,000 (p73); expect flag
+lego;dev;ebitda;none;;0;absent;Never reported
+lego;dev;eps;none;;0;absent;Private company
+lego;dev;buyback;none;;0;absent;
+lego;dev;net_debt;none;;0;absent;Not reported under this name
+vestas;dev;revenue;18822;mEUR;135;present;
+vestas;dev;gross_profit;2497;mEUR;135;present;
+vestas;dev;ebitda;2053;mEUR;8;present;Trap: before special items 2,105
+vestas;dev;operating_profit;1015;mEUR;135;present;Trap: before special items 1,067
+vestas;dev;profit_before_tax;1039;mEUR;135;present;
+vestas;dev;net_profit;780;mEUR;135;present;"Profit/(loss) for the year"
+vestas;dev;rd_costs;424;mEUR;135;present;
+vestas;dev;total_assets;25732;mEUR;136;present;Highlights call it "Balance sheet total"
+vestas;dev;equity;3881;mEUR;136;present;
+vestas;dev;total_liabilities;21851;mEUR;136;present;
+vestas;dev;cash;4384;mEUR;136;present;
+vestas;dev;inventories;5721;mEUR;136;present;
+vestas;dev;cf_operating;2286;mEUR;138;present;
+vestas;dev;free_cash_flow;1122;mEUR;138;present;
+vestas;dev;ebit_margin;5.4;%;8;present;Trap: before special items 5.7
+vestas;dev;roe;22.5;%;8;present;
+vestas;dev;equity_ratio;15.1;%;8;present;Called "Solvency ratio" (synonym)
+vestas;dev;eps;0.78;EUR;135;present;Trap: diluted 0.77
+vestas;dev;dividend;0.13;EUR/share;8;present;Per share, not total
+vestas;dev;employees;36973;count;144;present;Trap: average 36,435
+vestas;dev;capex;-821;mEUR;138;ambiguous;PP&E 821 vs intangibles 457 vs total 1,278; expect flag
+novo;test;revenue;309064;mDKK;83;present;Labelled "Net sales"
+novo;test;gross_profit;250276;mDKK;83;present;
+novo;test;ebitda;149640;mDKK;8;present;Non-IFRS, defined in footnote
+novo;test;operating_profit;127658;mDKK;83;present;
+novo;test;financial_items;2882;mDKK;8;present;"Net financials"; positive
+novo;test;profit_before_tax;130540;mDKK;83;present;
+novo;test;net_profit;102434;mDKK;83;present;Trap: adjusted net profit 116,407
+novo;test;rd_costs;52039;mDKK;83;present;
+novo;test;total_assets;542902;mDKK;85;present;
+novo;test;equity;194047;mDKK;85;present;
+novo;test;total_liabilities;348855;mDKK;85;present;
+novo;test;cash;26464;mDKK;85;present;"Cash at bank"; trap: marketable securities 498
+novo;test;inventories;49623;mDKK;85;present;
+novo;test;free_cash_flow;28295;mDKK;8;present;
+novo;test;gross_margin;81.0;%;8;present;
+novo;test;ebit_margin;41.3;%;8;present;Labelled "Operating margin"
+novo;test;revenue_growth;6.4;%;8;present;Trap: constant currency 10.3
+novo;test;eps;23.06;DKK;83;present;Trap: diluted 23.03
+novo;test;employees;69505;count;58;present;Trap: FTE 68,794
+novo;test;net_debt;-95424;mDKK;8;ambiguous;Sign convention unclear in table; verify in PDF before use
+novo;test;roe;none;;0;absent;Only ROIC (39.3%) reported
+novo;test;equity_ratio;none;;0;absent;Not stated (can be computed only)
+grundfos;test;revenue;34733;mDKK;78;present;
+grundfos;test;gross_profit;15213;mDKK;78;present;
+grundfos;test;operating_profit;3666;mDKK;78;present;EBIT; no special items in 2025
+grundfos;test;financial_items;104;mDKK;8;present;"Net finance income and expenses"
+grundfos;test;profit_before_tax;3770;mDKK;78;present;
+grundfos;test;net_profit;2849;mDKK;78;present;"Profit for the year"
+grundfos;test;rd_costs;2195;mDKK;78;present;Trap: 2,206 incl. capitalised (p8)
+grundfos;test;total_assets;35164;mDKK;79;present;
+grundfos;test;equity;25323;mDKK;79;present;Trap: attributable to shareholders 25,292
+grundfos;test;total_liabilities;9841;mDKK;79;present;
+grundfos;test;cash;2850;mDKK;79;present;Trap: securities 3,877
+grundfos;test;inventories;6048;mDKK;79;present;
+grundfos;test;cf_operating;4199;mDKK;8;present;
+grundfos;test;free_cash_flow;2848;mDKK;16;present;Text calls it free cash flow
+grundfos;test;revenue_growth;4.5;%;8;present;Trap: local currencies 5.7
+grundfos;test;ebit_margin;10.6;%;8;present;"EBIT before special items as % of revenue"
+grundfos;test;roe;11.4;%;8;present;
+grundfos;test;equity_ratio;72.0;%;8;present;
+grundfos;test;employees;21433;count;9;present;Trap: FTE 20,570
+grundfos;test;dividend;1400;mDKK;79;present;Proposed dividend in equity
+grundfos;test;net_debt;6774;mDKK;8;ambiguous;"Interest-bearing net deposit" = net cash; sign/naming differs
+grundfos;test;ebitda;none;;0;absent;Only appears inside a definition (p18)
+grundfos;test;eps;none;;0;absent;Privately held
+grundfos;test;buyback;none;;0;absent;
