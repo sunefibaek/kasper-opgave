@@ -1,0 +1,4 @@
+# Skills shared with other agent CLIs (OpenCode, Claude Code, ...) live in
+# .agents/skills. Point Vibe at that directory instead of duplicating or
+# symlinking skills, so the setup works on any OS (including Windows).
+skill_paths = [".agents/skills"]
