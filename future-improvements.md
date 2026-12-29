@@ -27,3 +27,26 @@ with a sentiment signal in minutes instead of hours.
   corrections: cheaper, faster, and keeps confidential reports on-premise. Smaller models
   follow instructions less reliably, so the deterministic checks (grounding, cross-checks)
   and the human review step stay in place.
+
+## Brief explanation of terms
+
+- **Skill** — a packaged set of instructions (and support files) that an agent loads for a
+  specific task, here one analysis domain with its own parameters, prompts and checks.
+- **Fine-tuning** — training a pre-trained model further on domain data (here: annual
+  reports with known correct extractions) so it learns the terminology and output format.
+- **LoRA** — a parameter-efficient fine-tuning method that trains only a small low-rank
+  adapter instead of the whole model; much cheaper, nearly as effective for style/domain.
+- **Open-weights model** — a model whose trained weights are publicly downloadable and can
+  run locally (e.g. via Ollama), unlike a closed API model.
+- **On-premise** — running the model on your own hardware, so confidential documents never
+  leave your environment.
+- **Sentiment analysis** — classifying text tone (positive/negative/neutral); here with
+  FinBERT, a BERT model pre-trained on financial text.
+- **BERT** — a transformer language model that reads text bidirectionally; widely used for
+  classification tasks like sentiment.
+- **RAG (retrieval-augmented generation)** — first retrieving relevant passages from the
+  document with embeddings, then letting the LLM answer only from those passages.
+- **Embeddings** — vector representations of text where semantically similar passages are
+  close together; used here for retrieval.
+- **Human-in-the-loop** — a human reviews and approves the AI output before it is used;
+  here the analyst approves or corrects every extracted value in the dashboard.
