@@ -155,6 +155,27 @@ figures in different formats, so the validation set resembles real input. Used o
 
 ---
 
+## Prompt v2 changes (after validation run v1)
+
+v1 scored extraction F1 0.44 on the dev split (LEGO, Vestas; see
+`validation-findings-v1.md`). The v2 extraction prompt adds three rules, targeting the
+observed error classes:
+
+1. **Group statement preference** — "Prefer the CONSOLIDATED / GROUP statement... Only use
+   a parent-company-only statement if no group figure exists" (fixes LEGO revenue/EBIT
+   picked from the parent-company statement).
+2. **Row label in the quote** — "If the value comes from a table row, the quote must
+   include the exact row label together with the value" (fixes wrong-pick from
+   flattened tables; pairs with the new pdfplumber table rendering in the pipeline).
+3. **numeric_value always filled** — "When found=true and value_text contains a number,
+   you MUST also set numeric_value" (fixes found=true with empty numeric_value).
+
+Pipeline changes shipped with v2 (not prompt text, but same run): table-aware page reading
+(pdfplumber, tables rendered as `label | 2025 | 2024`), top-k 5→8 with a lexical keyword
+boost on the item label, a relaxed grounding check (quote numbers + label must appear on the
+cited page, not the whole string verbatim), and a deterministic balance-sheet identity
+cross-check (equity + liabilities = total assets).
+
 ## Shared design choices across all prompts
 
 - **Structured output everywhere** (pydantic schemas) so results can be validated and

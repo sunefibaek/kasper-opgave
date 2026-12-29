@@ -7,6 +7,7 @@ from pathlib import Path
 from typing import Literal
 
 import numpy as np
+import pdfplumber
 from openai import AsyncOpenAI
 from pdfminer.high_level import extract_pages
 from pdfminer.layout import LTTextContainer
@@ -27,7 +28,8 @@ for _d in (UPLOAD_DIR, CACHE_DIR, RESULTS_DIR):
 
 CHUNK_SIZE = 1200
 CHUNK_OVERLAP = 200
-TOP_K = 5
+TOP_K = 8  # v2: raised from 5 — retrieval hit-rate was only 69% at top-5
+KEYWORD_BOOST = 0.15  # v2: weight of the lexical (label/keyword) overlap score
 MAX_PARALLEL = 2  # ponytail: local GPU, raise if Ollama has spare capacity
 
 _client: AsyncOpenAI | None = None
@@ -202,10 +204,36 @@ class Report(BaseModel):
 
 
 
+def _format_tables(pdf_page) -> str:
+    """v2: render detected tables as 'label | col1 | col2 ...' lines so row labels
+    keep their alignment with the numbers (pdfminer flattens cells one per line)."""
+    lines = []
+    try:
+        tables = pdf_page.extract_tables() or []
+    except Exception:
+        return ""
+    for table in tables:
+        rows = [[(c or "").replace("\n", " ").strip() for c in row] for row in table if row]
+        if not rows:
+            continue
+        width = max(len(r) for r in rows)
+        for r in rows:
+            r += [""] * (width - len(r))
+            line = " | ".join(r).strip(" |")
+            if line.strip():
+                lines.append(line)
+    return "\n".join(lines)
+
+
 def _read_pdf_pages(path: Path) -> list[dict]:
     pages = []
+    with pdfplumber.open(str(path)) as pdf:
+        table_pages = {i + 1: _format_tables(p) for i, p in enumerate(pdf.pages)}
     for i, layout in enumerate(extract_pages(str(path)), start=1):
         text = "".join(el.get_text() for el in layout if isinstance(el, LTTextContainer))
+        tables = table_pages.get(i, "")
+        if tables:
+            text = (text + "\n[Tables on this page]\n" + tables) if text.strip() else tables
         pages.append({"page": i, "text": text.strip()})
     return pages
 
@@ -235,7 +263,7 @@ async def _embed(texts: list[str]) -> np.ndarray:
 
 async def prepare_report(pdf_path: Path, on_progress=None) -> tuple[list[dict], np.ndarray, int]:
     digest = hashlib.md5(pdf_path.read_bytes()).hexdigest()
-    cache_file = CACHE_DIR / f"{digest}-{EMBEDDING_MODEL.replace(':', '_')}.json"
+    cache_file = CACHE_DIR / f"{digest}-{EMBEDDING_MODEL.replace(':', '_')}-reader2.json"  # v2: table-aware reader
     if cache_file.exists():
         cached = json.loads(cache_file.read_text(encoding="utf-8"))
         vectors = np.array(cached["vectors"], dtype=np.float32)
@@ -257,8 +285,25 @@ async def prepare_report(pdf_path: Path, on_progress=None) -> tuple[list[dict], 
     return chunks, vectors, len(pages)
 
 
-def _retrieve(query_vec: np.ndarray, chunks: list[dict], vectors: np.ndarray, k: int = TOP_K) -> list[dict]:
+_STOPWORDS = {"the", "a", "an", "of", "and", "or", "for", "to", "in", "at", "with", "by", "from", "on", "is", "are"}
+
+
+def _keyword_score(query_text: str, chunk_text: str) -> float:
+    q_tokens = {t for t in re.findall(r"[a-z]{3,}", query_text.lower()) if t not in _STOPWORDS}
+    if not q_tokens:
+        return 0.0
+    c_tokens = set(re.findall(r"[a-z]{3,}", chunk_text.lower()))
+    return len(q_tokens & c_tokens) / len(q_tokens)
+
+
+def _retrieve(query_vec: np.ndarray, chunks: list[dict], vectors: np.ndarray,
+              k: int = TOP_K, query_text: str = "") -> list[dict]:
+    """v2: hybrid retrieval — embedding cosine + lexical overlap boost on the item
+    label/description, so short numeric tables rank better."""
     scores = vectors @ query_vec
+    if query_text:
+        for i, c in enumerate(chunks):
+            scores[i] += KEYWORD_BOOST * _keyword_score(query_text, c["text"])
     top = np.argsort(scores)[::-1][:k]
     return [chunks[i] for i in top]
 
@@ -273,8 +318,13 @@ Rules:
 - Use ONLY the provided passages. Never use outside knowledge and never guess.
 - If the item is not clearly stated in the passages, set found=false and leave the value fields null.
 - evidence_quote must be an EXACT, verbatim copy (max 300 characters) from one passage.
+  If the value comes from a table row, the quote must include the exact row label together with the value.
 - page must be the page number of the passage that the quote comes from.
 - Capture currency, unit and fiscal period.
+- Prefer the CONSOLIDATED / GROUP statement (e.g. "consolidated income statement", "group revenue").
+  Only use a parent-company-only statement if no group figure exists; say which one you used in reasoning.
+- When found=true and value_text contains a number, you MUST also set numeric_value to that plain
+  number (no thousand separators, no currency). Never leave numeric_value null when a value is stated.
 - If several different values could answer the item (e.g. different years or definitions)
   and you cannot tell which one is meant, set ambiguous=true. If passages contradict each other,
   set conflicting=true. Prefer the value for the LATEST reporting year.
@@ -354,13 +404,20 @@ def validate_finding(key: str, ex: Extraction, cl: Classification, passages: lis
     if not ex.evidence_quote or ex.page is None:
         reasons.append("Missing quote or page number")
     else:
-        quote = _norm(ex.evidence_quote)
+        # v2: grounding is checked on the CITED page and compares the numbers and a
+        # content word of the quote, not the whole string verbatim — small models
+        # paraphrase quotes, which made the old check flag correct values.
         same_page = " ".join(_norm(p["text"]) for p in passages if p["page"] == ex.page)
-        all_text = " ".join(_norm(p["text"]) for p in passages)
-        if quote not in all_text:
-            reasons.append("Quote not found verbatim in the source (possible hallucination)")
-        elif quote not in same_page:
-            reasons.append("Page number does not match the quote")
+        digits = lambda t: re.sub(r"[^0-9]", "", t)
+        quote_nums = [n for n in re.findall(r"\d[\d.,]*", ex.evidence_quote) if digits(n)]
+        page_digits = digits(same_page)
+        nums_ok = all(digits(n) in page_digits for n in quote_nums) if quote_nums else True
+        q_word = next((w for w in re.findall(r"[a-z]{4,}", _norm(ex.evidence_quote)) if w not in _STOPWORDS), "")
+        word_ok = (not q_word) or (q_word in _norm(same_page))
+        if not same_page:
+            reasons.append("Cited page not among the retrieved passages")
+        elif not nums_ok or not word_ok:
+            reasons.append("Quote numbers/label not found on the cited page (possible hallucination)")
 
 
     amount_types = ("income_statement", "balance_sheet", "cash_flow")
@@ -375,6 +432,23 @@ def validate_finding(key: str, ex: Extraction, cl: Classification, passages: lis
 
 
 
+
+
+def _cross_check(findings: list[Finding]) -> None:
+    """v2: deterministic accounting identities. If the balance-sheet trio was extracted,
+    equity + total liabilities must equal total assets within 1%; violations flag all
+    three findings (catches the 'picked a neighbouring table row' error class)."""
+    by_key = {f.key: f for f in findings if f.extraction.found and f.normalized_value is not None}
+    trio = [by_key[k] for k in ("equity", "total_liabilities", "total_assets") if k in by_key]
+    if len(trio) == 3:
+        eq, liab, assets = (f.normalized_value for f in trio)
+        if assets and abs(eq + liab - assets) > 0.01 * abs(assets):
+            for f in trio:
+                f.flag_reasons.append(
+                    f"Balance-sheet identity violated: equity {eq:,.0f} + liabilities {liab:,.0f} "
+                    f"!= total assets {assets:,.0f}"
+                )
+                f.status = "flag"
 
 
 SUMMARY_INSTRUCTIONS = """Write a concise summary (max 8 sentences) for a financial analyst.
@@ -420,7 +494,7 @@ async def analyze_report(
 
     if on_progress:
         on_progress("Retrieving relevant passages (RAG) ...")
-    query_vecs = await _embed([desc for _, _, desc in items])
+    query_vecs = await _embed([f"{label}. {desc}" for _, label, desc in items])  # v2: label in the query
 
     semaphore = asyncio.Semaphore(MAX_PARALLEL)
     done = 0
@@ -428,7 +502,7 @@ async def analyze_report(
     async def process(i: int) -> Finding:
         nonlocal done
         key, label, desc = items[i]
-        passages = _retrieve(query_vecs[i], chunks, vectors)
+        passages = _retrieve(query_vecs[i], chunks, vectors, query_text=f"{label} {desc}")
         async with semaphore:
             extraction = await _extract(label, desc, passages)
             classification = await _classify(label, extraction)
@@ -446,6 +520,8 @@ async def analyze_report(
         )
 
     findings = list(await asyncio.gather(*(process(i) for i in range(len(items)))))
+
+    _cross_check(findings)  # v2: deterministic accounting identities
 
     if on_progress:
         on_progress("Summarizing supported findings ...")

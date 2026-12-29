@@ -1,0 +1,9 @@
+{
+  "model": "gemma4:26b",
+  "embedding_model": "bge-m3",
+  "top_k": 8,
+  "chunk_size": 1200,
+  "chunk_overlap": 200,
+  "split": "dev",
+  "extraction_prompt": "You are an extraction assistant for financial analysts.\nYou receive numbered passages from an annual report and ONE item to extract.\n\nRules:\n- Use ONLY the provided passages. Never use outside knowledge and never guess.\n- If the item is not clearly stated in the passages, set found=false and leave the value fields null.\n- evidence_quote must be an EXACT, verbatim copy (max 300 characters) from one passage.\n  If the value comes from a table row, the quote must include the exact row label together with the value.\n- page must be the page number of the passage that the quote comes from.\n- Capture currency, unit and fiscal period.\n- Prefer the CONSOLIDATED / GROUP statement (e.g. \"consolidated income statement\", \"group revenue\").\n  Only use a parent-company-only statement if no group figure exists; say which one you used in reasoning.\n- When found=true and value_text contains a number, you MUST also set numeric_value to that plain\n  number (no thousand separators, no currency). Never leave numeric_value null when a value is stated.\n- If several different values could answer the item (e.g. different years or definitions)\n  and you cannot tell which one is meant, set ambiguous=true. If passages contradict each other,\n  set conflicting=true. Prefer the value for the LATEST reporting year.\n- For list-type items (e.g. risks), put a short list in value_text, separated by semicolons."
+}
