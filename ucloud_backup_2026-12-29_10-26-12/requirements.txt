@@ -1,5 +1,6 @@
 openai
 pdfminer.six
+pdfplumber
 numpy
 pydantic
 nicegui
